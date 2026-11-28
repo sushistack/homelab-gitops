@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:4cd852c7890b80863425e0a5259e4b17bc2471a8209ad2b0b85406f3cff7beb8   # sha-c0cb52f (dev 2026-11-28: trending/ongoing counts include title-named mentions -- lazy tagging left 꾸준한 소재 empty)
+              image: ghcr.io/sushistack/vignal@sha256:d4ed420a7e4b8a471b2b44ba36c03212d933d0a579efc29f6d2740a562e7a1b2   # sha-ac25e6d (dev 2026-11-29: channels/stats.json ls = each channel's main live game, for 라이브끼리)
               args: ["publish-dev"]
               env:
                 - name: TZ
