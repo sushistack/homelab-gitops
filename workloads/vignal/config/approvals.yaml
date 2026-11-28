@@ -2267,6 +2267,46 @@ approve:
   - channel_id: UCRb2XUP2vG70O-L7QruVcPg
     topic: real-estate
     note: "scout:mention 구독 1380 롱폼 14/50 최근 업로드 2026-11-19"
+  # 빽담화TV (scout 2026-11-28)
+  - channel_id: UC5SveDarPQ-0eafZT5jyTFw
+    topic: economy
+    note: "scout:mention 구독 27400 롱폼 25/50 최근 업로드 2026-11-28"
+  # 퍼플섹터 (scout 2026-11-28)
+  - channel_id: UCQmJoQzZ41ljRVJskpV6scw
+    topic: tech
+    note: "scout:mention 구독 16400 롱폼 26/50 최근 업로드 2026-11-27"
+  # 마비노기 (scout 2026-11-28)
+  - channel_id: UC2INAQBm4SbuK4rlB64TJdA
+    topic: game
+    note: "scout:popular 구독 25800 롱폼 19/50 최근 업로드 2026-11-27"
+  # 멜랑 (scout 2026-11-28)
+  - channel_id: UC8XP-6eDLwezhvxd5bJ9VFA
+    topic: vlog
+    note: "scout:popular 구독 63800 롱폼 43/50 최근 업로드 2026-11-27"
+  # 감동카메라 (scout 2026-11-28)
+  - channel_id: UCZpTWk-h6h7Jd_gfVi8UvSw
+    topic: news
+    note: "scout:popular 구독 89500 롱폼 50/50 최근 업로드 2026-11-28"
+  # 론니 (scout 2026-11-28)
+  - channel_id: UC2Q_GZx3fbKpet_jDZLJfIQ
+    topic: game
+    note: "scout:mention 구독 3700 롱폼 13/37 최근 업로드 2026-11-28"
+  # 홍인규 골프TV (scout 2026-11-28)
+  - channel_id: UCUXDKiEsZH9Kcad-hksAK7g
+    topic: game
+    note: "scout:mention 구독 405000 롱폼 14/50 최근 업로드 2026-11-27"
+  # 재관둥이 (scout 2026-11-28)
+  - channel_id: UCXttFLujQG4SKZKi1pT3rnQ
+    topic: game
+    note: "scout:mention 구독 118000 롱폼 18/50 최근 업로드 2026-11-27"
+  # 마라트레이너 (scout 2026-11-28)
+  - channel_id: UCYKsnNbsTrHiTtsQW7zPeNA
+    topic: news
+    note: "scout:mention 구독 7460 롱폼 22/50 최근 업로드 2026-11-18"
+  # 세인 SEIN (scout 2026-11-28)
+  - channel_id: UCaVlWHaATH9Xr6zBzAr9e-Q
+    topic: music
+    note: "scout:mention 구독 7280 롱폼 25/25 최근 업로드 2026-11-09"
 untrack: []
 
 # 2026-11-12 (user-approved, PERSONA15~18: 당뇨/당뇨병, 인공지능/AI split one subject's counts): duplicate subjects
