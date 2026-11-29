@@ -138,7 +138,7 @@ workloads:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:78bfb6c5578f415063946c10e293a483bc9d0764fed6f142bf5fbdf26a722b57   # sha-599bf2b (dev 2026-11-29: tagging.shorts_top_per_l2 -- shorts tagged as each level 2's weekly most viewed; includes sha-5926d69 vtopic_l2 and sha-672c0d8 trending shorts list)
+    image: ghcr.io/sushistack/vignal@sha256:edd8d5150680d2c38d084e009823d0011934e5c8f8cb6f52e2f6bc5239059e0b   # sha-0660283 (dev 2026-11-29: r28 bugs -- stats ad counts paid-placement only, ct = original channel topic for the sponsor sort; includes sha-599bf2b)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
