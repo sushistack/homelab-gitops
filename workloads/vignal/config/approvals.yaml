@@ -2307,6 +2307,46 @@ approve:
   - channel_id: UCaVlWHaATH9Xr6zBzAr9e-Q
     topic: music
     note: "scout:mention 구독 7280 롱폼 25/25 최근 업로드 2026-11-09"
+  # 정치 까는 여자 (scout 2026-11-29)
+  - channel_id: UC629N632JJX0GndRN5cXoYw
+    topic: news
+    note: "scout:popular 구독 11000 롱폼 50/50 최근 업로드 2026-11-29"
+  # 권대언입니다 KDU (scout 2026-11-29)
+  - channel_id: UCKEGv9-eyTQ9QKDCeVw4Nqw
+    topic: game
+    note: "scout:popular 구독 43300 롱폼 45/50 최근 업로드 2026-11-28"
+  # AI 비밀무기 | 직장인 AI 실전 공략 (scout 2026-11-29)
+  - channel_id: UCL7sfW_eJi2iE2iv01LmRiw
+    topic: tech
+    note: "scout:popular 구독 19600 롱폼 21/50 최근 업로드 2026-11-29"
+  # 정치 모임 (scout 2026-11-29)
+  - channel_id: UCOMC-HwThPNoTB1vXo9Ol6g
+    topic: news
+    note: "scout:popular 구독 10300 롱폼 50/50 최근 업로드 2026-11-29"
+  # AI학과 민둥이 | 요즘 AI 사용법 (scout 2026-11-29)
+  - channel_id: UCOzOcpGK6w8RM4bGnEI2e5g
+    topic: tech
+    note: "scout:popular 구독 16300 롱폼 27/50 최근 업로드 2026-11-29"
+  # AI점프 (scout 2026-11-29)
+  - channel_id: UCiZBoCQs4PQJRrdmaO3v5JQ
+    topic: tech
+    note: "scout:popular 구독 10500 롱폼 5/5 최근 업로드 2026-11-26"
+  # 피닉스박 다시보기 (scout 2026-11-29)
+  - channel_id: UCR2riK0yjf7bWxIZ7XFajSA
+    topic: game
+    note: "scout:featured 구독 12300 롱폼 50/50 최근 업로드 2026-11-26"
+  # 경계넘어 (scout 2026-11-29)
+  - channel_id: UCCAcRD2pbSHE6UVZ4GY75mw
+    topic: economy
+    note: "scout:mention 구독 8300 롱폼 44/50 최근 업로드 2026-11-29"
+  # 이춘근TV (scout 2026-11-29)
+  - channel_id: UCbCjcJ2G5zqZ5TBeN6DriPQ
+    topic: economy
+    note: "scout:mention 구독 454000 롱폼 46/50 최근 업로드 2026-11-27"
+  # 뜻밖의 마케팅 Unexpected Marketing (scout 2026-11-29)
+  - channel_id: UCbhK2RMLvR141b8P9appsjQ
+    topic: vlog
+    note: "scout:mention 구독 656000 롱폼 17/42 최근 업로드 2026-11-06"
 untrack: []
 
 # 2026-11-12 (user-approved, PERSONA15~18: 당뇨/당뇨병, 인공지능/AI split one subject's counts): duplicate subjects
