@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:ca406d569c8f7d716b0cf5efdfabdd3873d3010eaebf06f400c88a4f65b66fdb   # sha-bad05c2 (dev 2026-11-29: subject flows also counted in shorts -- trend 전체 · 숏폼 switch, r26 shorts creators)
+              image: ghcr.io/sushistack/vignal@sha256:fd77f44f18f565e1cf662e72fc170efaa5f95e2f8829eb520c53d20d64232126   # sha-672c0d8 (dev 2026-11-29: trending.json shorts list -- 숏폼 view picks from every subject with shorts this week, r27; also channel_stats 협찬 paste fields)
               args: ["publish-dev"]
               env:
                 - name: TZ

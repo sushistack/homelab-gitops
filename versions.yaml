@@ -138,7 +138,7 @@ workloads:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:ca406d569c8f7d716b0cf5efdfabdd3873d3010eaebf06f400c88a4f65b66fdb   # sha-bad05c2 (dev 2026-11-29: subject flows also counted in shorts -- trend 전체 · 숏폼 switch, r26 shorts creators)
+    image: ghcr.io/sushistack/vignal@sha256:fd77f44f18f565e1cf662e72fc170efaa5f95e2f8829eb520c53d20d64232126   # sha-672c0d8 (dev 2026-11-29: trending.json shorts list -- 숏폼 view picks from every subject with shorts this week, r27; also channel_stats 협찬 paste fields)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
