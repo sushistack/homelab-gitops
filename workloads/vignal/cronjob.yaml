@@ -65,7 +65,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:be89b05c6c022c186ee65e6cc7258a0b512d08673240b04224df4d76e4814845   # sha-2a9ce26 (main 2026-11-29, PR #122: tagging.shorts_top_per_l2 -- shorts tagged only as each level 2's weekly most viewed 20; otherwise = sha-1ac4d1f)
+              image: ghcr.io/sushistack/vignal@sha256:1ff20f7cc78c8fd9ad2c0966a18599c0c697e40940b7f0a1448de349bf7a6573   # sha-c7d5884 (main 2026-11-29, release PR #123: dev -> main; publisher vtopic_l2, shorts rows, channel stats, title match; same config)
               args: ["run"]
               env:
                 - name: TZ
