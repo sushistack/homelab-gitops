@@ -327,6 +327,7 @@ tagging:
   hold_hours: 24 # 2026-11-13 (user-approved, cost): 덜 찬 묶음은 영상이 모두 24시간 안이면 다음 run까지 기다려 채운다. 0 = 끔
   min_age_hours: 24 # 2026-11-24 (user-approved, cost): tag only videos 24h+ old at or above their channel median views (vignal PR #75); 0 = off
   hit_top: 10 # 2026-11-28 (user-approved): also tag the top 10 hits (views 2x+ the channel's same-format median, a day old) of each screen group -- topic x long/shorts x subscriber band -- past the three rules above, shorts included (vignal PR #108/#109). Measured on the prod DB: 2,647 backlog (~$0.3 once), ~440 a week (~$0.2/month). 0 = off
+  shorts_top_per_l2: 20 # 2026-11-29 (user-approved, cost-minimal): also tag the 20 most viewed shorts of the last 7 days (a day old) of each level 2 -- the video's own level 2, else the channel's -- past the three rules above; tagged shorts keep their rank, overlap with hit_top counts once (vignal docs/ops/topic-tagging.md). Dev snapshot: 963 backlog (~$0.11 once), ~1,300-1,600 a week (~$0.6-0.8/month). Only the prod collector runs the tag stage: takes effect once its image includes vignal 599bf2b4 (main release); older images ignore the key (non-strict loader). 0 = off
   channel_l2_share: 0.6 # tags pending 이 채널 2단계를 제안하는 비중
   subjects:
     hint_count: 10 # 2026-11-02 운영자(vignal Story 33.2): 프롬프트 힌트로 주는 채널 최근 30일 active 소재 수. 소재 추출을 끄려면 config/subject-types.yaml 을 ConfigMap 에서 뺀다
