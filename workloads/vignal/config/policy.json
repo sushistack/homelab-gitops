@@ -110,5 +110,12 @@
     "authority_ref": "2026-11-29 운영자 결정 (vignal docs/analysis/raw-mode-2026-11-29.md §5, decisions.md): 소재 라벨만 -- sync video_subjects, 영상 subject_ids, 채널 recent_subjects. 제목으로 한 vignal 자체 분류(g1-policy-review 범주 3, 'vignal 분류' 고지)로 prod 주제 라벨과 같은 판단선. 여러 채널에 걸친 개수·순서(흐름 파일, trending, 색인 channels_30d, coverage API 집계)는 subject_flow 뒤. 2026-11-30 prod 켬 (수집기 sha-1c2f6a9, 웹 1c2f6a95 반영 뒤)",
     "reviewed_at": "2026-11-29T00:00:00Z",
     "expires_at": "2027-02-27T00:00:00Z"
+  },
+  {
+    "feature": "video_counts",
+    "decision": "allowed",
+    "authority_ref": "2026-11-30 운영자 결정 B (vignal decisions.md): 영상 개수(목록 길이: 소재·분야·기간별 편수, 형식·길이·요일 시간별 편수, 제목 낱말 영상 수)만 보임. 채널 수·차이·배수·중앙값·순위·개수 순 목록은 subject_flow 등 뒤. G-5 Q12 미회신 상태의 해석 판단. 수집기 sha-bd6b300(meta 키) 반영과 함께 켬",
+    "reviewed_at": "2026-11-30T00:00:00Z",
+    "expires_at": "2027-02-28T00:00:00Z"
   }
 ]
