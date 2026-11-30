@@ -2824,3 +2824,104 @@ subjects:
     subject: s_7q4fnjxe
     into: s_izlengc2
     note: "Higgsfield → 힉스필드"
+  # 2026-11-30 r29h 홀드아웃: 지명이 사건(event)으로 분류된 소재 → place (retype, 이미지 sha-0f0166f 이후)
+  - action: retype
+    subject: s_4xqp7kh3
+    type: place
+    note: "후지산 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_364h4wit
+    type: place
+    note: "서문시장 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_afj6oxw2
+    type: place
+    note: "잠수교 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_cigbr3vq
+    type: place
+    note: "순천 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_cou2lzm6
+    type: place
+    note: "송도 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_d24hbvfc
+    type: place
+    note: "프랑스 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_elwqgjrt
+    type: place
+    note: "어린이대공원 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_365yhqaz
+    type: place
+    note: "호르무즈 해협 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_fdlxrdjv
+    type: place
+    note: "푸꾸옥 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_fhbcbsmm
+    type: place
+    note: "경복궁 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_gqjju5gq
+    type: place
+    note: "부산 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_hv7h2ley
+    type: place
+    note: "삿포로 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_hvbztsrx
+    type: place
+    note: "튀르키예 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_iea6zpt2
+    type: place
+    note: "네팔 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_mn5tdnl7
+    type: place
+    note: "노들섬 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_pwjlfqj2
+    type: place
+    note: "낙동강 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_srkltt4n
+    type: place
+    note: "페트라 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_tfepd6ug
+    type: place
+    note: "장가계 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_tzmovq33
+    type: place
+    note: "구룡마을 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_ujwtayyg
+    type: place
+    note: "조지아주 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_vrnrykdf
+    type: place
+    note: "광진구 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_wfom6zpe
+    type: place
+    note: "하와이 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_xdblnyjo
+    type: place
+    note: "미야코지마 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_ydqkxv6j
+    type: place
+    note: "울릉도 · 지명인데 event (r29h, claude)"
+  - action: retype
+    subject: s_isdatp5j
+    type: place
+    note: "동서트레일 · 지명인데 event (r29h, claude)"
