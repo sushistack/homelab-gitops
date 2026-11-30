@@ -78,6 +78,7 @@ Gluetun's own internal VPN reconnects, which happen during healthcheck restarts,
 
 - Default save path is `/data/downloads`.
 - Seeding stops at a ratio of 1.0 or after 7 days.
+- Network interface is bound to `tun0` (2026-11-30). Without the binding, libtorrent misses tun0 being recreated on a gluetun VPN reconnect (2026-11-28 23:03). It then sits at `dht_nodes: 0` with every torrent stuck in metaDL/stalled, and only a restart fixes it.
 - UPnP and random port are off. The listen port is pushed by gluetun's `VPN_PORT_FORWARDING_UP_COMMAND`, which relies on "bypass auth for localhost" being on.
 
 ## Wiring (set via the APIs on 2026-11-28)
