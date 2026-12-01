@@ -2965,3 +2965,20 @@ subjects:
     subject: s_isdatp5j
     type: place
     note: "동서트레일 · 지명인데 event (r29h, claude)"
+  # 2026-12-01 page-audit 3-2: same game/event/policy under two names (GTA6 vs Grand Theft Auto VI on /channels?s= and /start).
+  - action: merge
+    subject: s_gaks4bi7
+    into: s_g4ch3ujc
+    note: "Grand Theft Auto VI → GTA6 (page-audit 2026-12-01 3-2, claude)"
+  - action: merge
+    subject: s_4p3xekim
+    into: s_g4ch3ujc
+    note: "그랜드 테프트 오토 6 → GTA6 (page-audit 2026-12-01 3-2, claude)"
+  - action: merge
+    subject: s_u33imbhc
+    into: s_sdjc3owo
+    note: "아시아 프로야구 챔피언십 → APBC (page-audit 2026-12-01 3-2, claude)"
+  - action: merge
+    subject: s_5emvkq7t
+    into: s_fjyadb67
+    note: "KADIZ → 방공식별구역 (별칭 카디즈가 이미 여기 있음; page-audit 2026-12-01 3-2, claude)"
