@@ -2347,6 +2347,46 @@ approve:
   - channel_id: UCbhK2RMLvR141b8P9appsjQ
     topic: vlog
     note: "scout:mention 구독 656000 롱폼 17/42 최근 업로드 2026-11-06"
+  # 카스라이팅 (scout 2026-12-01)
+  - channel_id: UC9-QSBTF164fSdEbA4jOMSg
+    topic: cars
+    note: "scout:mention 구독 47100 롱폼 15/50 최근 업로드 2026-11-30"
+  # 블퇴기 | 블로그로 퇴사하기 (scout 2026-12-01)
+  - channel_id: UCStjGTS9-zfPbOeFT-8CRiQ
+    topic: vlog
+    note: "scout:popular 구독 14600 롱폼 30/50 최근 업로드 2026-11-28"
+  # 크라임넷 CrimeNet (scout 2026-12-01)
+  - channel_id: UCxluHoCg7gNWN0vwsbZx5lw
+    topic: news
+    note: "scout:popular 구독 23600 롱폼 14/50 최근 업로드 2026-11-29"
+  # 아루 (scout 2026-12-01)
+  - channel_id: UCaymcOFrAgOmTqLA8cluQDQ
+    topic: game
+    note: "scout:featured 구독 97600 롱폼 10/50 최근 업로드 2026-11-30"
+  # 단츄는 단바오야 (scout 2026-12-01)
+  - channel_id: UCLJ5sCmF93b3V6Y29FJKd3A
+    topic: issue
+    note: "scout:mention 구독 7750 롱폼 15/50 최근 업로드 2026-11-28"
+  # 채연이랑 (scout 2026-12-01)
+  - channel_id: UCcK-4j385cbvpt4blL_LztA
+    topic: web-drama
+    note: "scout:mention 구독 6610 롱폼 12/50 최근 업로드 2026-11-29"
+  # 김마늘 (scout 2026-12-01)
+  - channel_id: UCemUh2LDTX-GkyEJ4Lh3esw
+    topic: issue
+    note: "scout:mention 구독 8580 롱폼 18/23 최근 업로드 2026-11-24"
+  # 대한민국정부 (scout 2026-12-01)
+  - channel_id: UCev47mZSefA6nM--tDxcxVA
+    topic: cooking
+    note: "scout:mention 구독 317000 롱폼 4/50 최근 업로드 2026-11-10"
+  # 도른 에밀리 Emilie Dorn (scout 2026-12-01)
+  - channel_id: UCh0SoBL5L5bEz3Hk-mQ3Dtg
+    topic: economy
+    note: "scout:mention 구독 313000 롱폼 39/50 최근 업로드 2026-11-29"
+  # Netflix Korea 넷플릭스 코리아 (scout 2026-12-01)
+  - channel_id: UCiEEF51uRAeZeCo8CJFhGWw
+    topic: issue
+    note: "scout:mention 구독 3210000 롱폼 11/50 최근 업로드 2026-11-14"
 untrack: []
 
 # 2026-11-12 (user-approved, PERSONA15~18: 당뇨/당뇨병, 인공지능/AI split one subject's counts): duplicate subjects
