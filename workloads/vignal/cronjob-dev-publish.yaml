@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:48e26087bfb2ff8228c06d75b51deb6e01f5cfc44402a13d28ff36ee901cc839   # sha-bd6b300 (main 2026-11-30 = dev; subject_labels + video_counts keys in meta)
+              image: ghcr.io/sushistack/vignal@sha256:dd8b73bafd506fc9f313fca30ebaa4dcfea0cf6ad4af18b58571c5d35f46c12a   # sha-6965fa4 (dev 2026-12-01: page audit stage 3 -- related/co subjects need 2 shared channels + same main topic)
               args: ["publish-dev"]
               env:
                 - name: TZ
