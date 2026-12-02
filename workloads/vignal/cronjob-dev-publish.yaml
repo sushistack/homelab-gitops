@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:5c00af60ec276a1cb2977951c7dc984df9b06d1d4e44b9e6ee6755eebf5629f5   # sha-11a52ba (dev 2026-12-01: page audit 3-2 -- operator-listed official channels are clips in news too; includes sha-6965fa4)
+              image: ghcr.io/sushistack/vignal@sha256:85c2eaf76c175ceec2ed4e7917f074ed9fde71a560218715e37b0e4f719e8d1d   # sha-082174a (dev 2026-12-02: channels.json paid_30d -- pre-cap 30-day paid-placement count for the sponsor list; includes sha-11a52ba)
               args: ["publish-dev"]
               env:
                 - name: TZ

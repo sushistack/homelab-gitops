@@ -138,7 +138,7 @@ workloads:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:5c00af60ec276a1cb2977951c7dc984df9b06d1d4e44b9e6ee6755eebf5629f5   # sha-11a52ba (dev 2026-12-01: page audit 3-2 official clips)
+    image: ghcr.io/sushistack/vignal@sha256:85c2eaf76c175ceec2ed4e7917f074ed9fde71a560218715e37b0e4f719e8d1d   # sha-082174a (dev 2026-12-02: channels.json paid_30d for the sponsor list)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
