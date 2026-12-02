@@ -2387,6 +2387,46 @@ approve:
   - channel_id: UCiEEF51uRAeZeCo8CJFhGWw
     topic: issue
     note: "scout:mention 구독 3210000 롱폼 11/50 최근 업로드 2026-11-14"
+  # 피아노홀릭 (scout 2026-12-02)
+  - channel_id: UC85y9IG3xBMVZ4_fql2qqjQ
+    topic: music
+    note: "scout:mention 구독 96300 롱폼 6/50 최근 업로드 2026-11-30"
+  # 나유타 (scout 2026-12-02)
+  - channel_id: UCnUUx5um7SzSgv56Z7tNxNw
+    topic: game
+    note: "scout:mention 구독 43800 롱폼 9/50 최근 업로드 2026-12-02"
+  # 전하TV (scout 2026-12-02)
+  - channel_id: UC-_4xMBngRbDm-0_wEcHpoA
+    topic: game
+    note: "scout:popular 구독 15400 롱폼 47/50 최근 업로드 2026-12-02"
+  # 뉴브NEWVE (scout 2026-12-02)
+  - channel_id: UC-vNibpnLb8NTYjeTSYhFUw
+    topic: news
+    note: "scout:popular 구독 62600 롱폼 13/50 최근 업로드 2026-12-02"
+  # 렌 (scout 2026-12-02)
+  - channel_id: UC1P1pSjj0D_4bX2RteQLyuA
+    topic: game
+    note: "scout:popular 구독 96200 롱폼 49/50 최근 업로드 2026-12-02"
+  # 이순채 (scout 2026-12-02)
+  - channel_id: UC95FGKP5_1fhHer9tp2CKmQ
+    topic: beauty-life
+    note: "scout:popular 구독 21600 롱폼 1/1 최근 업로드 2026-11-25"
+  # IT덕후 (scout 2026-12-02)
+  - channel_id: UCQeuSpxjj_fnSMrsrnBmzcQ
+    topic: tech
+    note: "scout:popular 구독 13900 롱폼 10/50 최근 업로드 2026-12-02"
+  # 방데이지 Bang Daisy (scout 2026-12-02)
+  - channel_id: UCcwv7zVVD5Zj4Mylxj9I2EQ
+    topic: vlog
+    note: "scout:popular 구독 43100 롱폼 49/50 최근 업로드 2026-12-01"
+  # 수아Sofia (scout 2026-12-02)
+  - channel_id: UCfqwDHo6pTB2_xdvWX2mQcQ
+    topic: vlog
+    note: "scout:popular 구독 91500 롱폼 46/50 최근 업로드 2026-12-01"
+  # 스피드 라인 (scout 2026-12-02)
+  - channel_id: UCwi23Km_S9daGfzt0tHcyYw
+    topic: cars
+    note: "scout:popular 구독 69000 롱폼 37/50 최근 업로드 2026-12-01"
 untrack: []
 
 # 2026-11-12 (user-approved, PERSONA15~18: 당뇨/당뇨병, 인공지능/AI split one subject's counts): duplicate subjects
