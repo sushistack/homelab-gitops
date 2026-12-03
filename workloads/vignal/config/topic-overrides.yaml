@@ -2223,6 +2223,168 @@ channels:
     topic: living
     topic_l2: living/lv-tips
     note: "미란이네 리뷰 · 육아·살림 꿀템 (2026-11-26 협찬 후보 page-quality, r25p A8 뷰티 목록 점검 — 최근 제목 8개 확인, claude)"
+  - channel_id: UC7lUGKs7zjHqT6hnukf7PWQ
+    topic: game
+    note: "단지널 리액션 · 명조 등 게임 방송 다시보기, 애니 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCdOD5shqaV7bZoGjnQMEDJQ
+    topic: travel
+    note: "스테이픽 · 국내 온천·리조트 소개, 뷰티 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCPde4guD9yFBRzkxk2PatoA
+    topic: music
+    note: "ALL THE K-POP · 쇼챔피언 직캠 (음악 방송 무대) (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCV2BgVwCZIq4blwtZ3QoXdQ
+    topic: outdoor
+    note: "어영차바다야 플러스 · 바다낚시·어부 쇼츠 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCDWY_uaRLpA6TbYigipXuig
+    topic: living
+    note: "심플리레시피 · 소분·옷 정리·인테리어 살림 팁, 요리 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC6y6hbm6ryM6I4OTKhwqMaw
+    topic: celeb
+    note: "MTN STAR · 아이돌·연예 뉴스, 경제 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCGM8lqxkcF1mtZTqAqOTr4g
+    topic: music
+    note: "브금통장 · 무료 배경음악, 경제 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCuDldvhPJRC3dzBICSsfNJQ
+    topic: fitness
+    note: "서진원소장의 바른수면연구소 · 수면 건강 정보 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCbKJOytZLhGgXEroZSmhPDw
+    topic: living
+    note: "로멘토디자인스튜디오 · 인테리어 디테일 설명 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCZ3Ks3l8lidoWftkqmLwkZA
+    topic: living
+    note: "홈파베르 · 인테리어 시공·현장 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCM4rFS9nLw2AiBNiDWBNChg
+    topic: music
+    note: "오늘의 일기 Oneul · 브이로그용 무료 배경음악, 패션 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC47IpBsAbaZZbY9Ov_SCYIg
+    topic: travel
+    note: "헤르미 hermiona · 혼자 여행 기록·정보 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC86AuKBawrgBuEZIgiOo7hA
+    topic: beauty-life
+    note: "셀럽의 건강비결 · 스킨케어·피부 시술 정보 위주 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC_0Lu3O-qK_GygvJswgO1tg
+    topic: economy
+    note: "주식명가 · 종목 분석·대응, 운동 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC7oH_BYk5rSP0JF7IDn-jRQ
+    topic: music
+    note: "브금대통령 · 배경음악 플레이리스트, 게임 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCUXDKiEsZH9Kcad-hksAK7g
+    topic: sports
+    note: "홍인규 골프TV · 골프 라운딩 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCS9lFbRAURnwW3P8wEiDgAg
+    topic: sports
+    note: "세븐의 골프7래 · 골프 라운딩 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC6xDcxIbWgGxluRE9LwI0Fw
+    topic: game
+    note: "404 덩기덕 · 젠레스 존 제로·명조 게임 방송 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCt6yxtrzWq7m8fgA0-rqbdg
+    topic: game
+    note: "이춘향 다시보기 · 게임 방송 다시보기 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC2BwLjNh5xdRwvX3W2bikeA
+    topic: mystery
+    note: "날계란 · 김계란 미스터리·괴담 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCgg_GtwY403rCSIVcwf_KLQ
+    topic: music
+    note: "살림청 · 트로트 가수 무대 영상, 살림 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCmLSeqbYpDqebEwd5gpRmfA
+    topic: real-estate
+    note: "채널 탐라집 · 제주 주택 매매 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCluxY15SjbJg4RMMPKTdUgA
+    topic: living
+    note: "살림핫세 · 자취·살림 꿀템, 영화 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCk3bmbMO_M8qrpCFHTU__AA
+    topic: tech
+    note: "Producer dk · 헤드폰·이어폰·앰프 리뷰 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC10pPs0b1I5eQmD_7lcUrpg
+    topic: game
+    note: "노루킹 · 공포 게임 플레이 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCYKsnNbsTrHiTtsQW7zPeNA
+    topic: fitness
+    note: "마라트레이너 · 마라톤 훈련 정보, 뉴스 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCO983fjpWNwfFO9qSN6a2WA
+    topic: music
+    note: "위날 we nal · 가수 무대(위문열차) 영상 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCPglj7zGwmOlH8_31Tpgh8Q
+    topic: music
+    note: "한경arteTV · 클래식 공연 영상 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCAVdqlngIAxHtwlCA2hjv3A
+    topic: real-estate
+    note: "집코노미 · 부동산·주거 정보 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCT0tWflu8qIsyUZF3E6CjZQ
+    topic: science
+    note: "울림 · 최무영의 앎과삶 과학 강의 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCVJYk1n9MdioVVTl4Ne9Zjg
+    topic: science
+    note: "우주항공청 KASA · 우주항공 소식 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCqOBMLiSXIxDK7dAzpgB_tQ
+    topic: sports
+    note: "격시탈 MMA뉴스 · UFC·격투기 소식 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCRb2XUP2vG70O-L7QruVcPg
+    topic: cars
+    note: "랜드로버는 김팀장 · 랜드로버 판매·프로모션, 부동산 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCAm1JXQN3hGfBY3CxZiXDnQ
+    topic: history
+    note: "일상의인문학 · 문화재·역사 이야기 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCMzWnv9lk5zgpxhg7oRopfA
+    topic: economy
+    note: "2026 키움영웅전 · 주식 투자 대회 라이브, 스포츠 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCNymqCXr3sxL8dnmO_jScuA
+    topic: game
+    note: "주식회사 중계진 · 스타크래프트 대회 중계, 축구 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCUyfkq9e9ZfPzxOW5WQ9rzQ
+    topic: celeb
+    note: "MMTG 문명특급 · 연예인 토크 예능, 스포츠 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC25jfLoFWd8rQ2uueGrOLYA
+    topic: economy
+    note: "가사언박싱 · 상속·가족 법률 사연, 테크 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC7mma3z1UEAw6rrE8n2-JEg
+    topic: game
+    note: "꼰&잼 · 포켓몬 이야기 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCHBUoCjrPnOdlru1uaVLhHg
+    topic: web-drama
+    note: "Dreamina_PairScene · 회차형 숏드라마 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC4-X-58NbpfU-GVKI8fU4lw
+    topic: mukbang
+    note: "홍박사가전TV · 최근은 지역 맛집 쇼츠 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCrGVxTG1RqeDxkWCN5f_Tkg
+    topic: music
+    note: "Jerry Kim · 찬양곡·MR 음악 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCk4YPVS4zdVYVvDqQA7FVGQ
+    topic: science
+    note: "Flyingcamera 날으는카메라 · 드론·잠수함 등 과학기술 교양 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCGnUWBLtkdJ10Qnj46vlU3Q
+    topic: sports
+    note: "Jesus Yoon · F1 주간 리뷰 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCQmJoQzZ41ljRVJskpV6scw
+    topic: sports
+    note: "퍼플섹터 · F1 그랑프리 리뷰 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCP7p2SX81x6hEXnmVDCPR7g
+    topic: mukbang
+    note: "hoonilife 후니아재 · 먹방 쇼츠 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC5jHGolFUNHe0HsCJEKbb3g
+    topic: mukbang
+    note: "효닝 Hyoning · 지역 맛집 먹방 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCStjGTS9-zfPbOeFT-8CRiQ
+    topic: self-dev
+    note: "블퇴기 · 블로그 부업·퇴사 이야기 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCcpXmnQFXzRdChYn_cEgQpQ
+    topic: travel
+    note: "박소룡 · 국내 혼자 여행 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCLtULncuLfp9XrenYI7UThg
+    topic: game
+    note: "슬라이 · GTA6 게임 영상, 웹드라마 아님 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC5GGc-dM1qXXQDfllbODuEA
+    topic: movie-review
+    note: "멍냥이 잼반응 · 드라마 몰아보기 리뷰 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UCpcft4FJXgUjnxWoQYsl7Ug
+    topic: movie-review
+    note: "고몽 · 영화 줄거리 리뷰 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC6U9-wPhGRBaefaAbTWDOBQ
+    topic: music
+    note: "권인하 · 가수 커버·라이브 (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
+  - channel_id: UC_GYw_yph8H9ZwiqFrczHiw
+    topic: sports
+    note: "MZB Tennis · 테니스 레슨, 경제 아님 (영상 vtopic 표본 부족으로 쿼리엔 안 걸림) (2026-12-03 숫자 정확도 감사: 채널 주제 ≠ 영상 주제 다수결 60%+, 최근 제목 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
