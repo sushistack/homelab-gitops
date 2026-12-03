@@ -2638,6 +2638,12 @@ untrack:
     reason: other
     note: "scout 통과·구독자 9,830 (1만 미만, 2026-12-03 자동 편입 제외)"
 
+# 2026-12-03 (persona r29·r32 서도현: 리뷰·언박싱 잘 된 영상 1위가 AI 영상 제작 강좌) -- 사용법·강좌 세부로 고정.
+tag:
+  - video_id: o78IKvlMXaA
+    node: tech/tech-howto
+    note: "AI 영상 제작 강좌 — 리뷰·언박싱이 아니라 IT 사용법·강좌 (r32)"
+
 # 2026-11-12 (user-approved, PERSONA15~18: 당뇨/당뇨병, 인공지능/AI split one subject's counts): duplicate subjects
 # found by a shared name key (same type), wrong pairs removed by hand; each group merges into its most-linked subject.
 subjects:
