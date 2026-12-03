@@ -2427,7 +2427,216 @@ approve:
   - channel_id: UCwi23Km_S9daGfzt0tHcyYw
     topic: cars
     note: "scout:popular 구독 69000 롱폼 37/50 최근 업로드 2026-12-01"
-untrack: []
+untrack:
+  # 2026-12-03 (사용자 결정 11-22: 1만 미만 채널은 먼저 추적하지 않는다): 추적 상한 6,200 으로 열린 scout 자동 편입에서
+  # 구독자 1만 미만 scout 통과 후보 69개를 뺀다. 아직 추적 전이라 untrack 은 상태를 바꾸지 않고 자동 편입만 막는다.
+  - channel_id: UCLeIpAEj4eDopbXbBnW4lFA
+    reason: other
+    note: "scout 통과·구독자 1,090 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCUADBfdOKf5jhvlhADbgShQ
+    reason: other
+    note: "scout 통과·구독자 1,130 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCnd_NfRUxjpaLmelv62toKA
+    reason: other
+    note: "scout 통과·구독자 1,140 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCs-GYwI0uJokVuvdP4l8iiw
+    reason: other
+    note: "scout 통과·구독자 1,160 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCe9PLgtSOOOLnUcMLJOhy7w
+    reason: other
+    note: "scout 통과·구독자 1,190 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCnkatYMladkSqL8eEEi98mA
+    reason: other
+    note: "scout 통과·구독자 1,250 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCEjMbz1JNUZPwJ8RiQb1IZA
+    reason: other
+    note: "scout 통과·구독자 1,250 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UChSKnzxAZPu-Xr6LxnSOBNw
+    reason: other
+    note: "scout 통과·구독자 1,520 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCSgrwAm5HOr3QT3Cfr0SFkA
+    reason: other
+    note: "scout 통과·구독자 1,530 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC9KTJvyHkmIeJnu53ST5VnQ
+    reason: other
+    note: "scout 통과·구독자 1,700 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCblkpMJQVOkkfaP3g2_NEvQ
+    reason: other
+    note: "scout 통과·구독자 1,720 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCAU7X5T4lNWWEi_asdNQnog
+    reason: other
+    note: "scout 통과·구독자 1,900 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCZWN2YzrKY5VlbiLAvEhF9Q
+    reason: other
+    note: "scout 통과·구독자 1,910 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCP4HV4t35SdL0O1OG9-gO5w
+    reason: other
+    note: "scout 통과·구독자 1,950 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCjZzzHFAHh54bOq7GNbkjuA
+    reason: other
+    note: "scout 통과·구독자 2,270 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC9q7njvz6-yrQkxZPv3XYZQ
+    reason: other
+    note: "scout 통과·구독자 2,280 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCrZUh2UuzaMMPmmvs12UzFQ
+    reason: other
+    note: "scout 통과·구독자 2,300 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCwAqDy6YYgel9m9OeQTacbw
+    reason: other
+    note: "scout 통과·구독자 2,340 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCE0yQqVrrToYtWE82cFZyDg
+    reason: other
+    note: "scout 통과·구독자 2,380 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC1gZFtvBmCityuUorUEqsmw
+    reason: other
+    note: "scout 통과·구독자 2,470 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCGXmYIpDl-w99GA8axyfNYg
+    reason: other
+    note: "scout 통과·구독자 2,510 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCtVfCbr6g7p8dpqFjc_z18A
+    reason: other
+    note: "scout 통과·구독자 2,510 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCOxqlVNbkPgLX3HS2QVP8Pw
+    reason: other
+    note: "scout 통과·구독자 2,630 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCVxSH1CKMGZN_pkB8UXJTMQ
+    reason: other
+    note: "scout 통과·구독자 2,720 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC5kbF8xuh3UvmHo63eBduBg
+    reason: other
+    note: "scout 통과·구독자 2,720 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC7YWNzsw923uGPfzNyqqPbQ
+    reason: other
+    note: "scout 통과·구독자 2,930 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCv5qAeve5QqPwR7I4NiaCpg
+    reason: other
+    note: "scout 통과·구독자 2,950 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCj43fcOgrTln6hxHhkXxF3Q
+    reason: other
+    note: "scout 통과·구독자 2,960 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC-8EEBFGcN5ZZOObGxRC4DA
+    reason: other
+    note: "scout 통과·구독자 3,110 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCm4mcoIB0hWd-6uRP6DKhtA
+    reason: other
+    note: "scout 통과·구독자 3,150 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCpbMb4F4LDlULiMpgFBe91w
+    reason: other
+    note: "scout 통과·구독자 3,180 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCWGL9YxDngCNNJCl2dA6Hjg
+    reason: other
+    note: "scout 통과·구독자 3,330 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCutkNvtcLSb-ewywfH2vZCQ
+    reason: other
+    note: "scout 통과·구독자 3,430 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCT-NMHalinMT8KNot--9wvg
+    reason: other
+    note: "scout 통과·구독자 3,620 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCs2m40fA4YR8VEANgoxYNSA
+    reason: other
+    note: "scout 통과·구독자 3,890 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC_fM0q-uFUzrHrf3iWr7IBA
+    reason: other
+    note: "scout 통과·구독자 3,890 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCo10CnWHoTZM0SLSoppdqOQ
+    reason: other
+    note: "scout 통과·구독자 4,010 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCIkoBvmNvHOQRNaWHgAiFfQ
+    reason: other
+    note: "scout 통과·구독자 4,050 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCITcfHU-vhr-pti9mifObvA
+    reason: other
+    note: "scout 통과·구독자 4,270 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCKljZaH6jz8oA8FaMGTABAg
+    reason: other
+    note: "scout 통과·구독자 4,390 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC0uO6QEax6dSAd8b8-P5U5A
+    reason: other
+    note: "scout 통과·구독자 4,520 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCq2WDoKo7otLhMBIK0CqyuA
+    reason: other
+    note: "scout 통과·구독자 4,680 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCZMqBTut0088ELjWgZ1wiBw
+    reason: other
+    note: "scout 통과·구독자 5,030 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC6M1--o7dswVNsb3Dubk2VA
+    reason: other
+    note: "scout 통과·구독자 5,500 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC_ccriUquG2WGdTn6CyTAlA
+    reason: other
+    note: "scout 통과·구독자 5,980 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC84_f3MneocxMfDs8sm18CA
+    reason: other
+    note: "scout 통과·구독자 6,050 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UClaSyNS-RGE43J4kksgFT5g
+    reason: other
+    note: "scout 통과·구독자 6,170 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCMB_qJ7X2r1DXo0jG2azPCA
+    reason: other
+    note: "scout 통과·구독자 6,340 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCUQpP_4HHJPveWE3txinlxQ
+    reason: other
+    note: "scout 통과·구독자 6,550 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC3CCy6My3HYpOGvWzHr-hPw
+    reason: other
+    note: "scout 통과·구독자 6,590 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCD26gjdhgIfj45SbN4350ZQ
+    reason: other
+    note: "scout 통과·구독자 7,030 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCRliNCtHskfRqCIHN96ub7A
+    reason: other
+    note: "scout 통과·구독자 7,060 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCWqSVgerBygGBSNSuRAq_Fg
+    reason: other
+    note: "scout 통과·구독자 7,080 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCv96tpJDQo3Gx-pN0WjyzFA
+    reason: other
+    note: "scout 통과·구독자 7,160 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCz-1-6GsYN9DPkz5zxi61CA
+    reason: other
+    note: "scout 통과·구독자 7,310 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCqxB82YahkasgFOtIaLykVQ
+    reason: other
+    note: "scout 통과·구독자 7,340 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCvD1gu5wTw-LyjrAkYUwAgw
+    reason: other
+    note: "scout 통과·구독자 7,400 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCciIt_HHQdHiAy3pVKN1Ziw
+    reason: other
+    note: "scout 통과·구독자 7,670 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCBu35ahzA94clcZunyp3iMg
+    reason: other
+    note: "scout 통과·구독자 7,670 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC68GVdw1_ttyrk-gjjL8QPQ
+    reason: other
+    note: "scout 통과·구독자 7,820 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCVXCMce_J_EdLbTz-UD0d-Q
+    reason: other
+    note: "scout 통과·구독자 8,220 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCyRlJv071Hb0ezcb7aZ4XeQ
+    reason: other
+    note: "scout 통과·구독자 8,400 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCz9OpsTK2uPI_8Nds5TpG5g
+    reason: other
+    note: "scout 통과·구독자 8,670 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCAWsyy5_vW6wNZLSuDvcyyA
+    reason: other
+    note: "scout 통과·구독자 8,920 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UC4VGD9xFfwZnPc5OypM0OuQ
+    reason: other
+    note: "scout 통과·구독자 9,430 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCG90QwbnFDSkMPnKpRzNWnQ
+    reason: other
+    note: "scout 통과·구독자 9,570 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCUGQH4cJ6COrHK-9cozBR-g
+    reason: other
+    note: "scout 통과·구독자 9,710 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCZDYjXCEW_GfViXs_EzKtsQ
+    reason: other
+    note: "scout 통과·구독자 9,780 (1만 미만, 2026-12-03 자동 편입 제외)"
+  - channel_id: UCOpLG9-hWZuyaZQ_I4v63Iw
+    reason: other
+    note: "scout 통과·구독자 9,830 (1만 미만, 2026-12-03 자동 편입 제외)"
 
 # 2026-11-12 (user-approved, PERSONA15~18: 당뇨/당뇨병, 인공지능/AI split one subject's counts): duplicate subjects
 # found by a shared name key (same type), wrong pairs removed by hand; each group merges into its most-linked subject.
