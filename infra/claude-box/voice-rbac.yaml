@@ -20,3 +20,21 @@ kind: ClusterRoleBinding
 metadata: {name: claude-box-voice-view}
 roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: view}
 subjects: [{kind: ServiceAccount, name: voice, namespace: claude-box}]
+---
+# `view` covers namespaced objects only; the voice path also answers "are the nodes OK?" / "is Argo CD synced?".
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata: {name: claude-box-voice-read}
+rules:
+  - apiGroups: [""]
+    resources: [nodes]
+    verbs: [get, list, watch]
+  - apiGroups: [argoproj.io]
+    resources: [applications, applicationsets, appprojects]
+    verbs: [get, list, watch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata: {name: claude-box-voice-read}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: claude-box-voice-read}
+subjects: [{kind: ServiceAccount, name: voice, namespace: claude-box}]
