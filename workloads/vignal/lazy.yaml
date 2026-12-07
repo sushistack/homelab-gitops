@@ -1,0 +1,113 @@
+# vignal lazy (2026-12-07, user decision): the always-on service that reads a channel nobody tracks at the moment
+# a signed-in user asks for it (one channel page + one feed) and answers the web Worker with JSON. It keeps no
+# database and no volume. This is the collector's ONE public inbound (vignal AD-1 had none): the host answers only
+# GET /channel with the bearer token (VIGNAL_LAZY_TOKEN, also the Worker's LAZY_TOKEN secret) and /healthz.
+# Pacing, daily cap and the cool-off after a block come from config/collector.yaml `crawl`.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vignal-lazy
+spec:
+  replicas: 1                # one request stream from one address; never scale this out
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: vignal-lazy
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: vignal-lazy
+        app.kubernetes.io/component: lazy
+    spec:
+      automountServiceAccountToken: false
+      imagePullSecrets:
+        - name: ghcr-sushistack
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: vignal-lazy
+          image: ghcr.io/sushistack/vignal@sha256:345e3a9dd6f1faa6bbde9202edc32eb04360f7053b610afd62f25ee4af00c1ef   # sha-ce91fa7 (dev 2026-12-07)
+          args: ["lazy"]
+          env:
+            - name: TZ
+              value: Asia/Seoul
+            - name: VIGNAL_CONFIG_DIR
+              value: /config
+            - name: VIGNAL_LAZY_ADDR
+              value: ":8787"
+            - name: VIGNAL_LAZY_TOKEN
+              valueFrom: { secretKeyRef: { name: vignal-lazy, key: VIGNAL_LAZY_TOKEN } }
+          ports:
+            - name: http
+              containerPort: 8787
+          readinessProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 30
+          resources:
+            requests: { cpu: 10m, memory: 32Mi }
+            limits: { memory: 256Mi }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: config
+              mountPath: /config
+              readOnly: true
+      volumes:
+        - name: config
+          configMap:
+            name: vignal-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vignal-lazy
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: vignal-lazy
+  ports:
+    - name: http
+      port: 8787
+      targetPort: http
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: vignal-lazy-tls
+spec:
+  secretName: vignal-lazy-tls
+  dnsNames:
+    - "${SECRET:DOMAIN_VIGNAL_LAZY}"
+  issuerRef:
+    name: letsencrypt-prod
+    kind: ClusterIssuer
+---
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: vignal-lazy
+  annotations:
+    # public: external-dns publishes this host to CF DNS (the Worker reaches it through the tunnel)
+    external-dns.alpha.kubernetes.io/target: 761ca633-e9d6-4af8-8508-727bba00f0a9.cfargotunnel.com
+spec:
+  entryPoints:
+    - websecure
+  routes:
+    - match: Host(`${SECRET:DOMAIN_VIGNAL_LAZY}`)
+      kind: Rule
+      services:
+        - name: vignal-lazy
+          port: 8787
+  tls:
+    secretName: vignal-lazy-tls
