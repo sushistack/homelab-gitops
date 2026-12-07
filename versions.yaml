@@ -129,6 +129,11 @@ workloads:
     # homelab-dash runner scale set; same chart + runner image as arc-runners-vignal.
     chartVersion: 0.15.1
     image: ghcr.io/actions/actions-runner:2.338.2
+  arc-runners-voice-gw:
+    manifest: argocd/apps/arc-runners-voice-gw.yaml
+    # voice-gw runner scale set; same chart + runner image as arc-runners-vignal.
+    chartVersion: 0.15.1
+    image: ghcr.io/actions/actions-runner:2.338.2
   vignal:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).

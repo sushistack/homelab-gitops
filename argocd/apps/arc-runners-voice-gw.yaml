@@ -1,0 +1,55 @@
+# voice-gw's runner scale set `voice-gw-k3s` — CI of github.com/sushistack/voice-gw (PRIVATE repo
+# only; see arc-runners-vignal.yaml for why). Ephemeral pod per job, 0 when idle. No Docker: the CI builds
+# the image with crane. Reuses the `arc-github` GitHub App secret in ns arc-runners (owned by the
+# arc-runners-vignal app's infra/arc-runners source) — the App installation must include voice-gw.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: arc-runners-voice-gw
+  namespace: argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: "3"   # after the controller's CRDs (wave 0)
+spec:
+  project: homelab
+  sources:
+    - repoURL: ghcr.io/actions/actions-runner-controller-charts   # OCI; declared in arc-oci-repo.yaml
+      chart: gha-runner-scale-set
+      targetRevision: 0.15.1   # == versions.yaml arc-runners-voice-gw.chartVersion
+      helm:
+        releaseName: voice-gw-k3s
+        values: |
+          githubConfigUrl: https://github.com/sushistack/voice-gw
+          githubConfigSecret: arc-github
+          runnerScaleSetName: voice-gw-k3s
+          minRunners: 0
+          # Shares k3s-cp-3 (10 vCPU / 18 GiB on pve-k12; 6 until 2026-11-27) with the vignal runners.
+          maxRunners: 1
+          controllerServiceAccount:
+            namespace: arc-systems
+            name: arc-gha-rs-controller
+          template:
+            spec:
+              # CI runs on k3s-cp-3 = the pve-k12 host (dev/CI machine), never next to services on pve.
+              nodeSelector:
+                kubernetes.io/hostname: k3s-cp-3
+              containers:
+                - name: runner
+                  image: ghcr.io/actions/actions-runner:2.338.2   # == versions.yaml arc-runners-voice-gw.image
+                  command: ["/home/runner/run.sh"]
+                  resources:
+                    requests:
+                      cpu: 500m
+                      memory: 1Gi
+                    limits:
+                      # No CPU limit (see arc-runners-vignal.yaml).
+                      memory: 2Gi   # pip --target + model download
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: arc-runners
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+      - ServerSideApply=true
