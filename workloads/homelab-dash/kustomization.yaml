@@ -8,6 +8,7 @@ resources:
   - certificate.yaml # letsencrypt-prod DNS-01
   - sealedsecret-ghcr.yaml # ghcr-sushistack: pull cred for the PRIVATE image (re-sealed for ns homelab-dash)
   - sealedsecret-pve.yaml # pve-api: read-only Proxmox token (PVEAuditor) for /pve/resources
+  - sealedsecret-vignal-lazy.yaml # vignal-lazy: "Bearer <token>" for the vignal tab (/vignal/lazy -> vignal lazy /status)
 labels:
   - includeSelectors: false
     pairs:
