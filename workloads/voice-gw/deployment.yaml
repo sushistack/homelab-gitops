@@ -1,0 +1,66 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: voice-gw
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate   # exactly one gateway holds the device connection
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: voice-gw
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: voice-gw
+    spec:
+      imagePullSecrets:
+        - name: ghcr-sushistack   # PRIVATE ghcr.io/sushistack/* (re-sealed for ns voice-gw)
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+      containers:
+        - name: voice-gw
+          image: ghcr.io/sushistack/voice-gw@sha256:2e9a7a06e8b2fc9cdd851dc7c6be703b05b42012fa6aae238bee2a6e5d6046b7   # sha-40d3672 (self-hosted CI, crane)
+          ports:
+            - containerPort: 8765
+          env:
+            - name: TZ
+              value: Asia/Seoul
+            - name: CLAUDE_BOX_KEY
+              value: /secrets/ssh/ssh_key
+            - name: CLAUDE_BOX_KNOWN_HOSTS
+              value: /secrets/ssh/known_hosts
+            - name: WAKE_THRESHOLD
+              value: "0.5"   # calibration knob: raise on false wakes
+          envFrom:
+            - secretRef:
+                name: voice-gw-env   # DASHSCOPE_API_KEY, QWEN_WORKSPACE_ID, DEVICE_TOKEN, CLAUDE_BOX_HOST
+          volumeMounts:
+            - name: ssh
+              mountPath: /secrets/ssh
+              readOnly: true
+          resources:
+            requests:
+              cpu: 200m
+              memory: 256Mi
+            limits:
+              memory: 768Mi   # onnxruntime + wake models; no CPU limit (house rule)
+          startupProbe:
+            tcpSocket:
+              port: 8765
+            failureThreshold: 30
+            periodSeconds: 5
+          readinessProbe:
+            tcpSocket:
+              port: 8765
+          livenessProbe:
+            tcpSocket:
+              port: 8765
+      volumes:
+        - name: ssh
+          secret:
+            secretName: voice-gw-ssh
+            defaultMode: 0440

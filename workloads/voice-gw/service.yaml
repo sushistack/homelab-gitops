@@ -1,0 +1,13 @@
+# Raw WebSocket from the ESP32 on the LAN; k3s servicelb exposes 8765 on every node (no Ingress/TLS: LAN-only, single device).
+apiVersion: v1
+kind: Service
+metadata:
+  name: voice-gw
+spec:
+  type: LoadBalancer
+  selector:
+    app.kubernetes.io/name: voice-gw
+  ports:
+    - name: ws
+      port: 8765
+      targetPort: 8765

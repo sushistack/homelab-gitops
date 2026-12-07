@@ -33,6 +33,9 @@ spec:
           # homelab-dash: THIRD hand-written exception (Image Updater annotations), argocd/apps/homelab-dash.yaml.
           - path: workloads/homelab-dash
             exclude: true
+          # voice-gw: FOURTH hand-written exception (Image Updater annotations), argocd/apps/voice-gw.yaml.
+          - path: workloads/voice-gw
+            exclude: true
   template:
     metadata:
       name: '{{.path.basename}}'
