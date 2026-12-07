@@ -23,7 +23,7 @@ spec:
         fsGroup: 1000
       containers:
         - name: voice-gw
-          image: ghcr.io/sushistack/voice-gw@sha256:2e9a7a06e8b2fc9cdd851dc7c6be703b05b42012fa6aae238bee2a6e5d6046b7   # sha-40d3672 (self-hosted CI, crane)
+          image: ghcr.io/sushistack/voice-gw@sha256:892a1e4ca6cb12197e86c9783dc6cfc4e798d48156376d60bbac0c362f2e476e   # sha-cfdf6ca (self-hosted CI, crane)
           ports:
             - containerPort: 8765
           env:
@@ -48,16 +48,20 @@ spec:
               memory: 256Mi
             limits:
               memory: 768Mi   # onnxruntime + wake models; no CPU limit (house rule)
+          # httpGet /healthz: a bare tcpSocket probe makes websockets log a handshake traceback every period.
           startupProbe:
-            tcpSocket:
+            httpGet:
+              path: /healthz
               port: 8765
             failureThreshold: 30
             periodSeconds: 5
           readinessProbe:
-            tcpSocket:
+            httpGet:
+              path: /healthz
               port: 8765
           livenessProbe:
-            tcpSocket:
+            httpGet:
+              path: /healthz
               port: 8765
       volumes:
         - name: ssh
