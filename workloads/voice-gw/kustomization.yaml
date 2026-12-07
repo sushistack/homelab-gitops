@@ -4,9 +4,9 @@ resources:
   - namespace.yaml
   - deployment.yaml
   - service.yaml
-  - sealedsecret-env.yaml   # voice-gw-env: Qwen key/workspace, device token, claude-box host
-  - sealedsecret-ssh.yaml   # voice-gw-ssh: forced-command key for claude-box + known_hosts
-  - sealedsecret-ghcr.yaml  # ghcr-sushistack: pull cred for the PRIVATE image (re-sealed for ns voice-gw)
+  - sealedsecret-env.yaml # voice-gw-env: Qwen key/workspace, device token, claude-box host
+  - sealedsecret-ssh.yaml # voice-gw-ssh: forced-command key for claude-box + known_hosts
+  - sealedsecret-ghcr.yaml # ghcr-sushistack: pull cred for the PRIVATE image (re-sealed for ns voice-gw)
 labels:
   - includeSelectors: false
     pairs:
@@ -17,4 +17,4 @@ labels:
 # Live image = this override, written by Argo CD Image Updater (argocd/apps/voice-gw.yaml).
 images:
   - name: ghcr.io/sushistack/voice-gw
-    digest: sha256:2e9a7a06e8b2fc9cdd851dc7c6be703b05b42012fa6aae238bee2a6e5d6046b7
+    digest: sha256:892a1e4ca6cb12197e86c9783dc6cfc4e798d48156376d60bbac0c362f2e476e
