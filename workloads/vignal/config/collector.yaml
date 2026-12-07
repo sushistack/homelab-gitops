@@ -372,3 +372,19 @@ subjects:
   trending_new_days: 7 # [ASSUMPTION] 트렌드: 이 일수 안에 처음 다룬 채널 수로 정렬
   trending_max_age_days: 30 # 트렌드: 첫 등장이 이 일수 이내인 소재만. 2026-11-04 운영자 14→30(수집 범위 30일과 같게)
   max_subject_files: 300 # [ASSUMPTION] subjects/{id}.json 상한 (AD-32 조각 예산). 넘으면 channels_30d 내림차순으로 자르고 실행 요약 publish_subjects_truncated 에 남긴다
+
+# 공개 페이지 수집(vignal internal/source/crawl). enabled 는 정기 수집을 API 대신 공개 페이지로 돌리는 스위치이고 꺼 둔다
+# (YouTube 심사 건이 닫힌 뒤 결정). 2026-12-07 사용자 결정으로 `vignal lazy` 서비스(lazy.yaml)만 이 값들을 쓴다:
+# 요청 사이 간격, 막힘 뒤 쉬는 시간, 하루 상한. 이 키를 모르는 이미지는 무시한다.
+crawl:
+  enabled: false
+  daily_cap: 9000
+  feeds_per_run: 1500
+  pages_per_run: 800
+  min_gap_ms: 3000
+  jitter_ms: 3000
+  page_every_hours: 24
+  cooloff_hours: 6
+  lazy:
+    daily_cap: 1000 # UTC 하루 요청 상한(조회 1건 = 요청 2번 → 500건). dev 확인 단계라 작게 시작
+    cache_minutes: 360
