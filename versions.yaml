@@ -137,7 +137,7 @@ workloads:
   voice-gw:
     manifest: workloads/voice-gw/deployment.yaml
     # Own app (github.com/sushistack/voice-gw, private), built by its CI `image` job -> GHCR (amd64).
-    image: ghcr.io/sushistack/voice-gw@sha256:2e9a7a06e8b2fc9cdd851dc7c6be703b05b42012fa6aae238bee2a6e5d6046b7   # sha-40d3672
+    image: ghcr.io/sushistack/voice-gw@sha256:892a1e4ca6cb12197e86c9783dc6cfc4e798d48156376d60bbac0c362f2e476e   # sha-cfdf6ca
   vignal:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).

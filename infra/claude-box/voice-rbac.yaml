@@ -1,0 +1,22 @@
+# Voice path (Toki speaker -> voice-gw -> ssh `toki@claude-box` -> `claude -p`) — READ-ONLY, by owner
+# decision (2026-12-07): a misheard voice command must never change the cluster. Separate unix user
+# `toki` on claude-box (no sudo, no access to dev's admin kubeconfig/ssh keys) uses this SA via
+# /home/toki/.kube/config. Built-in `view`: no Secrets, no writes.
+# Token: filled by the token controller; rotate = delete the Secret, let ArgoCD recreate, rebuild the kubeconfig.
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: voice, namespace: claude-box}
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: voice-token
+  namespace: claude-box
+  annotations: {kubernetes.io/service-account.name: voice}
+type: kubernetes.io/service-account-token
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata: {name: claude-box-voice-view}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: view}
+subjects: [{kind: ServiceAccount, name: voice, namespace: claude-box}]
