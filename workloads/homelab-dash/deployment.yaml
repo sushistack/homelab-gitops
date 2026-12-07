@@ -33,6 +33,14 @@ spec:
                 secretKeyRef:
                   name: pve-api
                   key: PVE_AUTH
+            # vignal tab: the on-request look-up service's day counters (in-cluster Service, its bearer token).
+            - name: VIGNAL_LAZY_URL
+              value: http://vignal-lazy.vignal.svc.cluster.local:8787
+            - name: VIGNAL_LAZY_AUTH
+              valueFrom:
+                secretKeyRef:
+                  name: vignal-lazy
+                  key: VIGNAL_LAZY_AUTH
           readinessProbe:
             httpGet:
               path: /healthz
