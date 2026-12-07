@@ -31,6 +31,8 @@ spec:
               value: Asia/Seoul
             - name: USER
               value: voice-gw   # uid 1000 has no passwd entry; asyncssh needs a local username (getpass)
+            - name: CLAUDE_BOX_USER
+              value: toki   # restricted user on claude-box: no sudo, view-only kubeconfig (infra/claude-box/voice-rbac.yaml)
             - name: CLAUDE_BOX_KEY
               value: /secrets/ssh/ssh_key
             - name: CLAUDE_BOX_KNOWN_HOSTS
