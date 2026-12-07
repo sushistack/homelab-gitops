@@ -1422,9 +1422,8 @@ channels:
     topic_l2: vlog/family
     note: "비단한생활 Bidanway · vlog -> vlog/family, 초보엄마 육아 (2026-11-15 수동 검수, claude)"
   - channel_id: UCFNUGAiaGRgzVCXrjVoe1Hw
-    topic: sports
-    topic_l2: sports/golf
-    note: "이민정 MJ · vlog -> sports, 골프 영상 위주 (2026-11-15 수동 검수, claude)"
+    topic: celeb
+    note: "이민정 MJ · 배우 본인 채널, 가족·연예 쇼츠가 골프보다 많음. 골프에 두니 레슨 채널 잘 된 영상 위쪽을 차지 (2026-12-07 페르소나 r29h c18, claude; 이전 11-15 sports/golf)"
   - channel_id: UCvM5JKYxej9DF4Knsx7u8jQ
     topic: fitness
     topic_l2: fitness/health-info
