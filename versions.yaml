@@ -134,6 +134,10 @@ workloads:
     # voice-gw runner scale set; same chart + runner image as arc-runners-vignal.
     chartVersion: 0.15.1
     image: ghcr.io/actions/actions-runner:2.338.2
+  voice-gw:
+    manifest: workloads/voice-gw/deployment.yaml
+    # Own app (github.com/sushistack/voice-gw, private), built by its CI `image` job -> GHCR (amd64).
+    image: ghcr.io/sushistack/voice-gw@sha256:2e9a7a06e8b2fc9cdd851dc7c6be703b05b42012fa6aae238bee2a6e5d6046b7   # sha-40d3672
   vignal:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).

@@ -1,0 +1,33 @@
+# HAND-WRITTEN Application for voice-gw — Image Updater config lives in annotations (same reason as homelab-dash).
+# workloads/voice-gw is EXCLUDED from the `workloads` ApplicationSet so only this one exists.
+# Flow: push to voice-gw main -> CI (ARC voice-gw-k3s) pushes sha-<7> and repins :latest -> updater commits the
+# digest into workloads/voice-gw/kustomization.yaml -> Argo CD syncs. Revert = git revert of that commit.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: voice-gw
+  namespace: argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: "3"
+    argocd-image-updater.argoproj.io/image-list: voicegw=ghcr.io/sushistack/voice-gw:latest
+    argocd-image-updater.argoproj.io/voicegw.update-strategy: digest
+    argocd-image-updater.argoproj.io/write-back-method: git:secret:argocd/git-creds
+    argocd-image-updater.argoproj.io/git-branch: master
+    argocd-image-updater.argoproj.io/write-back-target: kustomization
+    argocd-image-updater.argoproj.io/voicegw.pull-secret: pullsecret:argocd/ghcr-sushistack
+spec:
+  project: homelab
+  source:
+    repoURL: https://github.com/sushistack/homelab-gitops.git
+    targetRevision: HEAD
+    path: workloads/voice-gw
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: voice-gw
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+      - ServerSideApply=true
