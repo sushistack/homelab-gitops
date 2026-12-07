@@ -31,7 +31,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: vignal-lazy
-          image: ghcr.io/sushistack/vignal@sha256:345e3a9dd6f1faa6bbde9202edc32eb04360f7053b610afd62f25ee4af00c1ef   # sha-ce91fa7 (dev 2026-12-07)
+          image: ghcr.io/sushistack/vignal@sha256:aa1d0fa49c2df39a99173cc3c419fb37813717659217e7f6062b36a56e04156a   # sha-419675b (dev 2026-12-07: /status + ntfy alerts)
           args: ["lazy"]
           env:
             - name: TZ
@@ -42,6 +42,11 @@ spec:
               value: ":8787"
             - name: VIGNAL_LAZY_TOKEN
               valueFrom: { secretKeyRef: { name: vignal-lazy, key: VIGNAL_LAZY_TOKEN } }
+            # Alerts go to the collector's ntfy topic: a block, the daily cap, a burst of failed reads.
+            - name: NTFY_URL
+              valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_URL } }
+            - name: NTFY_TOKEN
+              valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_TOKEN } }
           ports:
             - name: http
               containerPort: 8787
