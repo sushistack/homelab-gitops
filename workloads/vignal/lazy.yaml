@@ -8,7 +8,10 @@ kind: Deployment
 metadata:
   name: vignal-lazy
 spec:
-  replicas: 1                # one request stream from one address; never scale this out
+  # 2026-12-08 (user decision): 0 = off. The YouTube quota application was approved that day (35,000 units/day,
+  # audit possible) and the service reads public pages, which an API client must not do (Developer Policies
+  # III.E.6). vignal goes on with the API; this stays as a kept-up fallback. Back on = 1 (never more than 1).
+  replicas: 0
   strategy:
     type: Recreate
   selector:
