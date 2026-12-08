@@ -1,6 +1,6 @@
 # vignal lazy (2026-12-07, user decision): the always-on service that reads a channel nobody tracks at the moment
 # a signed-in user asks for it (one channel page + one feed) and answers the web Worker with JSON. It keeps no
-# database and no volume. This is the collector's ONE public inbound (vignal AD-1 had none): the host answers only
+# database (only a scratch quota ledger in an emptyDir). This is the collector's ONE public inbound (vignal AD-1 had none): the host answers only
 # GET /channel with the bearer token (VIGNAL_LAZY_TOKEN, also the Worker's LAZY_TOKEN secret) and /healthz.
 # Pacing, daily cap and the cool-off after a block come from config/collector.yaml `crawl`.
 apiVersion: apps/v1
@@ -8,10 +8,10 @@ kind: Deployment
 metadata:
   name: vignal-lazy
 spec:
-  # 2026-12-08 (user decision): 0 = off. The YouTube quota application was approved that day (35,000 units/day,
-  # audit possible) and the service reads public pages, which an API client must not do (Developer Policies
-  # III.E.6). vignal goes on with the API; this stays as a kept-up fallback. Back on = 1 (never more than 1).
-  replicas: 0
+  # 2026-12-08 (user decision): on again, reading through the YouTube Data API (config crawl.lazy.source: api,
+  # three or four quota units a look-up). Page reading stays in the image as a fallback (source: pages) and must not
+  # be switched on while vignal is an API client (Developer Policies III.E.6). Never more than 1 replica.
+  replicas: 1
   strategy:
     type: Recreate
   selector:
@@ -34,7 +34,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: vignal-lazy
-          image: ghcr.io/sushistack/vignal@sha256:aa1d0fa49c2df39a99173cc3c419fb37813717659217e7f6062b36a56e04156a   # sha-419675b (dev 2026-12-07: /status + ntfy alerts)
+          image: ghcr.io/sushistack/vignal@sha256:f82f90b136b7464361fd875215276dcd5d05a3ff6d5ce11101e900f1520e918b   # sha-9aaa89a (dev 2026-12-08: look-ups through the Data API)
           args: ["lazy"]
           env:
             - name: TZ
@@ -45,6 +45,10 @@ spec:
               value: ":8787"
             - name: VIGNAL_LAZY_TOKEN
               valueFrom: { secretKeyRef: { name: vignal-lazy, key: VIGNAL_LAZY_TOKEN } }
+            - name: YOUTUBE_API_KEY   # the Data API key the batch collector uses
+              valueFrom: { secretKeyRef: { name: vignal-secrets, key: YOUTUBE_API_KEY } }
+            - name: TMPDIR            # its own quota ledger lives in a scratch database here
+              value: /tmp
             # Alerts go to the collector's ntfy topic: a block, the daily cap, a burst of failed reads.
             - name: NTFY_URL
               valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_URL } }
@@ -71,10 +75,14 @@ spec:
             - name: config
               mountPath: /config
               readOnly: true
+            - name: tmp
+              mountPath: /tmp
       volumes:
         - name: config
           configMap:
             name: vignal-config
+        - name: tmp
+          emptyDir: {}
 ---
 apiVersion: v1
 kind: Service

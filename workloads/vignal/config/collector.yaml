@@ -386,5 +386,6 @@ crawl:
   page_every_hours: 24
   cooloff_hours: 6
   lazy:
-    daily_cap: 1000 # UTC 하루 요청 상한(조회 1건 = 요청 2번 → 500건). dev 확인 단계라 작게 시작
+    source: api # 2026-12-08 사용자 결정: YouTube Data API 로 읽는다(조회 1건 = 3~4 유닛). pages(공개 페이지 읽기)는 예비 경로이고 켜지 않는다
+    daily_cap: 2000 # UTC 하루 상한(api 면 유닛 → 조회 약 500~660건). 정기 수집의 quota.daily_cap 과 따로 센다. 프로젝트 쿼터는 하루 35,000
     cache_minutes: 360
