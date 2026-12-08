@@ -353,8 +353,8 @@ video_themes:
 # llm: 블록과 GEMINI_API_KEY 를 공유한다. 운영자가 G-5 회신과
 # 품질 확인 100장×3회(docs/ops/observe-tags.md)를 본 뒤에만 켠다.
 observe_tags:
-  enabled: false
-  max_per_run: 50 # [ASSUMPTION] 호출량 월 ~2,000건 (분석 문서 §3.3)
+  enabled: true # 2026-12-08 사용자 결정: prod 를 dev 와 같게 (policy observe_tags 도 allowed)
+  max_per_run: 500 # 2026-12-08: 50→500, 처음 밀린 분량을 며칠 안에 채우려고. dev 실측 50건 ≈ 입력 8만·출력 8천 토큰(약 $0.03). 밀린 분량이 끝나면 새 영상만큼만 돈다
 
 # 평소보다 잘된 영상의 기준 (FR-85/86). 28.2 가 실측 분포로 이 값을 문서화한다.
 highlights:
