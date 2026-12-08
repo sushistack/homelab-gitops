@@ -9,7 +9,8 @@
 # 상한 = min(daily_cap, 0.8 × 10,000). daily_cap 은 이 값 자체다.
 # search.list 버킷 예산은 MVP 에서 0(발굴은 운영자 큐레이션 + 추적 요청).
 quota:
-  daily_cap: 8000
+  project_daily: 35000 # 2026-12-08 YouTube 승인: 하루 35,000 유닛, 6개월(~2027-06-08, 그 전에 재신청). 상한은 min(daily_cap, 이 값의 90%)
+  daily_cap: 31500 # 2026-12-08 사용자 결정: 프로젝트 쿼터의 90%. 요청 시 조회(crawl.lazy.daily_cap 2,000)는 따로 센다 → 합계 33,500. 이전 8000
   unit_costs:
     channels.list: 1
     channelSections.list: 1 # scout featured 경로
@@ -32,7 +33,7 @@ caps:
   channels_per_run: 900 # AD-8 산술 U(C) ≈ 8.82·C, 예산 8,000 ⇒ C ≲ 900
   alerts_per_run: 20 # [ASSUMPTION] 스파인 미기재, report 실행당 알림 발송 상한
   alert_dedupe_hours: 24
-  max_tracked_channels: 6200 # 2026-12-03 운영자(사용자 결정: 낭비 유닛 제거, 추적 최대화): 4600→6200. 실측 11-26..12-02: unified 6,383~7,257 중 scout 2,000(scout 는 unified 에도 함께 차감) → 수집만 4,383~5,257 / 추적 ~4,870 = 최대 1.08 유닛/채널 → 6,200 에서 ~6,700 < 8,000(코드 상한), 남는 ~1,300 은 scout·신규 편입 첫 수집. 11-26 부터 매 run scout_auto_skipped=cap_reached(통과 후보 249개 대기, scout 2,000/일이 편입 0). 이전: 2026-11-21 운영자(사용자 결정: 분야별 5만 미만 추적 확대): 4150→4600, 요리·살림·게임·뷰티 1만~5만 시드 453개(vignal docs/ops/seeds/seed-2026-11-21.yaml). vignal estimate(11-13..19 실측 1.58 유닛/채널): 4,650에서 ~7,350/일 < 8,000. 이전: 2026-11-14 운영자: 3700→4150 (얇은 장르 시드 223+160, 추적 3,718 → ~4,100; ~1.25 유닛/채널 → ~5,190/일 + scout 2,000 < 8,000). 이전: 2026-11-11 운영자: 3500→3700 (시드 w3·w4 를 오늘 밤 앞당겨 넣기, ~1.25 유닛/채널 → ~4,600/일 + scout 2,000 < 8,000). 이전: 2026-11-09 운영자: 3000→3500 (추적 채널 늘리기, 실측 ~1.25 유닛/채널 → ~4,400/일 + scout 2,000 < 8,000). 이전: 2026-11-04 운영자: 1673→3000 (최적화 뒤 실측 약 1.25 유닛/채널, 쿼터 증설 근거 확보. vignal docs/ops/scale.md 6절)
+  max_tracked_channels: 18000 # 2026-12-08 사용자 결정: 쿼터 35,000 에 맞춰 6200 → 18000 (standard 자리 수와 같은 값, 채널당 하루 약 1.4 유닛 실측 기준)
   # discover videoCount 게이트(vignal cbff39c). channels.list(50개당 1 유닛)로 videoCount 를 먼저 보고 지난 페이징 때와
   # 같고 마지막 페이징이 이 시간 안이면 playlistItems.list 를 건너뛴다. 0 = 끔. 2026-10-28 운영자: 켬
   discover_full_every_hours: 72 # 2026-10-29 운영자: 24→72 (쿼터 최적화 1단계)
@@ -308,7 +309,7 @@ scout:
 llm:
   model: gemini-3.1-flash-lite # D-42: 분류 작업이라 경량 모델. 2026-10-26 100장×3회에서 2.5 Flash-Lite 는 응답 ~43% 파싱 실패, 3.1 Flash-Lite 는 100% 파싱
   thinking_level: minimal # 비우면 thinkingConfig 를 보내지 않는다. Gemini 3 계열은 끌 수 없어 지원 최저값을 적는다
-  monthly_budget_usd: 30 # 2026-11-09 운영자: 50→30 (실측 월 ~$2.6, 3,500채널 ~$6~7 + 신규 채널 일회성). 이전: 2026-10-29 운영자: 10→50 (H-5 월 10만원, vignal D-44). [ASSUMPTION] 이달 사용액 + 진행 중 추정 + 이번 job 추정이 넘으면 그 job 부터 새 제출을 멈춘다
+  monthly_budget_usd: 60 # 2026-12-08 사용자 결정: 30 → 60. 실측 12-01~12-07 주 $2.77(4,997채널, 월 약 $12) → 18,000채널이면 월 약 $43 + 새 채널 일회성
   batch:
     max_items: 100 # 작업 1건당 요청 수 (본문은 20MB 미만으로도 제한)
     jobs_per_run: 25 # 2026-10-29 운영자(vignal Story 30.5): run 당 Batch 작업 상한. 2500 ÷ max_items 100
