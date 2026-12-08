@@ -1,59 +1,59 @@
 [
   {
     "feature": "observed_velocity",
-    "decision": "disabled",
-    "authority_ref": "G-1 2026-09-29 (docs/analysis/g1-policy-review.md #3): derived metric, needs derived-metrics-policy acceptance | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply",
-    "reviewed_at": "2026-09-29T00:00:00Z",
-    "expires_at": "2026-12-27T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "G-1 2026-09-29 (docs/analysis/g1-policy-review.md #3): derived metric, needs derived-metrics-policy acceptance | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "r24",
-    "decision": "disabled",
-    "authority_ref": "G-1 2026-09-29 (docs/analysis/g1-policy-review.md #3): channel-baseline multiple, needs derived-metrics-policy acceptance | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply",
-    "reviewed_at": "2026-09-29T00:00:00Z",
-    "expires_at": "2026-12-27T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "G-1 2026-09-29 (docs/analysis/g1-policy-review.md #3): channel-baseline multiple, needs derived-metrics-policy acceptance | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "aux_ratios",
-    "decision": "disabled",
-    "authority_ref": "G-1 2026-09-29, corrected 2026-09-30 (docs/analysis/g1-policy-review.md #3): ratios are derived metrics under III.E.4.h, need derived-metrics-policy approval | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply",
-    "reviewed_at": "2026-09-29T00:00:00Z",
-    "expires_at": "2026-12-27T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "G-1 2026-09-29, corrected 2026-09-30 (docs/analysis/g1-policy-review.md #3): ratios are derived metrics under III.E.4.h, need derived-metrics-policy approval | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "revenue_estimate",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-49 (영상·채널 예상 광고 수익), developer policy §III.E.4.h (derived metrics need approval), Q-15 (ask for approval and name revenue estimates in the permitted use); shipped disabled by Story 14.6 (D-27) | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply",
-    "reviewed_at": "2026-10-05T00:00:00Z",
-    "expires_at": "2027-01-03T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-49 (영상·채널 예상 광고 수익), developer policy §III.E.4.h (derived metrics need approval), Q-15 (ask for approval and name revenue estimates in the permitted use); shipped disabled by Story 14.6 (D-27) | 2026-10-13: YouTube API Services compliance review completed (ToS Violations Report V.1: III.D.1c, III.A.2e resolved); approval scope for this feature not confirmed, asked by email 2026-10-14 (D-31) -- stays disabled until a written reply | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "subs_view_ratio",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17)",
-    "reviewed_at": "2026-10-17T00:00:00Z",
-    "expires_at": "2027-01-15T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17) | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "channel_percentile",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17)",
-    "reviewed_at": "2026-10-17T00:00:00Z",
-    "expires_at": "2027-01-15T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17) | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "upload_cadence",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17)",
-    "reviewed_at": "2026-10-17T00:00:00Z",
-    "expires_at": "2027-01-15T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17) | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "open_score",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17)",
-    "reviewed_at": "2026-10-17T00:00:00Z",
-    "expires_at": "2027-01-15T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-61~63, developer policy §III.E.4.h (derived metrics need approval), epics D-32 (built disabled by operator choice 2026-10-17) | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "channel_rpm",
@@ -85,24 +85,24 @@
   },
   {
     "feature": "topic_rank",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-79, AD-38, developer policy §III.E.4.h (ranks are derived metrics), epics D-39 (built disabled until G-5)",
-    "reviewed_at": "2026-10-25T00:00:00Z",
-    "expires_at": "2027-01-25T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-79, AD-38, developer policy §III.E.4.h (ranks are derived metrics), epics D-39 (built disabled until G-5) | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "momentum_score",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-80, docs/analysis/momentum-score-weights.md, epics D-39 (built disabled until G-5)",
-    "reviewed_at": "2026-10-25T00:00:00Z",
-    "expires_at": "2027-01-25T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-80, docs/analysis/momentum-score-weights.md, epics D-39 (built disabled until G-5) | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "subject_flow",
-    "decision": "disabled",
-    "authority_ref": "PRD FR-102~105, AD-50, epics D-50 (소재 흐름은 소재 정확도 main 90% 표본 100개 확인과 페르소나 평가 뒤에만 켠다, Story 33.10; 흐름은 YouTube 공개 데이터를 vignal 분류로 다시 묶은 파생 값이라 §III.E.4.h 승인 범위 확인 필요) / 2026-11-03 운영자 결정으로 켬: 대상 정확도 91%(엄격 86%, docs/ops/subjects.md). 소재 흐름은 vignal 분류로 만든 자체 데이터로 보고 30일 삭제 대상이 아니라고 판단, 페르소나 평가·G-5 범위 확인 전에 운영자가 위험을 감수 / 2026-11-05 운영자 결정으로 일시 끔: YouTube 쿼터 증설 심사(자료 보완 요청) 중. §III.E.4.h 파생·§III.E.4.d 30일 보관·LLM 전송 범위가 G-5 회신으로 확인될 때까지 disabled",
-    "reviewed_at": "2026-11-05T00:00:00Z",
-    "expires_at": "2027-01-31T00:00:00Z"
+    "decision": "allowed",
+    "authority_ref": "PRD FR-102~105, AD-50, epics D-50 (소재 흐름은 소재 정확도 main 90% 표본 100개 확인과 페르소나 평가 뒤에만 켠다, Story 33.10; 흐름은 YouTube 공개 데이터를 vignal 분류로 다시 묶은 파생 값이라 §III.E.4.h 승인 범위 확인 필요) / 2026-11-03 운영자 결정으로 켬: 대상 정확도 91%(엄격 86%, docs/ops/subjects.md). 소재 흐름은 vignal 분류로 만든 자체 데이터로 보고 30일 삭제 대상이 아니라고 판단, 페르소나 평가·G-5 범위 확인 전에 운영자가 위험을 감수 / 2026-11-05 운영자 결정으로 일시 끔: YouTube 쿼터 증설 심사(자료 보완 요청) 중. §III.E.4.h 파생·§III.E.4.d 30일 보관·LLM 전송 범위가 G-5 회신으로 확인될 때까지 disabled | 2026-12-08 운영자 결정: 켬. YouTube 쿼터 증설 신청(Analytics & Reporting 용도, 파생 지표 정책 수락 2026-10-19)이 2026-12-08 승인(하루 35,000, 6개월)됨 — Developer Policies Section L 절차 충족으로 판단. 승인 메일은 파생 지표를 따로 언급하지 않음(남은 위험). 화면 표기 'vignal 계산'(III.E.4.h). 만료 = 쿼터 재신청(2027-06-08 무렵) 전 재검토",
+    "reviewed_at": "2026-12-08T00:00:00Z",
+    "expires_at": "2027-06-01T00:00:00Z"
   },
   {
     "feature": "subject_labels",
