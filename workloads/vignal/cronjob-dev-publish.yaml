@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:c6b995507a192520854a6e175c5c6c05de69350aaaded41b920ef030ccc4237d   # sha-47eafe3 (dev 2026-12-02: channels.json top_views_30d for the channel list; includes sha-082174a)
+              image: ghcr.io/sushistack/vignal@sha256:5c2e1213db4f3adf472eee7332e15b0f96d5ef9a2fc200b62caf3e72a59bd4d9   # sha-94f5da6 (dev 2026-12-09: subjects/calendar.json, store v42)
               args: ["publish-dev"]
               env:
                 - name: TZ
