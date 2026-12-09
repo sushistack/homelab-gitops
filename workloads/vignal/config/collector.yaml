@@ -274,6 +274,7 @@ scout:
   mention_per_channel: 10 # [ASSUMPTION] 그 기간 안에서도 채널당 최신 이 개수만 읽는다(뉴스 채널은 주 1천 개 이상 올려 설명란 조회가 scout 유닛 대부분을 썼다)
   mention_window_days: 7 # [ASSUMPTION] 추적 채널의 최근 영상 중 이 기간 안에 올라온 것의 설명란만 읽는다(메모리에서만 처리, 저장하지 않음)
   mention_lookups: 60 # 2026-11-09: 30→60. 이전 주석: [ASSUMPTION] 한 번 실행에서 @핸들 -> 채널 ID 해석(channels.list forHandle)에 쓸 최대 호출 수
+  mention_desc_calls: 150 # 2026-12-09: 설명란 읽기 호출 상한(호출당 영상 50개, 읽는 영상은 날마다 바뀜). 상한이 없을 때 이 경로가 하루 600 유닛을 다 써서 후보 점검에 도달하지 못했다(새 채널 0곳). sha-1e34f3d 이상 필요
   longform_sample: 50 # [ASSUMPTION] 롱폼 판단에 쓸 최신 영상 수. uploads 한 페이지(50)·videos.list 한 번(50 id)이라 10 과 같은 2 유닛
   longform_min_seconds: 180 # [ASSUMPTION] 이 초를 넘으면 롱폼으로 센다
   criteria: # [ASSUMPTION] 통과(pass) 기준. 먼저 걸린 사유가 fail_reason
@@ -290,7 +291,7 @@ scout:
   # 후보로 삼는다(docs/ops/scout.md).
   featured:
     enabled: true # 2026-10-25 운영자 결정으로 켬(D-31 범위 회신 전). 끌 때는 false
-    lookups: 300 # 2026-12-08: 500 → 300 (하루 1회 실행, daily_units 600 안에 들어가게). 이전: 150→500
+    lookups: 100 # 2026-12-09: 300 → 100. 모으기(설명란 150 + 핸들 60 + 추천 채널 100 + 인기 차트 28 ≈ 340)에 쓰고 남는 약 260 유닛을 후보 점검에 쓴다. 이전: 500→300
   # [ASSUMPTION] 주제 슬러그(topics.yaml) -> 검색 키워드. 질의 문자열은 여기 값만 쓴다(인박스·요청 등 런타임 입력은 쓰지 않음).
   topic_keywords:
     game: ["게임 리뷰", "게임 실황"]
