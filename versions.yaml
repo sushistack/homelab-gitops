@@ -15,8 +15,8 @@ argocd:
   repo: https://argoproj.github.io/argo-helm
   chart: argo-cd
   # renovate: datasource=helm depName=argo-cd registryUrl=https://argoproj.github.io/argo-helm
-  chartVersion: 10.20.9   # -> appVersion v3.6.3
-  appVersion: v3.6.3
+  chartVersion: 10.20.9   # -> appVersion v3.6.6
+  appVersion: v3.6.6
 
 helm:
   # The Helm CLI is just the install tool, but pin it too: the upstream get-helm-3
