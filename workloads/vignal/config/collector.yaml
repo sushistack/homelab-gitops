@@ -333,6 +333,7 @@ tagging:
   shorts_top_per_l2: 20 # 2026-11-29 (user-approved, cost-minimal): also tag the 20 most viewed shorts of the last 7 days (a day old) of each level 2 -- the video's own level 2, else the channel's -- past the three rules above; tagged shorts keep their rank, overlap with hit_top counts once (vignal docs/ops/topic-tagging.md). Dev snapshot: 963 backlog (~$0.11 once), ~1,300-1,600 a week (~$0.6-0.8/month). Only the prod collector runs the tag stage: takes effect once its image includes vignal 599bf2b4 (main release); older images ignore the key (non-strict loader). 0 = off
   channel_l2_share: 0.6 # tags pending 이 채널 2단계를 제안하는 비중
   subjects:
+    burst_max_terms: 30 # 2026-12-10 사용자 결정: prod 에서도 켬(dev 와 같은 값). 최근 48시간 3개+ 채널 제목에 새로 나온 말 중 실행당 30개를 모델에 물어 소재로 등록·연결한다. dev 실측 실행당 토큰 약 8천(월 1달러 미만). 꺼져 있어 prod 트렌드가 이번 주에 막 뜬 단어(촉법소년 등)를 못 잡았다
     hint_count: 10 # 2026-11-02 운영자(vignal Story 33.2): 프롬프트 힌트로 주는 채널 최근 30일 active 소재 수. 소재 추출을 끄려면 config/subject-types.yaml 을 ConfigMap 에서 뺀다
 
 # 영상 단위 1단계 주제 (2026-11-10, vignal DESIGN-BA B, 사용자 승인). 최근 30일 영상마다 제목으로 1단계 주제를 판정해
