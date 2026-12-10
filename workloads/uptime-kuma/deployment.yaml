@@ -8,9 +8,9 @@ metadata:
   name: uptime-kuma
 spec:
   replicas: 1
-  # Recreate => a stuck rollout is a full outage (no fallback pod). 120s (vs 600s default) makes
-  # ArgoCD surface the Application Degraded fast so the operator can `git revert`.
-  progressDeadlineSeconds: 120
+  # Recreate => a stuck rollout is a full outage (no fallback pod). 300s (vs 600s default) still
+  # surfaces Degraded fast, but clears a v2 schema/aggregate migration on boot (~130s seen).
+  progressDeadlineSeconds: 300
   strategy:
     type: Recreate
   # Hand-written selector (kept out of kustomize labels) so it stays immutable across re-applies.
@@ -25,11 +25,13 @@ spec:
       terminationGracePeriodSeconds: 30   # WAL checkpoint flush on shutdown
       containers:
         - name: uptime-kuma
-          # louislam/uptime-kuma is :1 / :latest upstream (AR29 forbids floating refs). Pinned to the
-          # EXACT digest the live Compose host runs (was :latest = 1.23.17), so the migrated kuma.db
-          # is read by the same schema (avoids the komga 1.21-vs-1.24 trap from 5.6). Re-confirm via
-          #   docker buildx imagetools inspect louislam/uptime-kuma:1.23.17
-          image: louislam/uptime-kuma:1.23.17@sha256:3d632903e6af34139a37f18055c4f1bfd9b7205ae1138f1e5e8940ddc1d176f9
+          # 2.x pinned by tag+digest (AR29: no floating refs; upstream :latest is still v1). -slim = no
+          # embedded MariaDB/Chromium: we use SQLite and have no Browser Engine monitors.
+          # 1.23.17 -> 2.5.13 (2026-12-10): the first v2 boot aggregates heartbeats into stat_* tables
+          # (~130s for 22 monitors / 60 days, dry-run on a copy). It serves a MIGRATION page on 3001
+          # while it runs, so the tcp probes below never kill it mid-migration. v1 can't read the
+          # migrated DB — rollback = restore the R2 backup.
+          image: louislam/uptime-kuma:2.5.13-slim@sha256:4028be66c425621731407e992343d486f7b74e4e28956de032ce85552285beaa
           ports:
             - containerPort: 3001
           env:
