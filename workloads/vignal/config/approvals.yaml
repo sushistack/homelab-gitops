@@ -3237,3 +3237,19 @@ subjects:
     subject: s_5emvkq7t
     into: s_fjyadb67
     note: "KADIZ → 방공식별구역 (별칭 카디즈가 이미 여기 있음; page-audit 2026-12-01 3-2, claude)"
+  - action: merge
+    subject: s_6gorcerz
+    into: s_37o6si7l
+    note: "조희대 탄핵소추안 → 조희대 탄핵안 (2026-12-10 새 단어 감지 중복, 사용자 승인)"
+  - action: merge
+    subject: s_ndbwsqdc
+    into: s_37o6si7l
+    note: "조희대 탄핵소추 → 조희대 탄핵안 (2026-12-10 새 단어 감지 중복, 사용자 승인)"
+  - action: merge
+    subject: s_pbeqozl2
+    into: s_37o6si7l
+    note: "대법원장 탄핵안 → 조희대 탄핵안 (2026-12-10 새 단어 감지 중복, 사용자 승인)"
+  - action: merge
+    subject: s_zeiyoyek
+    into: s_4xhn3s2d
+    note: "전국법원장 → 전국법원장회의 (2026-12-10 새 단어 감지 중복, 사용자 승인)"
