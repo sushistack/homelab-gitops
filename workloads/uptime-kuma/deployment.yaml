@@ -37,6 +37,10 @@ spec:
           env:
             - name: TZ
               value: Asia/Seoul
+            # v2 runs Node 22: happy-eyeballs gives each address only 250ms, so a slow first SYN to
+            # far hosts (hc-ping.com, Hetzner DE) fails all 8 addrs -> "ETIMEDOUT" with empty message.
+            - name: NODE_OPTIONS
+              value: --network-family-autoselection-attempt-timeout=2000
           resources:
             requests:
               cpu: 100m
