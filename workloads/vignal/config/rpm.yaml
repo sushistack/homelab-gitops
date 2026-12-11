@@ -7,35 +7,53 @@
 # 반영 절차: 운영자가 제보를 검토해 이 파일을 수정·커밋한다(커밋이 기록, docs/ops/rpm-reports.md (Story 14.3) 참조).
 # web 빌드(npm run gen:rpm)가 검증 후 web/src/generated/rpm.json 으로 묶는다.
 
-version: 2 # 2026-10-18: 음악 주제 모델 행 추가
-reviewed_at: 2026-10-04
+version: 3 # 2026-12-11: 한국 공개 수치로 재보정 (모델 계수 + 전체 주제 행)
+reviewed_at: 2026-12-11
 ranges:
   - format: long
     topic: null
     low: 1000
-    high: 4500
+    high: 3000
     basis: blog
     sources:
-      - title: '유튜브 수익 계산법 2026 — 조회수로 수익 추정하는 RPM·CPM 완벽 정리'
-        url: 'https://snsboost.kr/blog/44'
-        published: 2026-06-13
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
   - format: shorts
     topic: null
-    low: 50
-    high: 500
+    low: 100
+    high: 300
     basis: blog
     sources:
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
       - title: '유튜브 쇼츠 수익 도대체 얼마나 버는거야?'
         url: 'https://brunch.co.kr/@shortsman/21'
         published: 2024-11-18
   - format: long
     topic: game
-    low: 1500
-    high: 2200
+    low: 1300
+    high: 1800
     basis: model
-    median: 1900
-    model_version: '2026-10-05'
+    median: 1500
+    model_version: '2026-12-11'
     sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
       - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
         url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
         published: 2025-07-08
@@ -62,12 +80,24 @@ ranges:
         published: 2026-05-08
   - format: shorts
     topic: game
-    low: 200
-    high: 400
+    low: 100
+    high: 200
     basis: model
-    median: 300
-    model_version: '2026-10-05'
+    median: 200
+    model_version: '2026-12-11'
     sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
       - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
         url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
         published: 2025-07-08
@@ -92,427 +122,15 @@ ranges:
       - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
         url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
         published: 2026-05-08
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: movie-review
-    low: 1800
-    high: 2800
-    basis: model
-    median: 2300
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-  - format: shorts
-    topic: movie-review
-    low: 200
-    high: 500
-    basis: model
-    median: 300
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: mukbang
-    low: 1600
-    high: 2500
-    basis: model
-    median: 2000
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-  - format: shorts
-    topic: mukbang
-    low: 200
-    high: 400
-    basis: model
-    median: 300
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: mystery
-    low: 2100
-    high: 3500
-    basis: model
-    median: 2700
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-  - format: shorts
-    topic: mystery
-    low: 300
-    high: 600
-    basis: model
-    median: 400
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: beauty-life
-    low: 2500
-    high: 3800
-    basis: model
-    median: 3100
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
-        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
-        published: 2026-05-31
-      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
-        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
-        published: 2026-05-08
-  - format: shorts
-    topic: beauty-life
-    low: 300
-    high: 600
-    basis: model
-    median: 500
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
-        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
-        published: 2026-05-31
-      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
-        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
-        published: 2026-05-08
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: tech
-    low: 3800
-    high: 6000
-    basis: model
-    median: 4800
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
-        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
-        published: 2026-05-31
-      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
-        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
-        published: 2026-03-17
-      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
-        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
-        published: 2026-05-08
-  - format: shorts
-    topic: tech
-    low: 500
-    high: 1000
-    basis: model
-    median: 700
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
-        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
-        published: 2026-05-31
-      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
-        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
-        published: 2026-03-17
-      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
-        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
-        published: 2026-05-08
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: news
-    low: 3200
-    high: 5000
-    basis: model
-    median: 4000
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-  - format: shorts
-    topic: news
-    low: 400
-    high: 800
-    basis: model
-    median: 600
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
-        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
-        published: 2025-02-25
-      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
-        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
-        published: 2026-09-16
-      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
-        url: 'https://brunch.co.kr/@shortsman/21'
-        published: 2024-11-18
-  - format: long
-    topic: economy
-    low: 5600
-    high: 9400
-    basis: model
-    median: 7300
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
-        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
-        published: 2026-05-31
-      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
-        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
-        published: 2026-03-17
-      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
-        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
-        published: 2026-05-08
-  - format: shorts
-    topic: economy
-    low: 700
-    high: 1500
-    basis: model
-    median: 1000
-    model_version: '2026-10-05'
-    sources:
-      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
-        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
-        published: 2025-07-08
-      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
-        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
-        published: 2024-06-12
-      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
-        url: 'https://www.clien.net/service/board/park/15279503'
-        published: 2020-08-16
-      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
-        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
-        published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
-        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
-        published: 2026-05-31
-      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
-        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
-        published: 2026-03-17
-      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
-        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
-        published: 2026-05-08
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
       - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
         url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
         published: 2025-02-25
@@ -524,12 +142,206 @@ ranges:
         published: 2024-11-18
   - format: long
     topic: web-drama
-    low: 1200
+    low: 1000
+    high: 1600
+    basis: model
+    median: 1300
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
+        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
+        published: 2026-03-17
+  - format: shorts
+    topic: web-drama
+    low: 100
+    high: 200
+    basis: model
+    median: 200
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
+        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
+        published: 2026-03-17
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: movie-review
+    low: 1300
     high: 1900
     basis: model
     median: 1600
-    model_version: '2026-10-05'
+    model_version: '2026-12-11'
     sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+  - format: shorts
+    topic: movie-review
+    low: 100
+    high: 200
+    basis: model
+    median: 200
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: mystery
+    low: 1400
+    high: 2100
+    basis: model
+    median: 1700
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
       - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
         url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
         published: 2025-07-08
@@ -542,20 +354,26 @@ ranges:
       - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
         url: 'https://outlierkit.com/resources/youtube-niches-guide/'
         published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
-        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
-        published: 2026-03-17
   - format: shorts
-    topic: web-drama
+    topic: mystery
     low: 200
     high: 300
     basis: model
     median: 200
-    model_version: '2026-10-05'
+    model_version: '2026-12-11'
     sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
       - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
         url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
         published: 2025-07-08
@@ -568,12 +386,15 @@ ranges:
       - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
         url: 'https://outlierkit.com/resources/youtube-niches-guide/'
         published: 2026-09-13
-      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
-        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
-        published: 2026-05-02
-      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
-        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
-        published: 2026-03-17
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
       - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
         url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
         published: 2025-02-25
@@ -585,12 +406,24 @@ ranges:
         published: 2024-11-18
   - format: long
     topic: music
-    low: 1700
-    high: 2400
+    low: 1200
+    high: 1800
     basis: model
-    median: 2000
-    model_version: '2026-10-05'
+    median: 1500
+    model_version: '2026-12-11'
     sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
       - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
         url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
         published: 2025-07-08
@@ -608,12 +441,24 @@ ranges:
         published: 2026-09-13
   - format: shorts
     topic: music
-    low: 200
-    high: 400
+    low: 100
+    high: 200
     basis: model
-    median: 300
-    model_version: '2026-10-05'
+    median: 200
+    model_version: '2026-12-11'
     sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
       - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
         url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
         published: 2025-07-08
@@ -629,6 +474,521 @@ ranges:
       - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
         url: 'https://outlierkit.com/resources/youtube-niches-guide/'
         published: 2026-09-13
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: beauty-life
+    low: 2600
+    high: 3900
+    basis: model
+    median: 3200
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'YouTube — 8만 유튜버의 통장 공개 (여행 정보, 조회당 3~4원)'
+        url: 'https://www.youtube.com/watch?v=qXSvQ-Xdyzk'
+        published: 2025-11-02
+      - title: 'YouTube — 유튜버들이 결국 유튜브를 접는 이유 (여행 브이로그, 약 $2.14)'
+        url: 'https://www.youtube.com/watch?v=yUUDw8xGym8'
+        published: 2025-10-21
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
+        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
+        published: 2026-05-31
+      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
+        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
+        published: 2026-05-08
+  - format: shorts
+    topic: beauty-life
+    low: 300
+    high: 500
+    basis: model
+    median: 400
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'YouTube — 8만 유튜버의 통장 공개 (여행 정보, 조회당 3~4원)'
+        url: 'https://www.youtube.com/watch?v=qXSvQ-Xdyzk'
+        published: 2025-11-02
+      - title: 'YouTube — 유튜버들이 결국 유튜브를 접는 이유 (여행 브이로그, 약 $2.14)'
+        url: 'https://www.youtube.com/watch?v=yUUDw8xGym8'
+        published: 2025-10-21
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
+        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
+        published: 2026-05-31
+      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
+        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
+        published: 2026-05-08
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: mukbang
+    low: 1200
+    high: 1800
+    basis: model
+    median: 1500
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+  - format: shorts
+    topic: mukbang
+    low: 100
+    high: 200
+    basis: model
+    median: 200
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: tech
+    low: 2100
+    high: 3100
+    basis: model
+    median: 2600
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
+        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
+        published: 2026-05-31
+      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
+        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
+        published: 2026-03-17
+      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
+        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
+        published: 2026-05-08
+  - format: shorts
+    topic: tech
+    low: 200
+    high: 400
+    basis: model
+    median: 300
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
+        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
+        published: 2026-05-31
+      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
+        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
+        published: 2026-03-17
+      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
+        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
+        published: 2026-05-08
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: news
+    low: 1300
+    high: 2000
+    basis: model
+    median: 1600
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+  - format: shorts
+    topic: news
+    low: 100
+    high: 200
+    basis: model
+    median: 200
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
+      - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
+        url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
+        published: 2025-02-25
+      - title: 'AIR Media-Tech — Shorts RPM 과 롱폼 비교'
+        url: 'https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026'
+        published: 2026-09-16
+      - title: '브런치 shortsman — 유튜브 쇼츠 수익 공개 글'
+        url: 'https://brunch.co.kr/@shortsman/21'
+        published: 2024-11-18
+  - format: long
+    topic: economy
+    low: 2900
+    high: 4400
+    basis: model
+    median: 3600
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'YouTube — [유튜브 수익 공개] 구독자 4만 유튜버 (주식, 약 $2.45)'
+        url: 'https://www.youtube.com/watch?v=tprD9oLbdRI'
+        published: 2022-07-09
+      - title: 'YouTube — 구독자 2000명 투자유튜버 첫 수익 공개 (조회당 1~4원)'
+        url: 'https://www.youtube.com/watch?v=nmbnC37ud2Q'
+        published: 2025-09-26
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
+        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
+        published: 2026-05-31
+      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
+        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
+        published: 2026-03-17
+      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
+        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
+        published: 2026-05-08
+  - format: shorts
+    topic: economy
+    low: 300
+    high: 600
+    basis: model
+    median: 400
+    model_version: '2026-12-11'
+    sources:
+      - title: '디시 크리에이터 갤 — 요즘 롱폼 10분영상 rpm 어느정도임? (1,500원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=219838'
+        published: 2026-10-21
+      - title: '디시 크리에이터 갤 — 롱폼 조회수10만 시니어타겟 수익 (약 2,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=152446'
+        published: 2025-09-06
+      - title: '디시 크리에이터 갤 — 롱폼 RPM 왜이리낮냐 (게임 8분, $0.57~0.6)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=192236'
+        published: 2026-04-24
+      - title: '디시 크리에이터 갤 — rpm 관련 (5분 영상 950~1,000원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=73371'
+        published: 2024-07-22
+      - title: 'Threads @hey.chanyoung — 롱폼·Shorts 조회당 수익 공개 글'
+        url: 'https://www.threads.com/@hey.chanyoung/post/DL32K4HT3Ej'
+        published: 2025-07-08
+      - title: '디시인사이드 크리에이터 마이너 갤러리 — 게임 영상 수익 공개 글'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=68752'
+        published: 2024-06-12
+      - title: '클리앙 — 유튜브 RPM·CPM 공개 글 (2020, 오래된 자료)'
+        url: 'https://www.clien.net/service/board/park/15279503'
+        published: 2020-08-16
+      - title: 'YouTube — [유튜브 수익 공개] 구독자 4만 유튜버 (주식, 약 $2.45)'
+        url: 'https://www.youtube.com/watch?v=tprD9oLbdRI'
+        published: 2022-07-09
+      - title: 'YouTube — 구독자 2000명 투자유튜버 첫 수익 공개 (조회당 1~4원)'
+        url: 'https://www.youtube.com/watch?v=nmbnC37ud2Q'
+        published: 2025-09-26
+      - title: 'OutlierKit — 유튜브 니치별 RPM 가이드 (미국 기준 벤치마크)'
+        url: 'https://outlierkit.com/resources/youtube-niches-guide/'
+        published: 2026-09-13
+      - title: 'FluxNote — 2026 니치별 유튜브 RPM'
+        url: 'https://fluxnote.io/blog/youtube-rpm-by-niche-2026'
+        published: 2026-05-02
+      - title: 'MakeAIVideo — 2026 니치별 유튜브 CPM·RPM'
+        url: 'https://makeaivideo.ai/blog/youtube-cpm-rpm-by-niche-2026'
+        published: 2026-05-31
+      - title: 'YTMoneyCalculator — 유튜브 평균 RPM'
+        url: 'https://ytmoneycalculator.com/blog/average-youtube-rpm/'
+        published: 2026-03-17
+      - title: 'TubeAnalytics — 한국 유튜브 벤치마크 (표본 없는 모델 추정)'
+        url: 'https://www.tubeanalytics.net/benchmarks/south-korea'
+        published: 2026-05-08
+      - title: '디시 크리에이터 갤 — 쇼츠 240만 조회수 수익 인증 ($297.89, 약 170원)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=47066'
+        published: 2023-12-18
+      - title: '디시 크리에이터 갤 — 숏츠 기본 rpm이 다들 몇임? (약 $0.15)'
+        url: 'https://gall.dcinside.com/mgallery/board/view/?id=creator&no=227974'
+        published: 2026-12-08
+      - title: 'YouTube — 조회수 더 많은 쇼츠보다 롱폼이 18배 더 벌었습니다 (쇼츠 약 190원)'
+        url: 'https://www.youtube.com/watch?v=krrNIry9FZs'
+        published: 2026-11-16
       - title: 'Digiday — Shorts 와 롱폼 수익 비교 (크리에이터 인터뷰)'
         url: 'https://digiday.com/media/how-youtube-shorts-revenue-compares-to-long-form-video-revenue-for-creators/'
         published: 2025-02-25
