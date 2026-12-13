@@ -39,6 +39,8 @@ spec:
               value: /secrets/ssh/known_hosts
             - name: WAKE_THRESHOLD
               value: "0.5"   # calibration knob: raise on false wakes
+            - name: WAKE_CHIME
+              value: "1"   # play wake.pcm (react.mp3) on "Hey Jarvis"
           envFrom:
             - secretRef:
                 name: voice-gw-env   # DASHSCOPE_API_KEY, QWEN_WORKSPACE_ID, DEVICE_TOKEN, CLAUDE_BOX_HOST
