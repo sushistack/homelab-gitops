@@ -41,9 +41,7 @@ spec:
             - name: WAKE_MODEL
               value: hey_jarvis   # official model; personal verifier planned (WAKE_VERIFIER)
             - name: WAKE_THRESHOLD
-              value: "1.1"   # TEMP recording mode: never wake; revert to "0.5" after verifier clips are captured
-            - name: WAKE_DEBUG
-              value: "1"     # TEMP: raw idle mic -> /tmp/wake_debug.raw for verifier training clips
+              value: "0.5"   # calibration knob: raise on false wakes
             - name: QWEN_VOICE
               value: Tina   # Qwen3.8 omni voice list: help.aliyun.com/en/model-studio/omni-voice-list
             - name: WAKE_CHIME
