@@ -39,7 +39,7 @@ spec:
             - name: CLAUDE_BOX_KNOWN_HOSTS
               value: /secrets/ssh/known_hosts
             - name: WAKE_MODEL
-              value: hey_jarvis   # jarvis_ko off: woke on '서비스' at 1.00; retrain with owner's near-miss clips
+              value: hey_jarvis,/app/models/jarvis_ko.onnx@0.995   # + own '자비스' model v2 (trained on owner's near-miss words)
             - name: WAKE_VERIFIER   # owner's-voice custom verifier (held-out 14/25 -> 22/25); remove to go back to stock
               value: hey_jarvis=/app/models/hey_jarvis_verifier.pkl
             - name: WAKE_VERIFIER_THRESHOLD   # verifier re-scores frames above this base score; 0.02 held-out best (0.005 = false 0.25)
@@ -48,8 +48,6 @@ spec:
               value: "0.5"   # calibration knob: raise on false wakes
             - name: QWEN_VOICE
               value: Tina   # Qwen3.8 omni voice list: help.aliyun.com/en/model-studio/omni-voice-list
-            - name: WAKE_DEBUG
-              value: "1"   # temporary: capture near-miss negatives for jarvis_ko retrain
             - name: MAX_SESSION
               value: "1800"   # 30 min runaway guard; normal chats end on 15 s idle
             - name: WAKE_CHIME
