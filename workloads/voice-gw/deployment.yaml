@@ -39,7 +39,9 @@ spec:
             - name: CLAUDE_BOX_KNOWN_HOSTS
               value: /secrets/ssh/known_hosts
             - name: WAKE_MODEL
-              value: hey_jarvis   # official model; personal verifier planned (WAKE_VERIFIER)
+              value: hey_jarvis   # official model
+            - name: WAKE_VERIFIER   # owner's-voice custom verifier (held-out 14/25 -> 22/25); remove to go back to stock
+              value: hey_jarvis=/app/models/hey_jarvis_verifier.pkl
             - name: WAKE_THRESHOLD
               value: "0.5"   # calibration knob: raise on false wakes
             - name: QWEN_VOICE
