@@ -14,6 +14,7 @@ spec:
       labels:
         app.kubernetes.io/name: voice-gw
     spec:
+      serviceAccountName: voice-gw   # rbac.yaml: k3s_status reads nodes/pods/apps
       imagePullSecrets:
         - name: ghcr-sushistack   # PRIVATE ghcr.io/sushistack/* (re-sealed for ns voice-gw)
       securityContext:

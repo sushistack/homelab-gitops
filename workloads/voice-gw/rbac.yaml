@@ -1,0 +1,22 @@
+# voice-gw's own monitoring tools (k3s_status): read-only list of nodes, pods, Argo CD apps.
+# Deeper questions still go through claude-box's `voice` SA (infra/claude-box/voice-rbac.yaml).
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: voice-gw, namespace: voice-gw}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata: {name: voice-gw-read}
+rules:
+  - apiGroups: [""]
+    resources: [nodes, pods]
+    verbs: [list]
+  - apiGroups: [argoproj.io]
+    resources: [applications]
+    verbs: [list]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata: {name: voice-gw-read}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: voice-gw-read}
+subjects: [{kind: ServiceAccount, name: voice-gw, namespace: voice-gw}]
