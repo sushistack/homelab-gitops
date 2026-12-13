@@ -43,7 +43,9 @@ spec:
             - name: WAKE_VERIFIER   # owner's-voice custom verifier (held-out 14/25 -> 22/25); remove to go back to stock
               value: hey_jarvis=/app/models/hey_jarvis_verifier.pkl
             - name: WAKE_THRESHOLD
-              value: "0.5"   # calibration knob: raise on false wakes
+              value: "1.1"   # TEMP recording mode (device-mic verifier clips): never wake; revert to "0.5"
+            - name: WAKE_DEBUG
+              value: "1"     # TEMP: raw idle mic -> /tmp/wake_debug.raw
             - name: QWEN_VOICE
               value: Tina   # Qwen3.8 omni voice list: help.aliyun.com/en/model-studio/omni-voice-list
             - name: WAKE_CHIME
