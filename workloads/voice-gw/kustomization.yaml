@@ -26,4 +26,4 @@ labels:
 # Live image = this override, written by Argo CD Image Updater (argocd/apps/voice-gw.yaml).
 images:
   - name: ghcr.io/sushistack/voice-gw
-    digest: sha256:547e55bcc120bb5b84b42b274064b71fc83aaf75186ce92779471aebb3981e3e
+    digest: sha256:21f48e02f323b260ce26b04bc2151a4423518cbc6d3d3aa588f5d41ad3fd94f2
