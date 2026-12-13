@@ -39,7 +39,7 @@ spec:
             - name: CLAUDE_BOX_KNOWN_HOSTS
               value: /secrets/ssh/known_hosts
             - name: WAKE_MODEL
-              value: hey_jarvis,/app/models/jarvis_ko.onnx@0.995   # + own '자비스' model v2 (trained on owner's near-miss words)
+              value: hey_jarvis   # jarvis_ko off while capturing '서비스' (a wake stops the capture)
             - name: WAKE_VERIFIER   # owner's-voice custom verifier (held-out 14/25 -> 22/25); remove to go back to stock
               value: hey_jarvis=/app/models/hey_jarvis_verifier.pkl
             - name: WAKE_VERIFIER_THRESHOLD   # verifier re-scores frames above this base score; 0.02 held-out best (0.005 = false 0.25)
