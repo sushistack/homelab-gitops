@@ -39,12 +39,17 @@ spec:
               value: /secrets/ssh/known_hosts
             - name: WAKE_THRESHOLD
               value: "0.5"   # calibration knob: raise on false wakes
+            - name: WAKE_CHIME
+              value: "1"   # play wake.pcm (react.mp3) on "Hey Jarvis"
           envFrom:
             - secretRef:
                 name: voice-gw-env   # DASHSCOPE_API_KEY, QWEN_WORKSPACE_ID, DEVICE_TOKEN, CLAUDE_BOX_HOST
           volumeMounts:
             - name: ssh
               mountPath: /secrets/ssh
+              readOnly: true
+            - name: soul   # no subPath: subPath mounts never see ConfigMap updates
+              mountPath: /etc/toki
               readOnly: true
           resources:
             requests:
@@ -72,3 +77,6 @@ spec:
           secret:
             secretName: voice-gw-ssh
             defaultMode: 0440
+        - name: soul
+          configMap:
+            name: voice-gw-soul
