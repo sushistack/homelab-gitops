@@ -46,6 +46,9 @@ spec:
             - name: ssh
               mountPath: /secrets/ssh
               readOnly: true
+            - name: soul   # no subPath: subPath mounts never see ConfigMap updates
+              mountPath: /etc/toki
+              readOnly: true
           resources:
             requests:
               cpu: 200m
@@ -72,3 +75,6 @@ spec:
           secret:
             secretName: voice-gw-ssh
             defaultMode: 0440
+        - name: soul
+          configMap:
+            name: voice-gw-soul

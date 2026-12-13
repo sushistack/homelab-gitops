@@ -7,6 +7,14 @@ resources:
   - sealedsecret-env.yaml # voice-gw-env: Qwen key/workspace, device token, claude-box host
   - sealedsecret-ssh.yaml # voice-gw-ssh: forced-command key for claude-box + known_hosts
   - sealedsecret-ghcr.yaml # ghcr-sushistack: pull cred for the PRIVATE image (re-sealed for ns voice-gw)
+# soul.md = Toki's system prompt. Fixed name (no hash) so edits reach the pod live (kubelet sync ~1 min)
+# and apply from the next conversation; the gateway re-reads it per session.
+configMapGenerator:
+  - name: voice-gw-soul
+    files:
+      - soul.md
+    options:
+      disableNameSuffixHash: true
 labels:
   - includeSelectors: false
     pairs:
