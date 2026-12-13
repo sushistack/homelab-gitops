@@ -98,9 +98,7 @@ Gluetun's own internal VPN reconnects, which happen during healthcheck restarts,
   - EZTV and 1337x sit behind Cloudflare. They carry the tag `flaresolverr`, which routes them through the `flaresolverr` container (added 2026-11-28, internal only, no published port).
 - **Bazarr**
   - Connected to Sonarr and Radarr.
-  - Language profiles (split 2026-11-30 to save the OpenSubtitles daily quota):
-    - `ko-en` is the default for series and movies.
-    - `ko-ja-en` is assigned to series with the Sonarr tag `anime` (tag-based profiles are on), and by hand to Japanese movies such as Paprika.
+  - Language profile `ko-ja-en` is the default for both series and movies.
   - Providers: Animetosho, OpenSubtitles.com (operator's account) and Jimaku (API key). All three were verified working on 2026-11-28.
 - **Jellyfin:** a new library "Movies" points at `/media/movies`. The existing libraries are Anime (`/media/anime`), Shows (`/media/shows`) and Study (`/media/english`), and `downloads/` is in none of them.
 
