@@ -48,6 +48,8 @@ spec:
               value: "0.5"   # calibration knob: raise on false wakes
             - name: QWEN_VOICE
               value: Tina   # Qwen3.8 omni voice list: help.aliyun.com/en/model-studio/omni-voice-list
+            - name: WAKE_DEBUG
+              value: "1"   # temporary: capture '서비스' negatives for jarvis_ko v3
             - name: MAX_SESSION
               value: "1800"   # 30 min runaway guard; normal chats end on 15 s idle
             - name: WAKE_CHIME
