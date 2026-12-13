@@ -4,6 +4,7 @@ resources:
   - namespace.yaml
   - deployment.yaml
   - service.yaml
+  - rbac.yaml # SA voice-gw: read-only nodes/pods/argo apps for k3s_status
   - sealedsecret-env.yaml # voice-gw-env: Qwen key/workspace, device token, claude-box host
   - sealedsecret-ssh.yaml # voice-gw-ssh: forced-command key for claude-box + known_hosts
   - sealedsecret-ghcr.yaml # ghcr-sushistack: pull cred for the PRIVATE image (re-sealed for ns voice-gw)
