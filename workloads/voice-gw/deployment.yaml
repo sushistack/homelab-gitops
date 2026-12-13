@@ -42,6 +42,8 @@ spec:
               value: hey_jarvis   # official model
             - name: WAKE_VERIFIER   # owner's-voice custom verifier (held-out 14/25 -> 22/25); remove to go back to stock
               value: hey_jarvis=/app/models/hey_jarvis_verifier.pkl
+            - name: WAKE_VERIFIER_THRESHOLD   # verifier re-scores frames above this base score; 0.02 held-out best (0.005 = false 0.25)
+              value: "0.02"
             - name: WAKE_THRESHOLD
               value: "0.5"   # calibration knob: raise on false wakes
             - name: QWEN_VOICE
