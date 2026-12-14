@@ -151,11 +151,11 @@ workloads:
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:ca95865b9ce5b24acaaba777606a2086876df993cf76bd90b4b7e1fcd43530a4   # sha-940a5c4 (dev 2026-12-14: vignal #295 `rehearse` command + shorts-layout read; store v42, same schema as prod)
+    image: ghcr.io/sushistack/vignal@sha256:c7f604e76db20ce4bd78b6589e5f05eca2ddcbdd5744093815270971b4dcaea1   # sha-4a42d56 (dev 2026-12-14: vignal #296 one server error no longer fails the run; store v42, same schema as prod)
   vignal-rehearse:
     manifest: workloads/vignal/cronjob-rehearse.yaml
     # Weekly `vignal rehearse` (2026-12-14). Same image as vignal-shadow; bump both with the prod pin on a store schema change.
-    image: ghcr.io/sushistack/vignal@sha256:ca95865b9ce5b24acaaba777606a2086876df993cf76bd90b4b7e1fcd43530a4   # sha-940a5c4 (dev 2026-12-14: vignal #295 `rehearse` command + shorts-layout read; store v42, same schema as prod)
+    image: ghcr.io/sushistack/vignal@sha256:c7f604e76db20ce4bd78b6589e5f05eca2ddcbdd5744093815270971b4dcaea1   # sha-4a42d56 (dev 2026-12-14: vignal #296 one server error no longer fails the run; store v42, same schema as prod)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
