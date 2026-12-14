@@ -1,0 +1,88 @@
+# vignal shadow — 예비 수집 경로(공개 페이지 읽기, vignal internal/source/crawl) 주간 점검. 2026-12-14 사용자 요청:
+# "API 와 별개로 안정성을 위해 유지하고, 일주일에 1번은 실제로 돌려 섀도 테스트".
+# 매주 월 21:30 KST(18:30 수집이 끝난 뒤, 쿼터 날짜가 바뀐 직후): standard 채널 무작위 20개를 Data API 와 공개 페이지
+# 양쪽에서 읽어 비교한다 — 페이지 요청 100회(3~6초 간격, 약 8분), 쿼터 약 40유닛. 정기 수집(crawl.enabled)은 꺼진 그대로다.
+# 결과는 로그(JSON)와 ntfy 카드 1장(통과도 보냄: 한 주 동안 카드가 없으면 안 돈 것). 한 항목이 10% 넘게 다르거나
+# 페이지 쪽이 멈추면(막힘·구조 변경) Job 실패. DB 에는 쿼터 장부 말고 쓰지 않는다.
+# 끄기 = `spec.suspend: true` 를 PR 로 (kubectl patch 는 selfHeal 이 되돌림).
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: vignal-shadow
+spec:
+  schedule: "30 21 * * 1"
+  timeZone: Asia/Seoul
+  concurrencyPolicy: Forbid
+  suspend: false
+  startingDeadlineSeconds: 600
+  successfulJobsHistoryLimit: 2
+  failedJobsHistoryLimit: 2
+  jobTemplate:
+    spec:
+      backoffLimit: 0            # 실패는 결과다. 다시 읽지 않는다(막힘 신호 뒤 재시도 금지)
+      activeDeadlineSeconds: 1800
+      template:
+        metadata:
+          labels:
+            app.kubernetes.io/name: vignal
+            app.kubernetes.io/component: shadow
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          imagePullSecrets:
+            - name: ghcr-sushistack
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 65532
+            runAsGroup: 65532
+            fsGroup: 65532
+            seccompProfile:
+              type: RuntimeDefault
+          containers:
+            - name: vignal
+              # `shadow` 명령이 들어 있는 첫 이미지. prod 이미지(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
+              image: ghcr.io/sushistack/vignal@sha256:1fef05361e47ef9da7f09c3030b4d5d553f6249ef27189d10484b8fccd1ce9be   # sha-d9f59cf (dev 2026-12-14: vignal #293 `shadow` command; store v42, same schema as prod)
+              args: ["shadow", "--channels", "20", "--videos", "3"]
+              env:
+                - name: TZ
+                  value: Asia/Seoul
+                - name: VIGNAL_DB
+                  value: /data/vignal.db
+                - name: VIGNAL_CONFIG_DIR
+                  value: /config
+                - name: TMPDIR
+                  value: /tmp
+                - name: YOUTUBE_API_KEY
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: YOUTUBE_API_KEY } }
+                - name: NTFY_URL
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_URL } }
+                - name: NTFY_TOKEN
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_TOKEN } }
+              resources:
+                requests:
+                  cpu: 20m
+                  memory: 64Mi
+                limits:
+                  memory: 512Mi
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop: ["ALL"]
+              volumeMounts:
+                - name: data
+                  mountPath: /data
+                - name: config
+                  mountPath: /config
+                  readOnly: true
+                - name: tmp
+                  mountPath: /tmp
+          volumes:
+            - name: data
+              persistentVolumeClaim:
+                claimName: vignal-data
+            - name: config
+              configMap:
+                name: vignal-config
+            - name: tmp
+              emptyDir: {}
