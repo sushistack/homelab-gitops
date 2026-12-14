@@ -41,7 +41,7 @@ spec:
           containers:
             - name: vignal
               # `shadow` 명령이 들어 있는 첫 이미지. prod 이미지(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
-              image: ghcr.io/sushistack/vignal@sha256:1fef05361e47ef9da7f09c3030b4d5d553f6249ef27189d10484b8fccd1ce9be   # sha-d9f59cf (dev 2026-12-14: vignal #293 `shadow` command; store v42, same schema as prod)
+              image: ghcr.io/sushistack/vignal@sha256:ca95865b9ce5b24acaaba777606a2086876df993cf76bd90b4b7e1fcd43530a4   # sha-940a5c4 (dev 2026-12-14: vignal #295 `rehearse` command + shorts-layout read; store v42, same schema as prod)
               args: ["shadow", "--channels", "20", "--videos", "3"]
               env:
                 - name: TZ
