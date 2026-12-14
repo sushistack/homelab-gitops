@@ -142,12 +142,16 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:d57832334d5b1ff6d12c59f8f5c44f9ec50c00b90d39d2473664c7e6f2b73362   # sha-1e34f3d (main 2026-12-09 release #288: scout mention_desc_calls, policy without dates; store v42 — do not roll back past sha-3107f2a)
+    image: ghcr.io/sushistack/vignal@sha256:afb86f28e4730ca868dddae5b6dd0d597a27b2da1426f2b514e5a5375c6afd4b   # sha-bf36076 (main 2026-12-10 release #290: new-word detection links other spellings to the existing subject; store v42 — do not roll back past sha-3107f2a)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
     image: ghcr.io/sushistack/vignal@sha256:5c2e1213db4f3adf472eee7332e15b0f96d5ef9a2fc200b62caf3e72a59bd4d9   # sha-94f5da6 (dev 2026-12-09: subjects/calendar.json, store v42)
+  vignal-shadow:
+    manifest: workloads/vignal/cronjob-shadow.yaml
+    # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
+    image: ghcr.io/sushistack/vignal@sha256:1fef05361e47ef9da7f09c3030b4d5d553f6249ef27189d10484b8fccd1ce9be   # sha-d9f59cf (dev 2026-12-14: vignal #293 `shadow` command; store v42, same schema as prod)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
