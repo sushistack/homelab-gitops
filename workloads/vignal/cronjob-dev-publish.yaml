@@ -107,7 +107,7 @@ spec:
                   cpu: 50m
                   memory: 128Mi
                 limits:
-                  memory: 3Gi              # OOM at 2Gi 2026-11-13 (sha-998f618: peers/stats/provisional facts); OOM at 1Gi 2026-11-10 (vtopic + observe_tags + publish in one job); OOM at 512Mi 2026-11-03
+                  memory: 4Gi              # 2026-12-17: OOM at 3Gi (tracked channels 5k -> 8.1k from seeding). OOM at 2Gi 2026-11-13 (sha-998f618: peers/stats/provisional facts); OOM at 1Gi 2026-11-10 (vtopic + observe_tags + publish in one job); OOM at 512Mi 2026-11-03
               securityContext:
                 allowPrivilegeEscalation: false
                 readOnlyRootFilesystem: true
