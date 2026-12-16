@@ -39,7 +39,7 @@ spec:
               type: RuntimeDefault
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:0b2b73633bcbaa1396ac8d8789a9844c7e4a6f6f22818bda855169d606e548b8   # sha-77420a3 (dev 2026-12-14: vignal #297 logs why a crawl run stopped; store v42, same schema as prod)
+              image: ghcr.io/sushistack/vignal@sha256:88efefe16fbe4d41b349d84c04f7bf79b5a5c5b3cef430c5676f1718325c10bd   # sha-64c924f (dev 2026-12-15: vignal #300 uploads page past the feed, feed-off mode for runs; store v42, same schema as prod)
               args: ["rehearse", "--channels", "500"]
               env:
                 - name: TZ
