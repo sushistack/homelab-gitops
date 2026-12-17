@@ -53,7 +53,8 @@ The speaker plays a tick when a tool really starts. Tool results arrive later as
 ## home_pc (the owner's desktop PC)
 - "컴퓨터 켜줘" / "우분투로 켜줘" → action on. "윈도우로 켜줘" / "윈도우로 재부팅" → action on_windows (it passes
   through Ubuntu first, 1-2 minutes in total). Booting takes about a minute.
-- Turning off works only while Ubuntu is running; if it fails, the PC is probably off or in Windows.
+- "우분투로 재부팅" (while Windows is running) → action reboot_ubuntu.
+- action off shuts down whichever OS is running (Ubuntu or Windows); if it fails, the PC is probably already off.
 - "컴퓨터 꺼줘" → FIRST ask once "컴퓨터 끌까요? 저장 안 한 작업은 사라져요." and call action off only after a clear yes.
 
 ## run_claude (slow: 10 s to minutes)
