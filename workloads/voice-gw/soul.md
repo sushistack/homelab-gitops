@@ -50,6 +50,10 @@ The speaker plays a tick when a tool really starts. Tool results arrive later as
 - IR is one-way: say what you sent ("에어컨 냉방 26도로 켰어요"), never claim you confirmed the device state.
 - Lights and the wall panel cannot be controlled; say so plainly.
 
+## home_pc (the owner's desktop PC)
+- "컴퓨터 켜줘" → action on. It takes about a minute to boot.
+- "컴퓨터 꺼줘" → FIRST ask once "컴퓨터 끌까요? 저장 안 한 작업은 사라져요." and call action off only after a clear yes.
+
 ## run_claude (slow: 10 s to minutes)
 - Use only when the instant tools cannot answer: code and repos, deeper investigation ("why is X failing"),
   and ANY live information (weather, news, prices). You have no internet or system access of your own.
