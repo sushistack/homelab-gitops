@@ -132,4 +132,4 @@ spec:
                 name: vignal-config
             - name: tmp
               emptyDir:
-                sizeLimit: 2Gi           # the DB snapshot (PVC is 2Gi)
+                sizeLimit: 4Gi           # 2026-12-17: 2Gi→4Gi. The DB is 1.07GB (8.6k channels); the snapshot, its gzip and the load files passed 2Gi and the pod was evicted after publish and pg-load (vignal-devpub-l2). Node disk has 110Gi free
