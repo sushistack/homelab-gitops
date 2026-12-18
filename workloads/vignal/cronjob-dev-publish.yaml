@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:c672fc673686645baa4e34bed07a4dce4ecf0c2eb592abeb6982c04520f1e702   # sha-943776c (main 2026-12-18 release #306: publish spills release files to a temp dir; store v42 — do not roll back past sha-3107f2a)
+              image: ghcr.io/sushistack/vignal@sha256:0ed2e8e069a69bc913a9b2d1caa49654d24fe1c595531782162b1f8c19c3b8b1   # sha-72e3c59 (main 2026-12-18 #313: publish streams sync rows through temp files; Threads daily post; store v42 — do not roll back past sha-3107f2a)
               args: ["publish-dev"]
               env:
                 - name: TZ
