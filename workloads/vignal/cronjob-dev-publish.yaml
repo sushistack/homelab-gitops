@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:e5c56fca56539d4c900d75c47710e3e52f89b15717c73c0781f267dee6f7fc9a   # sha-216dc6f (main 2026-12-18 release #305: metric rows read per feature; store v42 — do not roll back past sha-3107f2a)
+              image: ghcr.io/sushistack/vignal@sha256:c672fc673686645baa4e34bed07a4dce4ecf0c2eb592abeb6982c04520f1e702   # sha-943776c (main 2026-12-18 release #306: publish spills release files to a temp dir; store v42 — do not roll back past sha-3107f2a)
               args: ["publish-dev"]
               env:
                 - name: TZ
@@ -134,4 +134,4 @@ spec:
                 name: vignal-config
             - name: tmp
               emptyDir:
-                sizeLimit: 4Gi           # 2026-12-17: 2Gi→4Gi. The DB is 1.07GB (8.6k channels); the snapshot, its gzip and the load files passed 2Gi and the pod was evicted after publish and pg-load (vignal-devpub-l2). Node disk has 110Gi free
+                sizeLimit: 6Gi           # 2026-12-18: 4Gi→6Gi. Publish now spills the release (~590 MB at 8.2k channels, ~1.1 GB at 15k) to /tmp too. 2026-12-17: 2Gi→4Gi. The DB is 1.07GB (8.6k channels); the snapshot, its gzip and the load files passed 2Gi and the pod was evicted after publish and pg-load (vignal-devpub-l2). Node disk has 110Gi free
