@@ -142,12 +142,12 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:e80e12ccf2596416fc1c29778d7b8b3940990e4f30395416ffeaadc8822feea0   # sha-efb331b (main 2026-12-17 release #304: backup buffer sized once; trend lists keep 5 per level 2 (#303); store v42 — do not roll back past sha-3107f2a)
+    image: ghcr.io/sushistack/vignal@sha256:e5c56fca56539d4c900d75c47710e3e52f89b15717c73c0781f267dee6f7fc9a   # sha-216dc6f (main 2026-12-18 release #305: metric rows read per feature; store v42 — do not roll back past sha-3107f2a)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:7f73d598b48e9341f5fd6489eae5178c1ffbbcce26dbd73205dea646fcd3dc6b   # sha-3bb4ecc (dev 2026-12-17: vignal #303 every level 2 keeps its own 5 rows in the trend lists; store v42)
+    image: ghcr.io/sushistack/vignal@sha256:e5c56fca56539d4c900d75c47710e3e52f89b15717c73c0781f267dee6f7fc9a   # sha-216dc6f (main 2026-12-18 release #305: metric rows read per feature; store v42 — do not roll back past sha-3107f2a)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
