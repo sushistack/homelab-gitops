@@ -77,6 +77,8 @@ spec:
               env:
                 - name: TZ
                   value: Asia/Seoul
+                - name: GOMEMLIMIT   # 2026-12-18: under the 4Gi limit so GC tightens before the kernel kills
+                  value: 3500MiB
                 - name: VIGNAL_PUBLISH_TARGET
                   value: r2
                 - name: VIGNAL_DB
