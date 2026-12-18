@@ -17,10 +17,10 @@ kind: CronJob
 metadata:
   name: vignal-dev-publish
 spec:
-  # 2026-11-24: once a day (07:25 KST, 55 min after the 06:30 prod run). Every 6 h made vignal-data-dev write as many
+  # 2026-12-18: 09:25 KST (was 07:25): the 06:30 prod run now takes up to ~90 min and both jobs (6Gi + 4Gi) share k3s-cp-2. 2026-11-24: once a day (55 min after the 06:30 prod run). Every 6 h made vignal-data-dev write as many
   # D1 rows as prod (~1.6-2.2M/day) and pushed the account past the 50M/month included writes. Accepted cost: dev shows
   # the "갱신 지연" banner after ~12 h each day. A snapshot taken during a prod run is still consistent (WAL read transaction).
-  schedule: "25 7 * * *"
+  schedule: "25 9 * * *"
   timeZone: Asia/Seoul
   concurrencyPolicy: Forbid
   suspend: false
