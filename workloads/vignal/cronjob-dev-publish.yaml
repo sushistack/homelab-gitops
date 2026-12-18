@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:7f73d598b48e9341f5fd6489eae5178c1ffbbcce26dbd73205dea646fcd3dc6b   # sha-3bb4ecc (dev 2026-12-17: vignal #303 every level 2 keeps its own 5 rows in the trend lists; store v42)
+              image: ghcr.io/sushistack/vignal@sha256:e5c56fca56539d4c900d75c47710e3e52f89b15717c73c0781f267dee6f7fc9a   # sha-216dc6f (main 2026-12-18 release #305: metric rows read per feature; store v42 — do not roll back past sha-3107f2a)
               args: ["publish-dev"]
               env:
                 - name: TZ
