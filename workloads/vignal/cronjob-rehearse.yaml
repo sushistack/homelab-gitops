@@ -1,7 +1,7 @@
 # vignal rehearse — 전환 리허설. 2026-12-14 사용자: "목표는 API 가 끊겼을 때 완벽한 대체가 가능한가".
 # 매주 목 21:30 KST: DB 를 /tmp 에 두 벌 복사해 standard 채널 무작위 500개만 남기고, 한 벌은 Data API 로, 한 벌은
-# 공개 페이지로 discover·observe 를 돌린 뒤 두 실행이 쓴 것을 비교한다 (vignal #295). 페이지 요청 약 2,500회
-# (3~6초 간격, 약 3시간), 쿼터 약 250유닛. 실제 DB 는 읽기만 하고 발행·모델 호출·수집기 알림·핑은 하지 않는다.
+# 공개 페이지로 intake(가짜 추적 요청 6건)·discover·observe·reconcile·compute 를 돌린 뒤 두 실행이 쓴 것을 비교한다
+# (vignal #295, #312). 페이지 요청 1,000~4,000회(3~6초 간격, 1~5시간), 쿼터 약 150유닛. 실제 DB 는 읽기만 하고 발행·모델 호출·수집기 알림·핑은 하지 않는다.
 # 결과는 로그(JSON)와 ntfy 카드 1장(통과도 보냄). 페이지 쪽이 10% 넘게 빠뜨리거나 일찍 멈추면 Job 실패.
 # 값 비교만 하는 가벼운 점검은 cronjob-shadow.yaml (월 21:30). 끄기 = `spec.suspend: true` 를 PR 로.
 apiVersion: batch/v1
@@ -19,7 +19,7 @@ spec:
   jobTemplate:
     spec:
       backoffLimit: 0            # 실패는 결과다. 다시 읽지 않는다(막힘 신호 뒤 재시도 금지)
-      activeDeadlineSeconds: 18000
+      activeDeadlineSeconds: 28800 # 2026-12-18: 채널당 요청이 3.5~8회로 실측됨(500채널 최대 약 5시간) + compute 두 번
       template:
         metadata:
           labels:
@@ -39,7 +39,7 @@ spec:
               type: RuntimeDefault
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:88efefe16fbe4d41b349d84c04f7bf79b5a5c5b3cef430c5676f1718325c10bd   # sha-64c924f (dev 2026-12-15: vignal #300 uploads page past the feed, feed-off mode for runs; store v42, same schema as prod)
+              image: ghcr.io/sushistack/vignal@sha256:6f138e3b5c6b22679ca029e44aa2f4c8cb4aaec4cc82886e834378d81bdaf4e4   # sha-ebe30b3 (dev 2026-12-18: vignal #312 rehearsal runs intake, reconcile and compute; store schema unchanged, same as prod)
               args: ["rehearse", "--channels", "500"]
               env:
                 - name: TZ
@@ -61,7 +61,7 @@ spec:
                   cpu: 20m
                   memory: 64Mi
                 limits:
-                  memory: 2Gi
+                  memory: 4Gi   # 2026-12-18: compute 단계가 약 1.9Gi 를 씀(로컬 실측)
               securityContext:
                 allowPrivilegeEscalation: false
                 readOnlyRootFilesystem: true
