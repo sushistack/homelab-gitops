@@ -39,7 +39,7 @@ spec:
               type: RuntimeDefault
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:6629389ecea6c160c4b4ab56887a81493a18dceee9213205e3c35921cb7064ee   # sha-9315f53 (dev 2026-12-19: vignal #320 rehearsal publishes into its scratch directory; store schema unchanged, same as prod)
+              image: ghcr.io/sushistack/vignal@sha256:f27e2f99e00f2aba2d6b1c0a1f9f6dafd7061a04d318a65c6cb48df291d2195c   # sha-bfd1409 (dev 2026-12-20: vignal #324 feed overflow rule; store schema unchanged, same as prod)
               args: ["rehearse", "--channels", "500"]
               env:
                 - name: TZ
