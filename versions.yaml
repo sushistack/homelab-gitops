@@ -151,11 +151,11 @@ workloads:
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:f27e2f99e00f2aba2d6b1c0a1f9f6dafd7061a04d318a65c6cb48df291d2195c   # sha-bfd1409 (dev 2026-12-20: vignal #324 feed overflow rule; store schema unchanged, same as prod)
+    image: ghcr.io/sushistack/vignal@sha256:f0f9542e98fed0469d8237d87611df79b9c83bda257dad9ff342ef0502cf042e   # sha-ea3a8ef (dev 2026-12-20: vignal #326 a stopped run names the unexpected page; store schema unchanged, same as prod)
   vignal-rehearse:
     manifest: workloads/vignal/cronjob-rehearse.yaml
     # Weekly `vignal rehearse` (2026-12-14). Same image as vignal-shadow; bump both with the prod pin on a store schema change.
-    image: ghcr.io/sushistack/vignal@sha256:f27e2f99e00f2aba2d6b1c0a1f9f6dafd7061a04d318a65c6cb48df291d2195c   # sha-bfd1409 (dev 2026-12-20: vignal #324 feed overflow rule; store schema unchanged, same as prod)
+    image: ghcr.io/sushistack/vignal@sha256:f0f9542e98fed0469d8237d87611df79b9c83bda257dad9ff342ef0502cf042e   # sha-ea3a8ef (dev 2026-12-20: vignal #326 a stopped run names the unexpected page; store schema unchanged, same as prod)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
