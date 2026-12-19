@@ -151,11 +151,11 @@ workloads:
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:6f138e3b5c6b22679ca029e44aa2f4c8cb4aaec4cc82886e834378d81bdaf4e4   # sha-ebe30b3 (dev 2026-12-18: vignal #312 rehearsal runs intake, reconcile and compute; store schema unchanged, same as prod)
+    image: ghcr.io/sushistack/vignal@sha256:6629389ecea6c160c4b4ab56887a81493a18dceee9213205e3c35921cb7064ee   # sha-9315f53 (dev 2026-12-19: vignal #320 rehearsal publishes into its scratch directory; store schema unchanged, same as prod)
   vignal-rehearse:
     manifest: workloads/vignal/cronjob-rehearse.yaml
     # Weekly `vignal rehearse` (2026-12-14). Same image as vignal-shadow; bump both with the prod pin on a store schema change.
-    image: ghcr.io/sushistack/vignal@sha256:6f138e3b5c6b22679ca029e44aa2f4c8cb4aaec4cc82886e834378d81bdaf4e4   # sha-ebe30b3 (dev 2026-12-18: vignal #312 rehearsal runs intake, reconcile and compute; store schema unchanged, same as prod)
+    image: ghcr.io/sushistack/vignal@sha256:6629389ecea6c160c4b4ab56887a81493a18dceee9213205e3c35921cb7064ee   # sha-9315f53 (dev 2026-12-19: vignal #320 rehearsal publishes into its scratch directory; store schema unchanged, same as prod)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
