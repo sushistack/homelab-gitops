@@ -2705,6 +2705,18 @@ channels:
   - channel_id: UCpa4pipUWQ9S3-pwpc2u2Rw
     topic: self-dev
     note: "소피반 힐링튜브 · education → self-dev: 영상 주제 판정 10/10이 self-dev, 최근 제목 확인(예: 연말인데 나만 이래?! #shor / 내 숨 쉴 구멍 하나는 지키세요  / 소피반 힐링튜브 Ep. 25 연말) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC-3Fh1L6hOSV9ylvpr5g8_Q
+    topic: web-drama
+    note: "숏플레이 · 상황극 쇼츠(장모님 파김치 vs 시어머니 배추김치, 회식 후 짤린 신입 빌런). 경제·재테크 숏폼 목록 2번째에 나옴(r34p c02 '경제 숏폼에 시트콤') (2026-12-20 #440 반영 뒤 prod 화면에서 확인, 최근 제목 8~12개, claude)"
+  - channel_id: UCPCLaK5rN-7kpf8SltymifA
+    topic: web-drama
+    note: "국밥 같은 이야기 · 가족 감동 이야기 영상, 음식 아님(이름의 '국밥'). 먹방·맛집 주간 브리핑 '평소보다 많이 본 영상' 2위에 나옴 (2026-12-20 #440 반영 뒤 prod 화면에서 확인, 최근 제목 8~12개, claude)"
+  - channel_id: UC7BTpqWY7L4e91U5AkLVShg
+    topic: web-drama
+    note: "둠칫 Doomchit · 예능 '내 아이의 사생활' 클립. 요리에 있어 먹방·맛집 브리핑에 나옴 (2026-12-20 #440 반영 뒤 prod 화면에서 확인, 최근 제목 8~12개, claude)"
+  - channel_id: UCgTu4y8j7pqVkQ0cdOlOfdA
+    topic: economy
+    note: "소상공인시장진흥공단 · 공공기관 홍보(보도자료, 역사 속 소상공인 이야기). 먹방·맛집 브리핑 '평소보다 많이 본 영상' 1위에 나옴 (2026-12-20 #440 반영 뒤 prod 화면에서 확인, 최근 제목 8~12개, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
