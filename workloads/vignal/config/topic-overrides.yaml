@@ -2417,6 +2417,12 @@ channels:
   - channel_id: UCOHM2N1YQdb-cHWxJxwBMLQ
     topic: web-drama
     note: "아는형님 Knowingbros · JTBC 예능 클립. 스포츠에 있었음 (2026-12-18 r34p 패널·분류 점검, 최근 제목 확인, claude)"
+  - channel_id: UCOPbyi0GzM0LsEG9JXJVuJA
+    topic: web-drama
+    note: "9트쫑 · 코미디 토크·쇼츠(나락감지테스트, 말싸움 이기는 방법), 화장품 영상 없음. 뷰티 › 기타 뷰티 구독자 5위(95만)였음 (2026-12-19 뷰티 구독자 20만 이상 86곳 제목 검토, claude)"
+  - channel_id: UCZpbkqAbRNdosEj1uREjzLg
+    topic: fitness
+    note: "닥터써클 Dr.Circle · 정형외과 건강 정보(허리·척추·무릎), 최근 14개 모두. 뷰티 › 기타 뷰티에 있었음 (2026-12-19 뷰티 구독자 20만 이상 86곳 제목 검토, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
