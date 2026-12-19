@@ -2603,6 +2603,108 @@ channels:
   - channel_id: UCexUyFaq9YH7XJfCQzVR_jg
     topic: education
     note: "교육부 · fashion → education: 영상 주제 판정 6/8이 education, 최근 제목 확인(예: 우리 아이 돌봄 신청, 이제 정부 / 고등학생이 만든 AI, 전문가에게 / 둘다 보내면.......얼마지? ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCCupuDy8akQiIdJI0JJSiFA
+    topic: economy
+    note: "성공주식연구소 - 성주연 · self-dev → economy: 영상 주제 판정 69/69이 economy, 최근 제목 확인(예: [삼현 주가전망] 5분전 속보!  / [엔켐 주가전망] 전부다 속았었다 / [비에이치아이 주가전망] 긴급속보) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCZpTWk-h6h7Jd_gfVi8UvSw
+    topic: issue
+    note: "감동카메라 · news → issue: 영상 주제 판정 23/27이 issue, 최근 제목 확인(예: '라디에이터 다 뜯고 한국 온돌  / '도대체 한국 노래만 틀면 왜 이 / 미국 폭설에서 한국인 10명 살린) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCYF4ZvKcLBGOmNcW2oJdCJQ
+    topic: web-drama
+    note: "갔다온탁형 · fitness → web-drama: 영상 주제 판정 17/19이 web-drama, 최근 제목 확인(예: [나는솔로 35기] 오랜만에 역대 / [나는솔로 35기] 변리사 영수부 / [사계민박] 뽀뽀남 영호부터 태권) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCdMSmqGh1EpMwtnRUtLjf5A
+    topic: politics
+    note: "전인범장군 · economy → politics: 영상 주제 판정 7/9이 politics, 최근 제목 확인(예: 미국이 전작권 전환을 반대하지 않 / 日 방위비 66조 엔, 北은 핵보 / POW/MIA 추모의 날) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCLZhj3NlVW6-A9Wwo99XQhA
+    topic: sports
+    note: "마마동고 빌리어드 · music → sports: 영상 주제 판정 9/10이 sports, 최근 제목 확인(예: 되돌아오기로 해결하세요! / 밀어치기가 왜 안 되지? 해법은  / 모아치기 대회전vs비껴치기) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC84aGnDwT_djvdsb8B2WE8Q
+    topic: sports
+    note: "어나더뉴스 · news → sports: 영상 주제 판정 11/15이 sports, 최근 제목 확인(예: 손흥민 맨유 7번 전격 확정! 호 / 손흥민 맨유행에 호날두까지 나섰다 / 손흥민 맨유행에 박지성까지 움직였) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCX5NQ_50OhsES2bgDCJQHwQ
+    topic: education
+    note: "김재우의 영어회화 · self-dev → education: 영상 주제 판정 35/42이 education, 최근 제목 확인(예: '내일 밤에 뭐해?' 영어로? # / 영어 10년 해도 말이 안 나온다 / '나도 끼워줘!' 영어로? #여) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCs5t49OO45iACH8F4ttaf-w
+    topic: cooking
+    note: "건강은하수 · fitness → cooking: 영상 주제 판정 16/18이 cooking, 최근 제목 확인(예: 계란장조림, 똑같이 삶았는데 왜  / 건강해 보여서 골랐는데… 늘 사던 / 학교 앞 떡볶이는 왜 양념이 착 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCKkQCiCP8_RDFwzhZXbEtow
+    topic: movie-review
+    note: "미래 단편 드라마 · web-drama → movie-review: 영상 주제 판정 26/26이 movie-review, 최근 제목 확인(예: 글도 모르는 폐물 소년, 백관도  / 📢신작 시즌2! 소년, 사냥꾼으로 / 📢시즌2! 무협 괴도, 시험지 훔) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCGUyw03cVklKtQ7WD1EJ9Wg
+    topic: cooking
+    note: "아무도몰랐던꿀팁 · living → cooking: 영상 주제 판정 14/16이 cooking, 최근 제목 확인(예: 달걀 사오면 아직도 볶거나 삶아  / 우유를 기름에 튀긴다고요? 겉은  / 아이가 탕수육 먹고 싶다고 할 때) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCPbN15mYCxBduSIPH02i9ow
+    topic: movie-review
+    note: "심쿵로맨스 · web-drama → movie-review: 영상 주제 판정 12/16이 movie-review, 최근 제목 확인(예: 모두가 바람둥이 재벌남은 사랑에  / 임신 중 CEO 남편에게 이혼 서 / CEO 가족이 간호사의 속마음을 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCa4wqP-ZqiP-hsY1PG3pfBw
+    topic: news
+    note: "캔디 KANDY_KBS제주 · travel → news: 영상 주제 판정 22/27이 news, 최근 제목 확인(예: 한라산 탐방길 안전, AI 드론이 / 40년 전 선배들의 외침…후배들이 / ‘농지법 위반’ 강병삼 전 제주시) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCjyzb_GRu5ZwszkhJ98WSHw
+    topic: politics
+    note: "일개주권자 · education → politics: 영상 주제 판정 14/16이 politics, 최근 제목 확인(예: 다카이치 점점 힘들겠네💦외교의 기 / 김어준, ‘이순채’ 발언 점점 명 / 정청래 징계 구실💥조희대가 만들어) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC30N_JhDVyXBxVLsCnWuf-Q
+    topic: real-estate
+    note: "빅톡TV · economy → real-estate: 영상 주제 판정 17/17이 real-estate, 최근 제목 확인(예: 토허제는 규제 자체가 잘못 됐다. / 빌딩가진 건물주들이 몰락하고 있다 / 건물주들의 몰락! 공실에 빚만 남) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCYG-lSA8ncFAbBZFJ7Dde9A
+    topic: mystery
+    note: "모모타로 · living → mystery: 영상 주제 판정 8/10이 mystery, 최근 제목 확인(예: 결국 우리는 어떤 사이가 될까?이 / 도대체가 보이지 않고 있는 그 사 / 지금 그 사람이 당신에게 감추고 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCrmgOl2-SuUBzqZisiC3pGg
+    topic: web-drama
+    note: "예능한스푼 · celeb → web-drama: 영상 주제 판정 14/16이 web-drama, 최근 제목 확인(예: 외모가 너무 뛰어나면 생기는 일ㅋ / 얼굴 안 보고 결혼하면 생기는 일 / 김동현 앞에서 어깨 빠지면 생기는) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC3pgA7b3q8TL2OUKJUN0N1w
+    topic: outdoor
+    note: "코러낚시TV · sports → outdoor: 영상 주제 판정 18/19이 outdoor, 최근 제목 확인(예: 🔥 어머… 저 지금 너무 뜨거워요 / 🔴 쿠로시오 10주년 특집! 경량 / 10주년이라 이 가격이 가능하다고) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCStee1HKjdIwU6Ej3cf-PSA
+    topic: outdoor
+    note: "님신 낚시 TV · sports → outdoor: 영상 주제 판정 25/28이 outdoor, 최근 제목 확인(예: 신통조구 더더더 2 더오름 전자찌 / 빙어 낚시 느나 포인트 김포 낚시 / 빙어 낚시터 개장 김포 낚시터 왔) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC2rY7WTWzyDZieOChQTkMMw
+    topic: music
+    note: "엠아이디 댄스학원 / MID DANCE ACADEM · fitness → music: 영상 주제 판정 100/100이 music, 최근 제목 확인(예: RENAN Choreography / RENAN Choreography / SUWON Choreography) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCTA_YKB9BZ8YsGqUumw8OKg
+    topic: music
+    note: "웰컴샘영어TV · education → music: 영상 주제 판정 16/21이 music, 최근 제목 확인(예: Dance Challenge [웰 / #dance challenge [ / 담다디~셔플댄스 첼린지 [파주셔플) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC-hEIhofuvQaSosf_dHxlGg
+    topic: outdoor
+    note: "낚핑TV 부부낚시 · sports → outdoor: 영상 주제 판정 11/11이 outdoor, 최근 제목 확인(예: [ 필수 크릴 미끼 사용법 ] 학 / [ 학꽁치낚시 쌍바늘 매듭법 ]  / [ 감성돔 아부리 ] 부부낚시 낚) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCnPJU7WVP9iSUZIA5xhahEA
+    topic: movie-review
+    note: "숏드라마열전 · web-drama → movie-review: 영상 주제 판정 8/11이 movie-review, 최근 제목 확인(예: 격투아가씨 6편 / 격투아가씨 5편 / 격투아가씨 4편) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCJkKGr04PJxWgWIeGWDEDmA
+    topic: living
+    note: "오늘의 식물일기 · education → living: 영상 주제 판정 51/66이 living, 최근 제목 확인(예: 색돌로 꾸미는 스킨답서스 삼색 화 / 색돌로 꾸미는 산세베리아 삼색 화 / 마른 나무로 꾸미는 화사한 난초 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC2nQMVpA0uQwezLapvbYyLA
+    topic: living
+    note: "건강텔링 · fitness → living: 영상 주제 판정 23/30이 living, 최근 제목 확인(예: 코스트코 요리 준비! 시작부터 지 / 코스트코에서 집들이 선물로 괜찮은 / 코스트코에서 아침 준비를 빠르게 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCof5xCvopLE9TcgZz3oqb5Q
+    topic: outdoor
+    note: "혜연아 낚시가자~ · sports → outdoor: 영상 주제 판정 8/8이 outdoor, 최근 제목 확인(예: !'여기 감성돔이 터져나옵니다'! / 바다 한가운데서 떼로 올라온 '이 / !낚시하다 이런 날도 있네요… 돌) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC5IysA0dDXGxje-3zJfwtoA
+    topic: movie-review
+    note: "K-심쿵 드라마 · web-drama → movie-review: 영상 주제 판정 25/27이 movie-review, 최근 제목 확인(예: 신규 에피소드🤫제주도서 주워 온  / 신규 에피소드🤫재벌 2세가 끼고  / 신규 에피소드🤫눈먼 아내 상어 수) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC12Y6b_gaHafos8SchjMaJA
+    topic: outdoor
+    note: "척포낚시 루어 TV · sports → outdoor: 영상 주제 판정 9/9이 outdoor, 최근 제목 확인(예: 볼락루어 웜? 지그헤드? 선택장애 / 베이트릴 줄 뽑는 꿀팁! / 베이트릴 의외로 잘 모르는 기능 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCu4vSiHsadWOOjInbyJzRWQ
+    topic: outdoor
+    note: "한국낚시방송 Korea Fishing Broadca · sports → outdoor: 영상 주제 판정 55/58이 outdoor, 최근 제목 확인(예: '여수만 오면 왜 이럴까요?' 짙 / 겨울에만 즐길 수 있는 초특급 실 / [갯바위 급류 공략 실전] 통영 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCfYbgUklmL0qJv9kks-cDug
+    topic: music
+    note: "스마일 김샘 TV · education → music: 영상 주제 판정 11/12이 music, 최근 제목 확인(예: 박지현 노래｜사는게 별거 있나요, / 무명전설 하루｜널 위해 살고 싶다 / 장민호 – 남자는 말합니다 ❤️ ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCKFzW5S81GLXJbX08m2Gm5w
+    topic: mukbang
+    note: "갓나온 맛도리 · news → mukbang: 영상 주제 판정 17/24이 mukbang, 최근 제목 확인(예: 그동안 갓나온 맛도리를 사랑해주셔 / 그동안 감사했습니다. / 집에서 직접 썰어먹으면 고작 3만) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCAdyUuXIXGgDbtBb3rICRVQ
+    topic: real-estate
+    note: "집슐랭 · economy → real-estate: 영상 주제 판정 72/84이 real-estate, 최근 제목 확인(예: 적정 공사비와 공사기간 확보... / 공공기관 2차 지방 이전 23일  / 농지 전수조사 위반, 처분 3년 ) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UC-zlUojiAg4-gC8IeiuvIKQ
+    topic: fashion
+    note: "뷰티다야 BeautyDAYA · beauty-life → fashion: 영상 주제 판정 7/9이 fashion, 최근 제목 확인(예: 매일입는 겨울가디건 BEST 3! / 어른여자코디 반목폴라티 추천!!  / 크리스마스 연말 모임 코디 티셔츠) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCxFGRoEhJ9bdBIGoblsVrUA
+    topic: music
+    note: "55대에서70대들의 낭만노래 · real-estate → music: 영상 주제 판정 30/36이 music, 최근 제목 확인(예: 81·82년 감성다방 낭만가요 1 / 무인도 라이브｜파도처럼 밀려오는  / 날개 라이브｜다시 일어나 날아오르) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
+  - channel_id: UCpa4pipUWQ9S3-pwpc2u2Rw
+    topic: self-dev
+    note: "소피반 힐링튜브 · education → self-dev: 영상 주제 판정 10/10이 self-dev, 최근 제목 확인(예: 연말인데 나만 이래?! #shor / 내 숨 쉴 구멍 하나는 지키세요  / 소피반 힐링튜브 Ep. 25 연말) (2026-12-19 구독자 10만 미만 불일치 점검, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
