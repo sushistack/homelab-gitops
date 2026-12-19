@@ -2423,6 +2423,186 @@ channels:
   - channel_id: UCZpbkqAbRNdosEj1uREjzLg
     topic: fitness
     note: "닥터써클 Dr.Circle · 정형외과 건강 정보(허리·척추·무릎), 최근 14개 모두. 뷰티 › 기타 뷰티에 있었음 (2026-12-19 뷰티 구독자 20만 이상 86곳 제목 검토, claude)"
+  - channel_id: UC5XuQ-xiWAB6f-qu6gJMDBQ
+    topic: mukbang
+    note: "흥삼이네 Heungsam's Family · vlog → mukbang: 영상 주제 판정 24/30이 mukbang, 최근 제목 확인(예: 솥뚜껑 채끝 등심에 짜파구리! # / 갓 담근 김장김치🥬 보쌈 대신 노 / 치즈가 쭉쭉~ 집에서 먹는 명랑핫) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC1WEOQjm8tyT1pXY6xaoYZQ
+    topic: anime
+    note: "또봇 Tobot · movie-review → anime: 영상 주제 판정 7/8이 anime, 최근 제목 확인(예: [시즌4] 7화, 동해의 멋진 하 / 스타록스의 힘으로 강해진 노블가디 / 또키를 꽂으면 순식간에 변신한다~) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCEOpiBqRgnWECxGUCld-GgQ
+    topic: economy
+    note: "성공투자TV · self-dev → economy: 영상 주제 판정 66/66이 economy, 최근 제목 확인(예: [분석] 삼성전기 주가 전망 10 / [분석] SK하이닉스 주가 전망  / [분석] 두산에너빌리티 주가 전망) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCLVwgJVAzHwA-zv88mrAeZw
+    topic: web-drama
+    note: "낄낄상회 · news → web-drama: 영상 주제 판정 9/9이 web-drama, 최근 제목 확인(예: 면회 와서 이별 ᄐ / 여친 집에 갇힌 / 술 안 마신다던) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC8WoHUeN-eLynnLKGkwajYQ
+    topic: music
+    note: "Beginagain 비긴어게인 · politics → music: 영상 주제 판정 10/12이 music, 최근 제목 확인(예: [나플리 : Playlist🎧]  / 따분한 일상 속 '일탈'을 꿈꾸며 / 연우신이 작업실에서 목 풀 때 부) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCJundLkbjldzL60kFfKm1vQ
+    topic: web-drama
+    note: "급식왕 · news → web-drama: 영상 주제 판정 8/10이 web-drama, 최근 제목 확인(예: 최후의 종소리 일주일 앞두고 시호 / [급식왕] MUST HAVE LO / 밀크쌤의 여자아이돌 등급 정하기!) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCPZIPuQPrfrUG9Xe_okEmQA
+    topic: music
+    note: "PLAVE 플레이브 · fitness → music: 영상 주제 판정 15/19이 music, 최근 제목 확인(예: PLAVE's Advent Cal / 다 있는 거야 다 있을 거야 #P / 거리에서 #PLAVE #플레이브 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC920m3pMPH45qztdhppZhwA
+    topic: web-drama
+    note: "유 퀴즈 온 더 튜브 · music → web-drama: 영상 주제 판정 27/34이 web-drama, 최근 제목 확인(예: 3대째 보신각 종의 역사를 이어온 / 평범한 의사에서 응급의학과를 만들 / 〈건축학개론〉 촬영 당시 제훈이 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC271vX3c3kYZsgpz7-zPBoA
+    topic: web-drama
+    note: "KBS Entertain: 깔깔티비 · game → web-drama: 영상 주제 판정 22/28이 web-drama, 최근 제목 확인(예: 이길 때마다 장어 리필❤️‍🔥 자 / 거울아 거울아 세상에서 제일 예쁜 / [1박2일 오분런] 종민이 너 때) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC71bDWLf8yXjGaAJgy55hyw
+    topic: economy
+    note: "상승시그널 TV · movie-review → economy: 영상 주제 판정 51/51이 economy, 최근 제목 확인(예: [신성이엔지 주가전망] 클린환경  / [어보브반도체 주가전망] 삼성·L / [야스 주가전망] LG디스플레이 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCoC-ZGuPCvJJrbcz9eMW8zw
+    topic: web-drama
+    note: "가비 걸 GABEE GIRL · travel → web-drama: 영상 주제 판정 7/8이 web-drama, 최근 제목 확인(예: 한정선은 모르ᄀ / 정당한 사이버 ᄇ / 선다형 플러팅) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCxuf3GXK290vcpFW0lxm0Uw
+    topic: politics
+    note: "이봉규TV · tech → politics: 영상 주제 판정 44/51이 politics, 최근 제목 확인(예: 이재명 옆에 사람이 자꾸 죽는 이 / 이재명 지지율 10%대까지 추락  / '부정선거 자백한 민주당 중진' ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCAP8OK0GHFbnL5OkY3j04Xw
+    topic: web-drama
+    note: "ENA 이엔에이 · fitness → web-drama: 영상 주제 판정 59/84이 web-drama, 최근 제목 확인(예: [2회 예고] ⚠️고막주의⚠️ 괄 / 로맨티스트 오너와 얌생이 빠니의  / 빨판 궤도의 기생충 플레이🐙 #야) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC9bmW16zKQP1SHnlssVUlnQ
+    topic: economy
+    note: "크립토미나티 · music → economy: 영상 주제 판정 16/16이 economy, 최근 제목 확인(예: [시바이누 코인전망]  피델리티가 / [리플코인 전망]'긴급! 비정상  / [시바이누 코인전망]  월가 거물) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCp8lZRI3NSCXxhn_a_WGVKQ
+    topic: economy
+    note: "표영호 tv  / 경제적 자유와 행복을 위하여 · news → economy: 영상 주제 판정 42/59이 economy, 최근 제목 확인(예: 은행과 기관들이 조용히 대량 매집 / 국가가 망하는 3가지 이유 / '나만 벼락거지 될 순 없다' 마) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCnj0yVadEmXKcUN5ztUY4uw
+    topic: politics
+    note: "백운기의 정어리TV · mukbang → politics: 영상 주제 판정 63/88이 politics, 최근 제목 확인(예: 고려대 학생들이 민주당에 보낸 경 / 민주당이 2030에게 외면받는 진 / 배달원 못 들어오게 하는 천룡인 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCXvQXTcC77Nav46NYc4FtDA
+    topic: politics
+    note: "어벤저스전략회의 · game → politics: 영상 주제 판정 88/93이 politics, 최근 제목 확인(예: 169 vs. 2166 / 고대를 보고 배워라 / 권력 잡으니 확 바뀐 이재명) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCGCGxsbmG_9nincyI7xypow
+    topic: economy
+    note: "한경 코리아마켓 · news → economy: 영상 주제 판정 51/55이 economy, 최근 제목 확인(예: 한국경제신문 30분 만에 읽기 | / 11번 중 11번 빠졌다...산타 / 한국경제신문 30분 만에 읽기 |) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCjoMs5nD5MLskL3ttjcBo0A
+    topic: politics
+    note: "유미카 · cars → politics: 영상 주제 판정 21/25이 politics, 최근 제목 확인(예: [몰아보기] 얼떨결에 한국 가는  / [최금희 몰아보기] 한국 살다 재 / 국정원에서 간첩 조사받다가 상상도) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC0MVv0wGYB078pISgHFwhzQ
+    topic: history
+    note: "최태성TV · education → history: 영상 주제 판정 12/13이 history, 최근 제목 확인(예: 한 달에 딱 한 번만 자식을 만날 / [재업로드] 공산성에 ★큰별쌤★이 / [재업로드] [국가물관리위원회X최) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCbhK2RMLvR141b8P9appsjQ
+    topic: web-drama
+    note: "뜻밖의 마케팅 Unexpected Marketing · vlog → web-drama: 영상 주제 판정 36/42이 web-drama, 최근 제목 확인(예: '선택해 줘서 고마워요' 말하는  / '너무 좋은 선택이었네' 일 관두 / '같이 야경 봤던 순간이요' 가장) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCRA5hbjN2NDxzNxXZkOAmKg
+    topic: news
+    note: "전주MBC News · celeb → news: 영상 주제 판정 72/81이 news, 최근 제목 확인(예: '김정은과 대화 한적있냐' 트럼프 / '영어만 들렸다' 미국 기자 '샤 / 이재명 대통령이 트럼프 면전에 던) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCOpYOjsIYd26PBC2Nexr8PQ
+    topic: mystery
+    note: "베짱이엔터테인먼트 · sports → mystery: 영상 주제 판정 8/11이 mystery, 최근 제목 확인(예: 🦋[특별 출연] 이유엽도사&혜성도 / 집안에 남아있는 아버지의 혼! # / 🦋[특별 출연] 이유엽도사(fea) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCh-cJriwFpmGf65b_yZhUUw
+    topic: self-dev
+    note: "현승원TV · real-estate → self-dev: 영상 주제 판정 8/10이 self-dev, 최근 제목 확인(예: 성경이 말하는 응답받는 기도의 비 / 매주 교회 가는 게 어려운 이유 / 아침에 1분씩 기도하면 바뀌는 놀) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCfn4ZZuQHGkNg8PZtNNRIIg
+    topic: web-drama
+    note: "예능내컷 · celeb → web-drama: 영상 주제 판정 77/94이 web-drama, 최근 제목 확인(예: 강호동한테 쪼잔하다고 말할 수 있 / 나도 현역 시절에는 인기 많았다니 / 강호동한테 삿대질하면 생기는 일ㅋ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UChfs1dQ5phBDBWZJ1hHLbUA
+    topic: game
+    note: "아빠킹 · issue → game: 영상 주제 판정 17/18이 game, 최근 제목 확인(예: 중국에서 오픈했다는 던파 격투게임 / 철권8 커마 근황 ㅋㅋㅋㅋㅋ / 스파6 월클 미x놈 경랑맨) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCWXvX4FnV8XOVHL_tYiTT2A
+    topic: economy
+    note: "차트시그널 · movie-review → economy: 영상 주제 판정 41/41이 economy, 최근 제목 확인(예: 의료 AI&플랫폼 뷰노, 루닛,  / 유망종목 하이브, 에스엠,실리콘투 / 냉각 관심섹터 GST 케이엔솔 서) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCijSk9vvIsgi8HQrtVEaHjA
+    topic: mukbang
+    note: "오눌오눌 · vlog → mukbang: 영상 주제 판정 9/11이 mukbang, 최근 제목 확인(예: 요즘 난리난 토마토 마라엽떡 먹방 / 조회수 3000만뷰! 품절대란 이 / 요즘 난리난 역대급 겨울 신메뉴 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC8jn6wsEWH9Edynop6DYX8g
+    topic: web-drama
+    note: "1박 2일 · game → web-drama: 영상 주제 판정 30/30이 web-drama, 최근 제목 확인(예: 실수 연발하는 팀원들을 위해🥹 세 / “그 엔딩” [연말 고생 정산上  / 1,140억원짜리 카지미르 말레비) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC7ECCI1CcmknAP7rJJxjOwA
+    topic: fashion
+    note: "반포드레스 · real-estate → fashion: 영상 주제 판정 24/33이 fashion, 최근 제목 확인(예: 빅트윌리 스카프 예쁘게 매듭짓는  / 🔴 중년 최강라이브 반포드레스 1 / 난 머리 손질하기 귀찮은 날 이런) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCjcYBswKynrz4rG0VmWO_Cg
+    topic: politics
+    note: "김종대TV · economy → politics: 영상 주제 판정 15/20이 politics, 최근 제목 확인(예: 한국과 닮은 이스라엘 폭력 사태 / 깨져가는 미국 중심의 질서 / 하나회가 헌정질서를 얘기하는 희극) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCZ8lgKFFUoD8G8HsL7nCvfg
+    topic: music
+    note: "트롯869 · sports → music: 영상 주제 판정 84/98이 music, 최근 제목 확인(예: [트롯모음] 듣기만 해도 신명나는 / 아이돌 덕후가 트롯으로 환승한 사 / [풀버전] 2026 트롯챔피언 어) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC46WKjbi8EXju8h1POccp5g
+    topic: issue
+    note: "썰전소 · movie-review → issue: 영상 주제 판정 11/11이 issue, 최근 제목 확인(예: 차비도 없이 쫓겨난 청년을 태워준 / 사기꾼 취급 받던 여학생에게 낯선 / 전처 딸이 찾아오자 새엄마가 꺼낸) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCG8BqPSidAmpviuFuzwBGtw
+    topic: game
+    note: "고심 · web-drama → game: 영상 주제 판정 32/36이 game, 최근 제목 확인(예: 만약에 사칭범을 만난다면? #계란 / 4가지 치즈 불닭 타워에서 떨어지 / 학교까지 얼마나 걸릴까? 1만 명) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCfyY-4xoQHDlRvCIXPhlubQ
+    topic: news
+    note: "TJB NEWS · tech → news: 영상 주제 판정 58/60이 news, 최근 제목 확인(예: '아빠 좋아하는 붕어빵 사 먹어' / 정년퇴직 코앞 마지막 출근...동 / 결국 사의 표명한 현직 법원장 법) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCR_mdfN45coziHjgTqXu_8A
+    topic: sports
+    note: "썸타임즈 with 일요신문 · news → sports: 영상 주제 판정 26/33이 sports, 최근 제목 확인(예: KIA 박재현 나성범 친해진 계기 / KIA 나성범이 본 김도영과 박재 / KBO 승부치기 도입은 언제쯤?) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCLuuwVPd7H8ujdRaP2cjCyg
+    topic: cooking
+    note: "중꺾레 Endless Recipe · movie-review → cooking: 영상 주제 판정 14/16이 cooking, 최근 제목 확인(예: 🔥 서울엄마 요리책에 나온 꼭 따 / 🔥마지막 꿀팁이 진짜 미쳤음🔥 / 김나영님 감사합니다😍 (초간단 얼) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCNXkzs4faT9g5qxQJlrATgg
+    topic: politics
+    note: "정치이슈다 · issue → politics: 영상 주제 판정 43/55이 politics, 최근 제목 확인(예: 트럼프 화들짝, 잼통령의 당당한  / 이상호 기자님의 인생 길 응원합니 / 이재명이 문재인 탓? 기추자가 영) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC5ejXDZv61xIFlboat1d3wA
+    topic: cooking
+    note: "변경호TV · mukbang → cooking: 영상 주제 판정 33/45이 cooking, 최근 제목 확인(예: 흙내 없어 쫄깃하게 ! 자연산 숭 / 배를 가를때는 칼 끝으로 살짝 넣 / 회칼 대신 중식도 하나로 중방어 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC3R4lXnRYJqSMMUFbU9PrkQ
+    topic: movie-review
+    note: "숏팅스타 · science → movie-review: 영상 주제 판정 11/13이 movie-review, 최근 제목 확인(예: '인간 100배 근력'이라는 2차 / 현재의 '톰스파'보다 원조 '샘스 / 완다가 최강의 마녀로 흑화각성한건) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCkavWA4JMTdOKfLr1Qilx8g
+    topic: web-drama
+    note: "두부우 · fitness → web-drama: 영상 주제 판정 18/24이 web-drama, 최근 제목 확인(예: 윈터라면 집 명의도 주겠다는 남자 / 결혼시장에서 여자 나이 과연 몇점 / 자아가 과대해서 절대 결혼 못해요) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UClDbuB3bgZYVIaN3534c_ew
+    topic: game
+    note: "쉐리 · issue → game: 영상 주제 판정 19/20이 game, 최근 제목 확인(예: 휘적휘적하면 다 죽어있음ㅎ #03 / 바바를 이은 인생직업을 만난 것  / 드디어 정식 출시! | 패스 오브) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC_UuMa-c-HmCSeMOx33cjCg
+    topic: web-drama
+    note: "드라마보는 남자 · movie-review → web-drama: 영상 주제 판정 9/9이 web-drama, 최근 제목 확인(예: 김장훈이 여자도 결혼도 포기했던  / 탁재훈을 긴장시킨 주니 엄마의 안 / 탁재훈이 매니저 주례사로 날린 멘) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC75079P4rsJB-k-17mYQknw
+    topic: living
+    note: "Lomas · beauty-life → living: 영상 주제 판정 38/41이 living, 최근 제목 확인(예: 초보 부모라면 꼭 알아야 할 육아 / 봉지 밀봉 꿀팁 12가지 #봉지밀 / 간단하면서도 실용적인 헌 옷 리폼) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCIM2gOA69TdJtM1sIgq4ubQ
+    topic: music
+    note: "신현식코딩의 신 · tech → music: 영상 주제 판정 12/17이 music, 최근 제목 확인(예: 그 사람 #트로트 #대중가요연주  / 그 사람 / 이 마음 다시 여기에 #트로트 #) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCOyG6qQKintCQXLWMQnDXmA
+    topic: web-drama
+    note: "턱 미디어 official · cars → web-drama: 영상 주제 판정 11/14이 web-drama, 최근 제목 확인(예: 결혼 앞둔 남친 검사했는데 무정자 / 돈 안갚는 남친을 떼인돈 받아드립 / 남친 머리 강제 반삭 시켰는데 남) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCF08I8KEKTsBo22RIXFwTAA
+    topic: economy
+    note: "수익맨 · self-dev → economy: 영상 주제 판정 11/11이 economy, 최근 제목 확인(예: [주식]마이크론 역대급 실적! 그 / [주식]외국인이 팔아도 오른다!  / [주식] 엔비디아 파격 결정! 다) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCI69nTQ-K8NZ99kd-X5qqBQ
+    topic: cars
+    note: "야너두 · tech → cars: 영상 주제 판정 33/42이 cars, 최근 제목 확인(예: BMW에서 제일 빠른 자동차를 본 / 오늘 제네시스 하브 타보니... / 남편에게 딸을 맡겨 놓고 떠났더니) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCk-QtahVyHaxCsteeKB2Xzg
+    topic: game
+    note: "씨랙 · issue → game: 영상 주제 판정 28/29이 game, 최근 제목 확인(예: [타르코프] 자체초기화 3일차 시 / [델타포스] 2만시간 타르코프 고 / [타르코프] 영구 PVP 서버에 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCnHyx6H7fhKfUoAAaVGYvxQ
+    topic: news
+    note: "동아일보 · economy → news: 영상 주제 판정 57/78이 politics, 최근 제목 확인(예: 70대 여성 과속에 테이저건 3번 / 24년 만에 광화문 스타벅스 폐점 / '아차, 떨어뜨렸네' 아틀라스, ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCIt_hQy30blHrVAS7QLTyTg
+    topic: economy
+    note: "ETF 아는 형 · web-drama → economy: 영상 주제 판정 11/11이 economy, 최근 제목 확인(예: 같은 ETF 안에서 서로 싸우는  / 삼성전자·SK하이닉스 빼고 수익  / 코스피 하락 추세 끝날까?…박병창) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UC0BFUXYcnnh-ajKl78XP6ug
+    topic: web-drama
+    note: "26학번 지원이요 · politics → web-drama: 영상 주제 판정 6/8이 web-drama, 최근 제목 확인(예: 몸으로 말해요 AI 안경설 / 썸남 앞에선 못하는 술게임 / MT 플러팅 절망편) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCdZ1aFbEp3O73HyM5tPuEzg
+    topic: politics
+    note: "덕천암 석정 · real-estate → politics: 영상 주제 판정 10/11이 politics, 최근 제목 확인(예: ✨조희대 대법원장 탄핵✨ 결국 독 / ✨조희대 대법원장탄핵✨ 독일까 득 / ✨민주당 최민희 중징계✨ 당원권 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCw7ZbT9Js4Vru6HSEk1NHyw
+    topic: science
+    note: "지식과몰입 · news → science: 영상 주제 판정 24/34이 science, 최근 제목 확인(예: 18세기 전까지 지구에 없던 딸기 / 냉장고에서 꺼낸 딸기, 바로 먹지 / 고구마가 오래 둘수록 달고 촉촉해) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCPHt56f4p6wVsPIDttxXZ2g
+    topic: economy
+    note: "소유보다 경험 - 아이언 / 공모주 · science → economy: 영상 주제 판정 8/8이 economy, 최근 제목 확인(예: [12/18] 다비오 상장일 실시 / [12/15] 엠디에스코리아, 제 / [12/15] 엠디에스코리아 어니) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCup4xX9m8LLVKVvIJU_B6UQ
+    topic: education
+    note: "합격의 공식 - 시대에듀 · economy → education: 영상 주제 판정 21/26이 education, 최근 제목 확인(예: 변리사 시험 두문자 암기 꼭 필요 / 🎁 예비 고1 주목! 겨울방학 국 / 변리사 시험 필수 두문자, '물형) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCqV3Z9kMVQ6efcyfXoX3ljQ
+    topic: education
+    note: "가브리엘의 원어민 영어 · self-dev → education: 영상 주제 판정 38/43이 education, 최근 제목 확인(예: have, get, take 뜻은 / 이럴 때는 절대 funny를 쓰면 / 교과서 영어 vs. 원어민 영어 ) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCCw1Ng1uXaemhIMYRyla7Vw
+    topic: tech
+    note: "온라인 사업 전략, 온크트리 · game → tech: 영상 주제 판정 10/14이 tech, 최근 제목 확인(예: 클로드 코드 Mods 활용법 3가 / 챗GPT 마케팅 플러그인 5가지 / AI 대혼란의 시대, 앞으로 '3) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCshqjQ-mgGLF82b28Y9hHag
+    topic: history
+    note: "인문학 프로파일 - 역사 시사 여행 족보 · news → history: 영상 주제 판정 6/8이 history, 최근 제목 확인(예: 만화 킹덤, 조나라 왕들은 정말  / 일본 만화와 일본 패전의 역사,  / 은하철도999호만 구닥다리인 이유) (2026-12-19 전 분야 불일치 점검, claude)"
+  - channel_id: UCexUyFaq9YH7XJfCQzVR_jg
+    topic: education
+    note: "교육부 · fashion → education: 영상 주제 판정 6/8이 education, 최근 제목 확인(예: 우리 아이 돌봄 신청, 이제 정부 / 고등학생이 만든 AI, 전문가에게 / 둘다 보내면.......얼마지? ) (2026-12-19 전 분야 불일치 점검, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
