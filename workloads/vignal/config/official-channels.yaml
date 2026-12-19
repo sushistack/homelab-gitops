@@ -258,3 +258,32 @@ channels:
     note: "눕드 · 방송 드라마 회차 클립(메이퀸, 장미빛연인들) (2026-12-18 r34p 패널·분류 점검, 최근 제목 확인, claude)"
   - channel_id: UCxp5f_uqnsHMHgCjZZYFO6A
     note: "옛송TV · MBC 옛 음악 방송 다시보기 (2026-12-18 r34p 패널·분류 점검, 최근 제목 확인, claude)"
+  # 2026-12-19 첫 방문 점검 (사용자 C안: 잘 된 영상에서 기업·기관 영상은 기본 제외, "방송사·클립 포함"으로 보임). prod 최근 30일 2배+ 상위에서 채널명으로 확인.
+  - channel_id: UCdEkKjMLL_MnxTpO-iqsQkQ
+    note: "대한항공 (Korean Air) · 기업 공식, 광고 영상이 잘 된 영상 1위 (2026-12-19 수동 검수, claude)"
+  - channel_id: UC7J0YX4VwDVlsQiHLtDqpzQ
+    note: "쿠팡 뉴스룸 coupang corporate newsroom · 기업 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCG9ppgo2mL91FTHyt3YOZpQ
+    note: "아마존 글로벌셀링 · 기업 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCGHG_gTZ780LicZmc-WUVPQ
+    note: "유안타증권 - Yuantakorea · 기업 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCltyil2FaQZZ4kUNinKkKmw
+    note: "SK하이닉스 [SK hynix] · 기업 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCY2wHBgv2W30w6lqoLxq99g
+    note: "소니픽쳐스코리아 · 배급사 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCuvBRRZmmVF2BEHzdL3pPvA
+    note: "마비노기 모바일 · 게임 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UChIgH6NybaNC_mkp4-gbX3A
+    note: "잔망루피 ZANMANG LOOPY · 캐릭터 브랜드 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCQfQeoiJTN2EVqde4_0PlUA
+    note: "제주SK FC - JEJU SK FC · 구단 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCFpfKdO4MMSc9ZoMjk2Tikg
+    note: "ENA K-POP · 방송사 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCYt4Sto4vj6JMMDnEaUB6Iw
+    note: "나혼자산다 STUDIO · 방송 프로그램 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UC499dzcb2Fx9RD39Vqpz-lg
+    note: "강원특별자치도 - GANGWON · 지자체 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCS9Hk665uj6anEose2quMdw
+    note: "천안시 · Cheonan · 지자체 공식 (2026-12-19 수동 검수, claude)"
+  - channel_id: UCa7-3Zvxg-5Rfxgu3RQY_gw
+    note: "질병관리청 아프지마TV · 정부기관 공식 (2026-12-19 수동 검수, claude)"
