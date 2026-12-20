@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:ef6915b030201cdee0aa6fb530b9f51f9f7fcbea5500634b17b4336c530293d4   # sha-35e202b (main 2026-12-19 release #317: publish keeps only baseline sample rows; store v42 — do not roll back past sha-3107f2a)
+              image: ghcr.io/sushistack/vignal@sha256:3db02c6a2ad4215c9ae2636d243727fa0ec1137574c0103f7babb827a9faf80e   # sha-de61d4b (main 2026-12-20 release #327: caps.discover_workers; 403 rate limit retried; store v42 — do not roll back past sha-3107f2a)
               args: ["publish-dev"]
               env:
                 - name: TZ
