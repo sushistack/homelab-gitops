@@ -2717,6 +2717,36 @@ channels:
   - channel_id: UCgTu4y8j7pqVkQ0cdOlOfdA
     topic: economy
     note: "소상공인시장진흥공단 · 공공기관 홍보(보도자료, 역사 속 소상공인 이야기). 먹방·맛집 브리핑 '평소보다 많이 본 영상' 1위에 나옴 (2026-12-20 #440 반영 뒤 prod 화면에서 확인, 최근 제목 8~12개, claude)"
+  - channel_id: UCtDnEeiyXySm3qM6Eg7Ei2w
+    topic: mukbang
+    note: "흑수돌김학철TV · 맛집 소개·한입먹방(이도곰탕, 비비고 만두), 영상 주제 판정도 먹방 위주. 코미디·예능에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UCG4L0wKH0Utcq5i9zE7eOXg
+    topic: mukbang
+    note: "오늘N · MBC '오늘N' 맛집·음식 코너 클립(무한리필, 코다리, 시래기). 영화·드라마에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UCEE15iuq4ROeFKd2jiLXlSg
+    topic: game
+    note: "망구랑풀영상 · 게임 방송 풀영상(로블록스, 리그오브레전드, 마인크래프트). 이슈·사건에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UCFMzJRPsLOL17lwxN_MdcnA
+    topic: game
+    note: "아려랑 · 로블록스 상황극·게임 영상, 영상 주제 판정 35/55 가 게임. 이슈·사건에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UC2Ki6__sICXPyHPCyFxIgbw
+    topic: game
+    note: "강지 다시보기 · 게임 방송 다시보기(날짜별 방송분), 영상 주제 판정 10/15 가 게임. 코미디·예능에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UCfJvjZ4pYpxNQQEevBuY_XQ
+    topic: vlog
+    note: "네루짱NERU · 한일 부부 일상(먹거리·나들이). 이슈·사건에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UC6_I-QpE75cn2iwzSEA9PRw
+    topic: politics
+    note: "주진우의 이슈해설 · 정치 집회·논평, 영상 주제 판정 47/75 가 정치. 이슈·사건에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UCOkCuYNQWgmYjkPG5WMNeDg
+    topic: politics
+    note: "이슈뉴스 · 정치 발언 요약(탄핵, 지지율). 이슈·사건에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UC_LHLNM3fBfRENPXNmze8UQ
+    topic: fitness
+    note: "뜨는이슈 · 혈당·단백질 건강 정보. 이슈·사건에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UC4T5P_ENaCBqWQLiL84em8A
+    topic: music
+    note: "정대일상TV · 트로트 노래 영상(임영웅, 황영웅, 강문경), 영상 주제 판정 11/12 가 음악. 연예·아이돌에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
