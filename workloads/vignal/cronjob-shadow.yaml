@@ -41,7 +41,7 @@ spec:
           containers:
             - name: vignal
               # `shadow` 명령이 들어 있는 첫 이미지. prod 이미지(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
-              image: ghcr.io/sushistack/vignal@sha256:f0f9542e98fed0469d8237d87611df79b9c83bda257dad9ff342ef0502cf042e   # sha-ea3a8ef (dev 2026-12-20: vignal #326 a stopped run names the unexpected page; store schema unchanged, same as prod)
+              image: ghcr.io/sushistack/vignal@sha256:fdec6b810f6a4141ec55028dac08708dfaaebaac2cabab3a4f960f140f020366   # sha-c153e2c (dev 2026-12-21: vignal #335 list-first observation, first-page cap; store schema unchanged, same as prod)
               args: ["shadow", "--channels", "20", "--videos", "3"]
               env:
                 - name: TZ
