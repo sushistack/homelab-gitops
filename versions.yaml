@@ -142,12 +142,12 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:3db02c6a2ad4215c9ae2636d243727fa0ec1137574c0103f7babb827a9faf80e   # sha-de61d4b (main 2026-12-20 release #327: caps.discover_workers; 403 rate limit retried; store v42 — do not roll back past sha-3107f2a)
+    image: ghcr.io/sushistack/vignal@sha256:3340058cdc505f99f74feb2617de17b58b475b44ef04bf6045f580c56d673764   # sha-cfe0625 (main 2026-12-20 release #331: discover step times in logs)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:3db02c6a2ad4215c9ae2636d243727fa0ec1137574c0103f7babb827a9faf80e   # sha-de61d4b (main 2026-12-20 release #327: caps.discover_workers; 403 rate limit retried; store v42 — do not roll back past sha-3107f2a)
+    image: ghcr.io/sushistack/vignal@sha256:3340058cdc505f99f74feb2617de17b58b475b44ef04bf6045f580c56d673764   # sha-cfe0625 (main 2026-12-20 release #331: discover step times in logs)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
