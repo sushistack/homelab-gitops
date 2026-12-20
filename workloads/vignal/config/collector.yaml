@@ -37,7 +37,7 @@ caps:
   # discover videoCount 게이트(vignal cbff39c). channels.list(50개당 1 유닛)로 videoCount 를 먼저 보고 지난 페이징 때와
   # 같고 마지막 페이징이 이 시간 안이면 playlistItems.list 를 건너뛴다. 0 = 끔. 2026-10-28 운영자: 켬
   discover_full_every_hours: 72 # 2026-10-29 운영자: 24→72 (쿼터 최적화 1단계)
-  discover_workers: 4 # 2026-12-20 사용자 결정: discover 가 채널 업로드 목록을 동시에 읽는 수(쓰기는 채널 순서대로 한 곳에서). 쿼터는 같다. 4로 한 번 보고 8로 올린다. sha-de61d4b 이상 필요
+  discover_workers: 8 # 2026-12-20 4→8 (12:30 실행 discover 60→40분, 속도 제한 없음). 사용자 결정: discover 가 채널 업로드 목록을 동시에 읽는 수(쓰기는 채널 순서대로 한 곳에서). 쿼터는 같다. 4로 한 번 보고 8로 올린다. sha-de61d4b 이상 필요
   videos_per_channel_per_run: 20 # 2026-10-29 운영자(vignal Story 30.4): 채널당 실행당 영상 관측 상한, 스냅샷 후보 우선. 0 = 끔
 
 # Story 27.6 (주제 순위 계획 5): 채널 연결(owner_link) 추적 요청의 자동 편입. scout 최소 조건
