@@ -39,7 +39,7 @@ spec:
               type: RuntimeDefault
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:245a88041f4f05d44ecba82711e6644d2b5d52a8e01be464b2df2d0e81838e9b   # sha-d6cb83f (dev 2026-12-21: vignal #337 rotation, channel stats interval, one odd uploads page skips the channel; store schema unchanged, same as prod)
+              image: ghcr.io/sushistack/vignal@sha256:951e7c087e1cd7dcc151c5120adcb845dea8a75b09afb614a46b4d57cf4b0d02   # sha-e8da709 (dev 2026-12-21: vignal #339 largest channels first; store schema unchanged, same as prod)
               args: ["rehearse", "--channels", "500"]
               env:
                 - name: TZ
