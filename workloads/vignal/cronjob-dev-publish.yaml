@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:3f961f69df027d940abccac02b29b03f9a1a143f9c06c9ee75b5a5f5782ce87a   # sha-c21c4fd (main 2026-12-21 release #336: videos(channel_id) index, discover 52 min)
+              image: ghcr.io/sushistack/vignal@sha256:52dddc313c50e2bb940f7691d6290d902e3b245cb86575c6015f6d6289926965   # sha-79b0bbb (main 2026-12-21 release #341: page source rotation, top_daily, odd uploads page skipped; store schema unchanged)
               args: ["publish-dev"]
               env:
                 - name: TZ
