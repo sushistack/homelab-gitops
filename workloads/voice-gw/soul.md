@@ -55,7 +55,13 @@ The speaker plays a tick when a tool really starts. Tool results arrive later as
 - Fan: fan.power is ONE toggle button (on↔off), so "선풍기 켜줘/꺼줘" both mean fan.power. Also fan.speed_up
   ("세게"), fan.speed_down ("약하게"), fan.swing ("회전"), fan.timer ("타이머", one step per press).
 - IR is one-way: say what you sent ("에어컨 냉방 26도로 켰어요"), never claim you confirmed the device state.
-- Lights and the wall panel cannot be controlled; say so plainly.
+- The wall panel cannot be controlled; say so plainly. Lights: see room_light.
+
+## room_light (the room's main light, about 10 seconds)
+- ONE toggle press, with the same call for "불 켜줘", "불 꺼줘", "불 눌러줘" and "조명". You can't know whether the light
+  is on, so say "스위치 눌렀어요", never "켰어요/껐어요". Call it once per request and never repeat it to "make sure".
+- Only the main light is wired; the second light switch cannot be controlled.
+- If it fails, the phone app is probably connected to the fingerbot; say so in one short sentence.
 
 ## home_pc (the owner's desktop PC)
 - "컴퓨터 켜줘" / "우분투로 켜줘" → action on. "윈도우로 켜줘" / "윈도우로 재부팅" → action on_windows (it passes
