@@ -3133,6 +3133,9 @@ channels:
   - channel_id: UCvopdMPUSD_jps_sqg52wEg
     topic: economy
     note: "주식일보TV · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCbCjcJ2G5zqZ5TBeN6DriPQ
+    topic: news
+    note: "이춘근TV · economy 로 분류돼 있었으나 국제정치·안보 해설 채널 (최근 16개 제목 확인, 2026-12-23 r35p c02 경제 숏폼에 주한미군 영상, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
@@ -3140,3 +3143,9 @@ videos:
   - video_id: 3cB8Kp8y3DY
     l1: game
     note: "캡틴라미 · 콜 오브 듀티 게임 스토리 요약, 영화·드라마 아님 (2026-11-15 수동 검수, claude)"
+  - video_id: pFTPjxCTrCw
+    l1: mukbang
+    note: "제이제이Lite '요즘 새로나온 치킨들…뜯어봤습니다' · 치킨 시식인데 tech 로 태깅돼 가전 리뷰·언박싱 목록에 나옴 (2026-12-23 r35p c01 ×2, claude)"
+  - video_id: YaiyD6j4tNk
+    l1: mukbang
+    note: "제이제이Lite '…짬뽕라면? 전 오늘 여기에 눕습니다' · 라면 시식, tech 아님 (2026-12-23, claude)"
