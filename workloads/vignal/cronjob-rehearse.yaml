@@ -39,7 +39,7 @@ spec:
               type: RuntimeDefault
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:52dddc313c50e2bb940f7691d6290d902e3b245cb86575c6015f6d6289926965   # sha-79b0bbb (main 2026-12-21 release #341: page source rotation, top_daily, odd uploads page skipped; store schema unchanged)
+              image: ghcr.io/sushistack/vignal@sha256:309f75dee1a457fae6f6d307970edf386bb0aed94f6f509f77ae13fc37ee5a36   # sha-cd19ae6 (dev 2026-12-22: vignal #353 scout over pages, tag stage in the rehearsal, kept odd pages; store schema unchanged, same as prod)
               args: ["rehearse", "--channels", "500"]
               env:
                 - name: TZ
@@ -54,6 +54,10 @@ spec:
                   value: https://${SECRET:DOMAIN_VIGNAL_SITE}/schema-support.json
                 - name: YOUTUBE_API_KEY
                   valueFrom: { secretKeyRef: { name: vignal-secrets, key: YOUTUBE_API_KEY } }
+                - name: VIGNAL_CRAWL_KEEP_DIR   # 2026-12-22: 예상 밖 페이지를 통째로 남기는 곳(최대 20개, 30일 지나면 지움)
+                  value: /data/crawl-kept
+                - name: GEMINI_API_KEY   # 2026-12-22: 태깅 단계를 양쪽 각 30개 영상만 돌림(한 번에 약 0.02달러)
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: GEMINI_API_KEY } }
                 - name: NTFY_URL
                   valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_URL } }
                 - name: NTFY_TOKEN
