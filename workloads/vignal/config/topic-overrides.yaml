@@ -592,9 +592,8 @@ channels:
     topic_l2: fitness/health-info
     note: "닥터광사부 · fitness -> fitness/health-info, 의사·약사·건강 정보 영상 위주 (2026-11-15 수동 검수, claude)"
   - channel_id: UC-6Zy7pcCcTjG77U3DnqLfQ
-    topic: fitness
-    topic_l2: fitness/health-info
-    note: "건강톡스 · fitness -> fitness/health-info, 의사·약사·건강 정보 영상 위주 (2026-11-15 수동 검수, claude)"
+    topic: cooking
+    note: "비법톡톡 (옛 건강톡스) · 11-15에 fitness/health-info 로 지정했으나 이름과 내용이 바뀜: 최근 영상 56개 중 80%가 요리 (2026-12-22 분류 점검, claude)"
   - channel_id: UCzSlgj4Ja1SmkCmTyujDSbQ
     topic: fitness
     topic_l2: fitness/health-info
@@ -2747,6 +2746,339 @@ channels:
   - channel_id: UC4T5P_ENaCBqWQLiL84em8A
     topic: music
     note: "정대일상TV · 트로트 노래 영상(임영웅, 황영웅, 강문경), 영상 주제 판정 11/12 가 음악. 연예·아이돌에 있었음 (2026-12-20 분야 목록 규칙 확인 중 발견, 최근 제목 9~14개 확인, claude)"
+  - channel_id: UCFIATAMbG4a8MoLR-U4vA5g
+    topic: sports
+    note: "문일석당구TV · 채널 분야 beauty-life 인데 최근 영상 10개 중 70%가 sports, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCz1Gc37nWsdF_jbJ_SvMl4g
+    topic: game
+    note: "범석TV · 채널 분야 cars 인데 최근 영상 8개 중 75%가 game, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC-PWUL6CGKcBH45Vrn_FcyQ
+    topic: music
+    note: "인유어스타TV · 채널 분야 celeb 인데 최근 영상 8개 중 100%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCD0thlI0u85JXsFVQYtaD_g
+    topic: music
+    note: "Zereu · 채널 분야 celeb 인데 최근 영상 81개 중 80%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCDdtq91zPKK6urACRvsX4Mg
+    topic: music
+    note: "딩가딩가 스튜디오 DGDG Studio · 채널 분야 celeb 인데 최근 영상 21개 중 86%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCMnbDP8w0wRjYV-DiU9r8MQ
+    topic: music
+    note: "영아맘 · 채널 분야 celeb 인데 최근 영상 8개 중 88%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCYRahBpgseyZ4D0kTNL6KmA
+    topic: music
+    note: "트롯톨_TrotAll · 채널 분야 celeb 인데 최근 영상 10개 중 90%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC38wHW6G9TxDI65j21fcWHQ
+    topic: mukbang
+    note: "[후찌네] Hujiine · 채널 분야 cooking 인데 최근 영상 10개 중 90%가 mukbang, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCy4mPKwxk8dFprlkme8Z-cA
+    topic: real-estate
+    note: "흙수저의 신 · 채널 분야 economy 인데 최근 영상 12개 중 92%가 real-estate, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCHwINeOJoLzKXQPlI9mksNg
+    topic: living
+    note: "스마트생활 · 채널 분야 education 인데 최근 영상 11개 중 82%가 living, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC5xLohcPE65Y-U62X6snmRQ
+    topic: web-drama
+    note: "빠더너스 BDNS · 채널 분야 education 인데 최근 영상 8개 중 75%가 web-drama, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCnUie21hru836YxAuySLPfw
+    topic: economy
+    note: "BNK금융그룹 · 채널 분야 game 인데 최근 영상 14개 중 71%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCZ8edoiYQQHH9KqS87mmv5w
+    topic: game
+    note: "아빠킹고무고무 · 채널 분야 issue 인데 최근 영상 8개 중 100%가 game, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC3KlqJ3v_43nhvDaXfxFAXw
+    topic: movie-review
+    note: "김단군 · 채널 분야 issue 인데 최근 영상 12개 중 75%가 movie-review, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCcBMABuntAAJIh25VBQPRDw
+    topic: celeb
+    note: "잇스타 · 채널 분야 movie-review 인데 최근 영상 10개 중 80%가 celeb, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC8d2HkvVNQlRasXm6yXUw0Q
+    topic: economy
+    note: "어피티 UPPITY · 채널 분야 movie-review 인데 최근 영상 8개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCcRTcy_GuofiJLPLMlVcGxw
+    topic: fashion
+    note: "AliceFunk 앨리스펑크 · 채널 분야 movie-review 인데 최근 영상 9개 중 89%가 fashion, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCFk-9u6xEHXCq8Ozhd7eKqw
+    topic: vlog
+    note: "산골브런치 · 채널 분야 movie-review 인데 최근 영상 10개 중 70%가 vlog, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC1g9JaEVLOFGhH8hpaK--Jg
+    topic: cooking
+    note: "김대석 셰프TV · 채널 분야 mukbang 인데 최근 영상 10개 중 100%가 cooking, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCXyt9oU01FCpijoorNJ0l1A
+    topic: cooking
+    note: "금빛동행 · 채널 분야 mukbang 인데 최근 영상 8개 중 100%가 cooking, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCwG0zZUCZRlLWOP3C1MYqXA
+    topic: cooking
+    note: "달인을찾아서 · 채널 분야 mukbang 인데 최근 영상 10개 중 100%가 cooking, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCpdc-gY-DNDLpBTE4lRDGgA
+    topic: celeb
+    note: "안방소식통 · 채널 분야 music 인데 최근 영상 10개 중 100%가 celeb, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCTbsJXFzJ7iLUGt1HQ1yn5A
+    topic: education
+    note: "비상교육 온리원 레슨 · 채널 분야 music 인데 최근 영상 12개 중 92%가 education, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCMUg6rFjwgUj_e_uGGmJwpQ
+    topic: education
+    note: "유리스마 · 채널 분야 news 인데 최근 영상 16개 중 81%가 education, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCL9KajmaUtuHfoC-2bTk8mQ
+    topic: history
+    note: "임용한TV · 채널 분야 news 인데 최근 영상 8개 중 75%가 history, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCXhNT43Zo8XQHnwz-1ZYzsA
+    topic: music
+    note: "지구촌 찬양대 · 채널 분야 news 인데 최근 영상 8개 중 75%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC-VnP-VdGUaIbssXoOhz5OQ
+    topic: politics
+    note: "언론 알아야 바꾼다 · 채널 분야 news 인데 최근 영상 91개 중 89%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC-daDmXLJcMKY6Vg_ZVWUgA
+    topic: politics
+    note: "보수의 힘 · 채널 분야 news 인데 최근 영상 54개 중 81%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC-inL60z-g0lIkh8g7JyjhA
+    topic: politics
+    note: "김상순TV · 채널 분야 news 인데 최근 영상 26개 중 81%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC1Ze6fcEcVwGXMK1GKP26gw
+    topic: politics
+    note: "김민수TV · 채널 분야 news 인데 최근 영상 10개 중 80%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC1i6M-yad0NYd5XJr3EwqFA
+    topic: politics
+    note: "민주 1번가 · 채널 분야 news 인데 최근 영상 16개 중 81%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC1jf2aoyfMFUQcX7tzo1v-g
+    topic: politics
+    note: "신용산객잔 · 채널 분야 news 인데 최근 영상 50개 중 74%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC3Q2C4gTN4drTPZxGKx8OTA
+    topic: politics
+    note: "김진애TV · 채널 분야 news 인데 최근 영상 9개 중 89%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC40FfFzNGSs7Z1aGZgUHJng
+    topic: politics
+    note: "김성수TV 성수대로 · 채널 분야 news 인데 최근 영상 22개 중 73%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC629N632JJX0GndRN5cXoYw
+    topic: politics
+    note: "정치 까는 여자 · 채널 분야 news 인데 최근 영상 27개 중 89%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC6Swqra8BqePCs1ymFCdDMQ
+    topic: politics
+    note: "송영길TV · 채널 분야 news 인데 최근 영상 14개 중 86%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC8SZ88GQa9XWwZxLNibO3ug
+    topic: politics
+    note: "배승희 변호사 · 채널 분야 news 인데 최근 영상 56개 중 89%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCAmko1lU7UpU8mv_xezC7zg
+    topic: politics
+    note: "정나두 · 채널 분야 news 인데 최근 영상 17개 중 76%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCBXt-8JsY7EfX_hZ91LYI5w
+    topic: politics
+    note: "정성산TV · 채널 분야 news 인데 최근 영상 40개 중 88%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCCvqsZ_G_d6sH5a7UY6nvDw
+    topic: politics
+    note: "한동훈도토리tv · 채널 분야 news 인데 최근 영상 35개 중 86%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCDt-VXuDvYV0R1Q5HTa0OHA
+    topic: politics
+    note: "진지한여의도_구독_좋아요 · 채널 분야 news 인데 최근 영상 29개 중 86%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCESI55hYjkVjSTPZK3IbbjA
+    topic: politics
+    note: "보수파워 · 채널 분야 news 인데 최근 영상 28개 중 93%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCG_Gth20Rt4pgoVxVjWsSqg
+    topic: politics
+    note: "저널리스트 · 채널 분야 news 인데 최근 영상 12개 중 75%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCH_Bxedipg--u3iavdM57rg
+    topic: politics
+    note: "샤인튜브 · 채널 분야 news 인데 최근 영상 43개 중 79%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCIMv9bOOGWGIfg6wPcRLItQ
+    topic: politics
+    note: "박시영TV · 채널 분야 news 인데 최근 영상 74개 중 91%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCIqOY_dX7GsGLtUVzqNrWIg
+    topic: politics
+    note: "최현준TV · 채널 분야 news 인데 최근 영상 11개 중 73%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCLXQlPDLHcTOYWVtj5N6fOg
+    topic: politics
+    note: "강신업TV · 채널 분야 news 인데 최근 영상 82개 중 87%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCM8BcGB6BWKq3utIMhGKnUA
+    topic: politics
+    note: "고성국TV · 채널 분야 news 인데 최근 영상 74개 중 81%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCOMC-HwThPNoTB1vXo9Ol6g
+    topic: politics
+    note: "정치 모임 · 채널 분야 news 인데 최근 영상 69개 중 91%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCPXEuCMRx8bHMQBq_phGD4w
+    topic: politics
+    note: "LA시사 · 채널 분야 news 인데 최근 영상 15개 중 73%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCUNwNXVrWAHQpc8gPp1c6kw
+    topic: politics
+    note: "정의구현 박완석 · 채널 분야 news 인데 최근 영상 84개 중 71%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCZG6Rmw1qaT7Q8CEzaoUcSQ
+    topic: politics
+    note: "팩트노트 · 채널 분야 news 인데 최근 영상 17개 중 71%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC_iRElXv7hwMCPtQxkIUQzg
+    topic: politics
+    note: "보수외전 · 채널 분야 news 인데 최근 영상 60개 중 75%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCbpvwdQkaG8_geq_111VjfQ
+    topic: politics
+    note: "파랑일번지 · 채널 분야 news 인데 최근 영상 46개 중 89%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCbqrty8MUCnmYQrL_0inc2A
+    topic: politics
+    note: "함익병 · 채널 분야 news 인데 최근 영상 17개 중 82%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCcfnM_fIX1Q_ikHV7dbGI_w
+    topic: politics
+    note: "최한욱TV · 채널 분야 news 인데 최근 영상 87개 중 91%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCd1DfsCbnPEPLdpuYfH7Yzw
+    topic: politics
+    note: "팩트포인트 · 채널 분야 news 인데 최근 영상 70개 중 74%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCd4BxCKyMHG2J0X1SerTPaQ
+    topic: politics
+    note: "이동형TV · 채널 분야 news 인데 최근 영상 39개 중 82%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCeP2KA8In02VGZ-xkYOrLHQ
+    topic: politics
+    note: "쓴소리TV · 채널 분야 news 인데 최근 영상 81개 중 91%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCfOOXJ19YkLbegZIepsIR6g
+    topic: politics
+    note: "노영희티비(영친이들) · 채널 분야 news 인데 최근 영상 14개 중 79%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCfjrVFRB_mTNU8iFtD7yAnA
+    topic: politics
+    note: "알리미 황희두 · 채널 분야 news 인데 최근 영상 22개 중 73%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCijojqRd_6p21wtI13fE68w
+    topic: politics
+    note: "민주데이 · 채널 분야 news 인데 최근 영상 55개 중 75%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCkwMxzC-YqQJB0vvDvDaA0w
+    topic: politics
+    note: "자유한국 · 채널 분야 news 인데 최근 영상 74개 중 81%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UClN1BIOjEWIbCbVWcA2BTTA
+    topic: politics
+    note: "언오피셜 Unofficial · 채널 분야 news 인데 최근 영상 11개 중 91%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCnO3lzE75HYGaFs3XD1KRaw
+    topic: politics
+    note: "지구뉴스(Jigu News) · 채널 분야 news 인데 최근 영상 36개 중 72%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCoPIYJpGiCBOl12LTZmpYKw
+    topic: politics
+    note: "폴리버스 · 채널 분야 news 인데 최근 영상 28개 중 79%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCqzkXzJcvvB-sSCWGFcsoSA
+    topic: politics
+    note: "바른선택 · 채널 분야 news 인데 최근 영상 10개 중 80%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCsf54M_uNKvRvhsrZH-S5eA
+    topic: politics
+    note: "한동훈 갤러리 · 채널 분야 news 인데 최근 영상 28개 중 71%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCsrBsdxYfo3OeczUGmAwVeg
+    topic: politics
+    note: "박진미TV · 채널 분야 news 인데 최근 영상 21개 중 90%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCu-HTY6qT-zkRHp9jIiHbYg
+    topic: politics
+    note: "이영풍TV · 채널 분야 news 인데 최근 영상 70개 중 74%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCuDVP_3ImJ9rIW184cUWObg
+    topic: politics
+    note: "얼음공장의 반백수 프로젝트 · 채널 분야 news 인데 최근 영상 84개 중 71%가 politics, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCJpGg1tfKID4YqvZCAig_Fw
+    topic: web-drama
+    note: "코믹마트 · 채널 분야 news 인데 최근 영상 8개 중 100%가 web-drama, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC7R0ay4LVjDQmDnBiimvrNw
+    topic: economy
+    note: "장선생의 주식브리핑 · 채널 분야 real-estate 인데 최근 영상 90개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC7i464Pb9F0lXik8Qq6Pg9g
+    topic: economy
+    note: "주식연구소 · 채널 분야 real-estate 인데 최근 영상 99개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC7usMJDHmtbs_oegmzQKKMA
+    topic: economy
+    note: "경제사냥꾼 · 채널 분야 real-estate 인데 최근 영상 67개 중 90%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCA6SixcHtinijIAC3rLc9XA
+    topic: economy
+    note: "존버나드TV · 채널 분야 real-estate 인데 최근 영상 60개 중 87%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCCaWB6Ut2Pbspy8opNXw52w
+    topic: economy
+    note: "김대호박사TV · 채널 분야 real-estate 인데 최근 영상 66개 중 98%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCD0k4Kq7SJROxxV-9N5v8IA
+    topic: economy
+    note: "깨비증권 마블TV [KB증권] · 채널 분야 real-estate 인데 최근 영상 40개 중 90%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCEQBTJalqTfal8EJrTPZBzA
+    topic: economy
+    note: "찐대표의 올스타주식 · 채널 분야 real-estate 인데 최근 영상 82개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCGuieeNbdoWcmKXPDBEwevg
+    topic: economy
+    note: "Ks world facts · 채널 분야 real-estate 인데 최근 영상 70개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCInTwYQR-ng61-0tlIinkZQ
+    topic: economy
+    note: "홍주식 · 채널 분야 real-estate 인데 최근 영상 20개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCIoNSoOAD0MgYQjKUb-KRrg
+    topic: economy
+    note: "스마트머니 주식연구소 · 채널 분야 real-estate 인데 최근 영상 41개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCKEaLMYPuqBY6pQlGN8pQOw
+    topic: economy
+    note: "서울경제 주가전망 · 채널 분야 real-estate 인데 최근 영상 30개 중 97%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCM02bnteGxlEs-UgAA8KR7w
+    topic: economy
+    note: "JSK CREATOR · 채널 분야 real-estate 인데 최근 영상 69개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCN2ApcWLqDzz-4qTeCuswFw
+    topic: economy
+    note: "3D Pulse · 채널 분야 real-estate 인데 최근 영상 87개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCOXBEbmEwARGRUgO4pO6BqA
+    topic: economy
+    note: "MBN골드 · 채널 분야 real-estate 인데 최근 영상 91개 중 98%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCRuW6zJ95A-SgcnSXCTDQPQ
+    topic: economy
+    note: "디에스주식대학 · 채널 분야 real-estate 인데 최근 영상 46개 중 98%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCVh59t1WwkfFlpvH9PvSvEg
+    topic: economy
+    note: "주식장군 · 채널 분야 real-estate 인데 최근 영상 68개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCWiMB4iRTqDGu5BmtT3Ytcg
+    topic: economy
+    note: "만쥬 · 채널 분야 real-estate 인데 최근 영상 11개 중 82%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCXLKAeqiHQxw4xXf9_2YS2w
+    topic: economy
+    note: "오늘의 주가전망 · 채널 분야 real-estate 인데 최근 영상 88개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCY6Nfb3CpUqmcFn_7gPfyFw
+    topic: economy
+    note: "주식김선달 · 채널 분야 real-estate 인데 최근 영상 74개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCYeL__ckkLfpnZzM7iBVktA
+    topic: economy
+    note: "디에스경제타임즈 · 채널 분야 real-estate 인데 최근 영상 81개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCYw0Udb7fpxKbrYYKUJ8jTw
+    topic: economy
+    note: "백색시그널TV · 채널 분야 real-estate 인데 최근 영상 90개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCZ9jozYXT6BXl2TchjNH8hw
+    topic: economy
+    note: "RISE ETF · 채널 분야 real-estate 인데 최근 영상 17개 중 88%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCZ_CXdb5o41lYoNDYphUcIQ
+    topic: economy
+    note: "주식파크 · 채널 분야 real-estate 인데 최근 영상 94개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCcd1iB4C2MNiiGoGf6CLNAQ
+    topic: economy
+    note: "트레이더박(트박)-기다림의 1% · 채널 분야 real-estate 인데 최근 영상 14개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCg8iq1rK87jJLpVc24iRypQ
+    topic: economy
+    note: "추세버스 · 채널 분야 real-estate 인데 최근 영상 99개 중 98%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCiWDreLVp8kE71zR51M2aOA
+    topic: economy
+    note: "대한증시TV · 채널 분야 real-estate 인데 최근 영상 85개 중 99%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCjfm0IrXLWIc3ryQ38QFkWQ
+    topic: economy
+    note: "주식인사이트TV · 채널 분야 real-estate 인데 최근 영상 88개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCnwTpaRmErJXgJTrVixeSNA
+    topic: economy
+    note: "LA 정교수 TV · 채널 분야 real-estate 인데 최근 영상 20개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCrUwxLLftwbNK6bBabF7JhA
+    topic: economy
+    note: "주식일간지 · 채널 분야 real-estate 인데 최근 영상 95개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCwiAIav8O4AAkQZAB-_2u4Q
+    topic: economy
+    note: "한국비즈주식 · 채널 분야 real-estate 인데 최근 영상 88개 중 100%가 economy, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCVmz2Fi5vxHJMovZGA9URLg
+    topic: game
+    note: "양순옥의 과학교실 · 채널 분야 science 인데 최근 영상 8개 중 100%가 game, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCOU8XYXbXE6oyboOZLV_w5g
+    topic: cooking
+    note: "간단한끼 요오리 · 채널 분야 tech 인데 최근 영상 8개 중 88%가 cooking, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCvEuV4SJ4huzWHIkUmYIgnw
+    topic: cooking
+    note: "가루씨의 집밥Garussi home cooking · 채널 분야 vlog 인데 최근 영상 11개 중 100%가 cooking, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC456VymJ1QlRZTC5sz3PKzg
+    topic: living
+    note: "살림을더하다 · 채널 분야 vlog 인데 최근 영상 9개 중 78%가 living, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCZgI5WTYh_1LWNexiHNH7QQ
+    topic: mukbang
+    note: "최고기의 먹방채널 · 채널 분야 vlog 인데 최근 영상 9개 중 89%가 mukbang, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCpQTzHvXNjraoVDSCPID04w
+    topic: mukbang
+    note: "혼술다큐 미짱 lonely mizzang · 채널 분야 vlog 인데 최근 영상 8개 중 100%가 mukbang, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCF2ecghgS_p1F925r-cIfdQ
+    topic: web-drama
+    note: "핫소스 · 채널 분야 vlog 인데 최근 영상 14개 중 71%가 web-drama, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCDi0dLUPNidqmGlb-PkB3fQ
+    topic: music
+    note: "올댓멜로디 · 채널 분야 web-drama 인데 최근 영상 9개 중 89%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UCrZpcsm1OVzHRJswMxJ2lzg
+    topic: music
+    note: "잠골버스 · 채널 분야 web-drama 인데 최근 영상 8개 중 75%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
