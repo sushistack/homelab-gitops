@@ -3079,6 +3079,60 @@ channels:
   - channel_id: UCrZpcsm1OVzHRJswMxJ2lzg
     topic: music
     note: "잠골버스 · 채널 분야 web-drama 인데 최근 영상 8개 중 75%가 music, 제목 확인 (2026-12-22 분류 점검, claude)"
+  - channel_id: UC8dHEtYqXI2AVDK4UW8qabQ
+    topic: economy
+    note: "타임레버리지 _ Time Leverage · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UC3r7coFcZhNSVDSlmhbi5yw
+    topic: economy
+    note: "주가전망 아저씨 · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UC6CNXBevdTEucEoVXu15WYQ
+    topic: economy
+    note: "현명한 은퇴자들 · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCNo1W3f-6XanxstYhIQFIkw
+    topic: sports
+    note: "올싱글 스크린골프 · 부동산으로 분류돼 있었으나 최근 제목이 sports 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCapIR8DFk5x_rLEjpfqKK_A
+    topic: economy
+    note: "개념있는 희애씨 · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCfd6v5blFkCdy1E730O9vzA
+    topic: living
+    note: "세종식물원 · 부동산으로 분류돼 있었으나 최근 제목이 living 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCiaz5apWE3XBKRTAqBsx-zw
+    topic: politics
+    note: "오세훈TV · 부동산으로 분류돼 있었으나 최근 제목이 politics 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCJBimgnlik7bfLkJoPHhSiw
+    topic: cars
+    note: "JMD.정마담 · 부동산으로 분류돼 있었으나 최근 제목이 cars 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCQG3sx0bEdoGOf5NPuTD1EQ
+    topic: fashion
+    note: "반포퀸 LIVE TV · 부동산으로 분류돼 있었으나 최근 제목이 fashion 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCfuyo3_p2H-DOzH4w6F1e3Q
+    topic: cars
+    note: "차나두 · 부동산으로 분류돼 있었으나 최근 제목이 cars 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCprFxGNTnhkQQolvfPZmbBA
+    topic: economy
+    note: "다독다독 · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCfXXhF0OJBg95mxv4SiDuog
+    topic: economy
+    note: "대한민국 주식길잡이 · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UC-7H7ZImLfGF97Y_EJ0vZzA
+    topic: education
+    note: "이상엽Math · 부동산으로 분류돼 있었으나 최근 제목이 education 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCMVZ0jCMh9L82aVItXnOTzQ
+    topic: sports
+    note: "토코 파크골프 2타 3타치기-TP6 · 부동산으로 분류돼 있었으나 최근 제목이 sports 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCH8aj-gZK7lNp8tlLFDIrEA
+    topic: sports
+    note: "프로 파크골프TV · 부동산으로 분류돼 있었으나 최근 제목이 sports 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCyqZcS9E1tMFdBf8c8VrDeA
+    topic: education
+    note: "샤론코치TV Sharon CoachTV · 부동산으로 분류돼 있었으나 최근 제목이 education 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCuZJGIHZsfzMUcU9QTjZ7sQ
+    topic: economy
+    note: "주식 주도주 · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
+  - channel_id: UCvopdMPUSD_jps_sqg52wEg
+    topic: economy
+    note: "주식일보TV · 부동산으로 분류돼 있었으나 최근 제목이 economy 내용 (2026-12-22 부동산 목록 점검, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
