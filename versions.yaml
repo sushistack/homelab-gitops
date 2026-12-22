@@ -142,20 +142,20 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:52dddc313c50e2bb940f7691d6290d902e3b245cb86575c6015f6d6289926965   # sha-79b0bbb (main 2026-12-21 release #341: page source rotation, top_daily, odd uploads page skipped; store schema unchanged)
+    image: ghcr.io/sushistack/vignal@sha256:ff06d549cb7ed59f79b7e03057584aeace34e76fd1a2e7d08858c2367bba22a0   # sha-2c0c241 (main 2026-12-22 release #358: discover no longer stops at a republished video; store schema unchanged)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:52dddc313c50e2bb940f7691d6290d902e3b245cb86575c6015f6d6289926965   # sha-79b0bbb (main 2026-12-21 release #341: page source rotation, top_daily, odd uploads page skipped; store schema unchanged)
+    image: ghcr.io/sushistack/vignal@sha256:ff06d549cb7ed59f79b7e03057584aeace34e76fd1a2e7d08858c2367bba22a0   # sha-2c0c241 (main 2026-12-22 release #358: discover no longer stops at a republished video; store schema unchanged)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:5fc8813351d46ff8d5637114223a1a1056eb14cca1d1c66f3951c87a74663816   # sha-4c8eb51 (dev 2026-12-22: vignal #355 discover paging, #356 JSON-tag uploads page; store schema unchanged, same as prod)
+    image: ghcr.io/sushistack/vignal@sha256:ff06d549cb7ed59f79b7e03057584aeace34e76fd1a2e7d08858c2367bba22a0   # sha-2c0c241 (main 2026-12-22 release #358: discover no longer stops at a republished video; store schema unchanged)
   vignal-rehearse:
     manifest: workloads/vignal/cronjob-rehearse.yaml
     # Weekly `vignal rehearse` (2026-12-14). Same image as vignal-shadow; bump both with the prod pin on a store schema change.
-    image: ghcr.io/sushistack/vignal@sha256:5fc8813351d46ff8d5637114223a1a1056eb14cca1d1c66f3951c87a74663816   # sha-4c8eb51 (dev 2026-12-22: vignal #355 discover paging, #356 JSON-tag uploads page; store schema unchanged, same as prod)
+    image: ghcr.io/sushistack/vignal@sha256:ff06d549cb7ed59f79b7e03057584aeace34e76fd1a2e7d08858c2367bba22a0   # sha-2c0c241 (main 2026-12-22 release #358: discover no longer stops at a republished video; store schema unchanged)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
