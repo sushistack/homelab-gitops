@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:7a895eb1050f3cfadfe9de983c468354d306cc4823c5ee2af5110436aab9fae9   # sha-3420f36 (main 2026-12-23 release #365: video_topics.temperature key; no other collector change since sha-2c0c241)
+              image: ghcr.io/sushistack/vignal@sha256:c7b3778a078d54e4f04b5ce8d20fb1b8091bbe1a01eee1791bf432a56ee7ea93   # sha-49000e0 (dev 2026-12-23: vignal #366 trend lists leave ad campaigns out; prod collector stays on sha-3420f36 until the user says)
               args: ["publish-dev"]
               env:
                 - name: TZ
