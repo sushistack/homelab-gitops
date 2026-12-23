@@ -65,7 +65,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:ff06d549cb7ed59f79b7e03057584aeace34e76fd1a2e7d08858c2367bba22a0   # sha-2c0c241 (main 2026-12-22 release #358: discover no longer stops at a republished video; store schema unchanged)
+              image: ghcr.io/sushistack/vignal@sha256:7a895eb1050f3cfadfe9de983c468354d306cc4823c5ee2af5110436aab9fae9   # sha-3420f36 (main 2026-12-23 release #365: video_topics.temperature key; no other collector change since sha-2c0c241)
               args: ["run"]
               env:
                 - name: TZ
