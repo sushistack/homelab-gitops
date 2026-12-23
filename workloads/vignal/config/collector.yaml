@@ -33,7 +33,7 @@ caps:
   channels_per_run: 900 # AD-8 산술 U(C) ≈ 8.82·C, 예산 8,000 ⇒ C ≲ 900
   alerts_per_run: 20 # [ASSUMPTION] 스파인 미기재, report 실행당 알림 발송 상한
   alert_dedupe_hours: 24
-  max_tracked_channels: 18000 # 2026-12-08 사용자 결정: 쿼터 35,000 에 맞춰 6200 → 18000 (standard 자리 수와 같은 값, 채널당 하루 약 1.4 유닛 실측 기준)
+  max_tracked_channels: 21000 # 2026-12-23 사용자 결정: 18000 → 21000 (모아둔 후보 전부 약 20,500 + 여유. 채널당 하루 1.3 유닛 실측 → 약 27,300, daily_cap 의 87%). 2026-12-08 사용자 결정: 쿼터 35,000 에 맞춰 6200 → 18000 (standard 자리 수와 같은 값, 채널당 하루 약 1.4 유닛 실측 기준)
   # discover videoCount 게이트(vignal cbff39c). channels.list(50개당 1 유닛)로 videoCount 를 먼저 보고 지난 페이징 때와
   # 같고 마지막 페이징이 이 시간 안이면 playlistItems.list 를 건너뛴다. 0 = 끔. 2026-10-28 운영자: 켬
   discover_full_every_hours: 72 # 2026-10-29 운영자: 24→72 (쿼터 최적화 1단계)
@@ -405,9 +405,9 @@ crawl:
   # archive = 읽지 않음(영상 수만 주 1회 확인). 매 실행 discover 앞에서 아래 규칙으로 옮긴다. 일수 0 = 그 규칙 끔.
   # 켠 날의 영향: 30일 동안 올리지 않은 채널(그날 warm 359, dormant 854)이 infrequent 로 가고 warm 채널은 목록·검색에서 빠진다.
   classes:
-    standard_max: 18000 # standard 자리 수. 넘치면 본 사람 수·구독자 수가 적은 채널부터 infrequent 로(팔로우·연결 채널 제외)
+    standard_max: 21000 # 2026-12-23: 18000 → 21000, max_tracked_channels 와 같은 값. standard 자리 수. 넘치면 본 사람 수·구독자 수가 적은 채널부터 infrequent 로(팔로우·연결 채널 제외)
     min_stay_days: 7 # 옮긴 뒤 이 기간에는 다시 옮기지 않는다(팔로우·연결, 자리 수 초과는 예외)
-    entry_infrequent_after: 18000 # 추적 채널이 이만큼을 넘으면 새 채널은 infrequent 로 시작(팔로우·연결된 채널은 standard)
+    entry_infrequent_after: 21000 # 2026-12-23: 18000 → 21000, 같은 값. 추적 채널이 이만큼을 넘으면 새 채널은 infrequent 로 시작(팔로우·연결된 채널은 standard)
     infrequent_viewers_7d: 2 # archive → infrequent: 7일 동안 서로 다른 로그인 이용자 이만큼이 열었을 때
     standard_viewers_7d: 5 # infrequent → standard: 이만큼이 열었고
     standard_upload_days: 7 #   이 기간 안에 올린 영상이 있을 때
