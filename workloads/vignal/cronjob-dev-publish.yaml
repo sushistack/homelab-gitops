@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:6e4897c61d9770799dd32eb9277748a633c9107559805f225edca220df583b37   # sha-17f1989 (dev 2026-12-23: vignal #366 + #367 trend lists leave ad campaigns out, two in three; prod collector stays on sha-3420f36 until the user says)
+              image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
               args: ["publish-dev"]
               env:
                 - name: TZ

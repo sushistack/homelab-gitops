@@ -40,7 +40,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:7a895eb1050f3cfadfe9de983c468354d306cc4823c5ee2af5110436aab9fae9   # sha-3420f36 (main 2026-12-23 release #365: video_topics.temperature key; no other collector change since sha-2c0c241)
+              image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
               args: ["run", "--stage", "tag"]
               env:
                 - name: TZ
