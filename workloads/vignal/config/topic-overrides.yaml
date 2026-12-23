@@ -3136,6 +3136,312 @@ channels:
   - channel_id: UCbCjcJ2G5zqZ5TBeN6DriPQ
     topic: news
     note: "이춘근TV · economy 로 분류돼 있었으나 국제정치·안보 해설 채널 (최근 16개 제목 확인, 2026-12-23 r35p c02 경제 숏폼에 주한미군 영상, claude)"
+  - channel_id: UCkF6IMsSukGRi_v4u1p2Dkg
+    topic: economy
+    note: "나스닥 사냥꾼 · 채널 분야 cars 인데 최근 영상 5개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC8RHNLOi2B9mqoADsgA5pYA
+    topic: beauty-life
+    note: "스타일하우스 · 채널 분야 celeb 인데 최근 영상 8개 중 100%가 beauty-life, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCK_OqDnMNKthP3-8jiuz5ig
+    topic: music
+    note: "트롯가수나용희tv · 채널 분야 celeb 인데 최근 영상 3개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCTV6PV7mTnBdF_JypMJaugw
+    topic: music
+    note: "자연사랑 하늘땅( jaueon ) · 채널 분야 celeb 인데 최근 영상 5개 중 80%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCdV6jMyaka9P2w28LvGbFIw
+    topic: music
+    note: "모&자 · 채널 분야 celeb 인데 최근 영상 5개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCyLw0Qhr3gzHiARTVp10lqA
+    topic: music
+    note: "동만사랑 · 채널 분야 celeb 인데 최근 영상 5개 중 80%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCVyEBk5nPxRvefclwmct7HQ
+    topic: web-drama
+    note: "매실웃 · 채널 분야 celeb 인데 최근 영상 4개 중 100%가 web-drama, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCZBszxxc9phhdw_KXkPfbig
+    topic: mukbang
+    note: "마빡 · 채널 분야 cooking 인데 최근 영상 5개 중 80%가 mukbang, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCbuNcBe3U8ZijkDHwEccIzg
+    topic: mukbang
+    note: "달북이 · 채널 분야 cooking 인데 최근 영상 4개 중 100%가 mukbang, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCTSfo9xJqEmekcxijgwvGXw
+    topic: music
+    note: "J자야 · 채널 분야 cooking 인데 최근 영상 4개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCU_9UGoDcrSFYwyIs0iokKA
+    topic: vlog
+    note: "혼자사는키큰언니 · 채널 분야 cooking 인데 최근 영상 4개 중 100%가 vlog, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCfuCvlPX41mcqe_PdSTaVpQ
+    topic: vlog
+    note: "요리하는 박정우  JWP's cook · 채널 분야 cooking 인데 최근 영상 6개 중 100%가 vlog, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCIridw_ydDyMxA8GjI96CwA
+    topic: education
+    note: "래브라도 경장 - 동화 · 채널 분야 economy 인데 최근 영상 8개 중 75%가 education, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC_jekoEwFSYP3XQ_QTWGuKA
+    topic: education
+    note: "A ONE INSTITUTE · 채널 분야 economy 인데 최근 영상 7개 중 86%가 education, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC3PvFTyE5DzuTMIYN88A0wA
+    topic: mukbang
+    note: "상여자들 · 채널 분야 economy 인데 최근 영상 6개 중 100%가 mukbang, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCHskZeuzoYbW5hg7lofTL0A
+    topic: real-estate
+    note: "쏙쏙 부동산 Tv (주)신화경제연구소 · 채널 분야 economy 인데 최근 영상 4개 중 100%가 real-estate, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCOID2CZ9sfDTNl7QiT-eSug
+    topic: real-estate
+    note: "김종희부동산 · 채널 분야 economy 인데 최근 영상 5개 중 100%가 real-estate, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCSs7gpAPr8yv-LGFPJMLtTA
+    topic: real-estate
+    note: "임성배TV-부동산재테크 · 채널 분야 economy 인데 최근 영상 3개 중 100%가 real-estate, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCy-_kjYAAq8h3yU8dvNfsrw
+    topic: web-drama
+    note: "황영진TV (잭슨황 부부) · 채널 분야 economy 인데 최근 영상 6개 중 83%가 web-drama, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC52VGQE3g0El9p4wCghJd4w
+    topic: tech
+    note: "D5 Korea · 채널 분야 education 인데 최근 영상 3개 중 100%가 tech, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCkBwmpiJ3gZlIBH3BPmdlHQ
+    topic: tech
+    note: "아들찬스TV · 채널 분야 education 인데 최근 영상 3개 중 100%가 tech, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCf6Vncv4gdDcJX8finSchqQ
+    topic: economy
+    note: "주코치의 매매전략 · 채널 분야 game 인데 최근 영상 7개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCiQe4yalnIGkXXglBso958w
+    topic: economy
+    note: "국장투자전략TV · 채널 분야 game 인데 최근 영상 3개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCw4izi2fsJzFltt3EbmokWA
+    topic: education
+    note: "오픽노잼 opicnojam · 채널 분야 game 인데 최근 영상 4개 중 100%가 education, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC82dHUwrlcpa34I2PmyMYQA
+    topic: music
+    note: "I'm LIVE | 아임라이브 · 채널 분야 game 인데 최근 영상 6개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCSBbyTGSRKdbMliPc2CGhOg
+    topic: music
+    note: "아지트라이브 AZIT LIVE · 채널 분야 game 인데 최근 영상 4개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCkt5auxw8j76wvEuH4u-JJg
+    topic: music
+    note: "1theK Live - 원더케이 라이브 · 채널 분야 game 인데 최근 영상 7개 중 86%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC77xAzeo-VIOXDNf1YJ3c9A
+    topic: fitness
+    note: "김계란의 무병장수 백세시대 · 채널 분야 issue 인데 최근 영상 4개 중 100%가 fitness, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCZoHn_sOLOpbL8qh37w3Ciw
+    topic: cooking
+    note: "꿀팁스쿨 · 채널 분야 living 인데 최근 영상 6개 중 83%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCmssYyuC7A25e0yjq4g0sSg
+    topic: cooking
+    note: "살림왕 옥주부 · 채널 분야 living 인데 최근 영상 7개 중 86%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCZ4RxgSudGURbwml83E9vxw
+    topic: self-dev
+    note: "인생팁 · 채널 분야 living 인데 최근 영상 7개 중 100%가 self-dev, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCy2p5VW7PPQyGvPHXIkggDQ
+    topic: vlog
+    note: "혜비 hye bbii · 채널 분야 living 인데 최근 영상 3개 중 100%가 vlog, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCukHByk1Ma3FwXRe5ZZ5TAg
+    topic: anime
+    note: "바가민은 외롭다진짜 · 채널 분야 movie-review 인데 최근 영상 3개 중 100%가 anime, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCc_ewXYmTowLnXusKNmVDjA
+    topic: education
+    note: "상상과 지식을 싣는 단꿈e · 채널 분야 movie-review 인데 최근 영상 3개 중 100%가 education, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCOy5oxxcBOxW-FV0XhD4FvA
+    topic: history
+    note: "역주행-한국사, 세계사 · 채널 분야 movie-review 인데 최근 영상 3개 중 100%가 history, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCfV8hv6KWDX5gzBrPF8fUIA
+    topic: issue
+    note: "썰커스 · 채널 분야 movie-review 인데 최근 영상 3개 중 100%가 issue, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC6nxfRgvAEcUPxQxsvF6lzw
+    topic: music
+    note: "미친감성 (감성사운드) · 채널 분야 movie-review 인데 최근 영상 6개 중 83%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCkertRH22emvpswtwcXdOxQ
+    topic: vlog
+    note: "미국새댁 우하루 Wooharu · 채널 분야 movie-review 인데 최근 영상 3개 중 100%가 vlog, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC0x63Jy1Sy63grrf_Pq0WEg
+    topic: cooking
+    note: "셰프호윤 Chef Hoyoon · 채널 분야 mukbang 인데 최근 영상 5개 중 100%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC4k9vS4YntHp7mR3Qpl8CGg
+    topic: cooking
+    note: "진이네 밥상 · 채널 분야 mukbang 인데 최근 영상 3개 중 100%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCyGCOkvhDlUaVjn8ee_hO1g
+    topic: cooking
+    note: "김밥실 · 채널 분야 mukbang 인데 최근 영상 4개 중 100%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCxbnSN_9J9sVQ_UY5IOKmog
+    topic: fitness
+    note: "물김치TV-물리치료사김선생의셀프치료 · 채널 분야 mukbang 인데 최근 영상 3개 중 100%가 fitness, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC2MDW7cjUSt7_Q2F7Cg2Iaw
+    topic: travel
+    note: "한국관광공사TV · 채널 분야 mukbang 인데 최근 영상 8개 중 88%가 travel, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCC6oUnY8jsbtcpRJPW_LkPA
+    topic: fashion
+    note: "골먹투어 goalmoektour · 채널 분야 music 인데 최근 영상 8개 중 88%가 fashion, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCLdLy47SvLDgHkO4F1HcAWw
+    topic: sports
+    note: "[ER 골프] 이정웅프로 · 채널 분야 music 인데 최근 영상 5개 중 80%가 sports, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC5CyCSvCdoEP-VgQmFq3iww
+    topic: economy
+    note: "싱글파이어 · 채널 분야 news 인데 최근 영상 4개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC_pRKRffGwlBvdW31dBU0HQ
+    topic: economy
+    note: "돈에안기자(TV조선경제채널) · 채널 분야 news 인데 최근 영상 6개 중 83%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCepFegYKLcFmPBsAZ0ACwbA
+    topic: economy
+    note: "빅이슈 여인수tv · 채널 분야 news 인데 최근 영상 3개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCpM5gmhAo-_Q0AIfa4hmcJw
+    topic: economy
+    note: "김승범TV · 채널 분야 news 인데 최근 영상 5개 중 80%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCRPRCmoQrbQ2qef7HpHz6GA
+    topic: history
+    note: "황현필 한국사 · 채널 분야 news 인데 최근 영상 6개 중 100%가 history, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC-NEg5q83gIpDVQS94NIKMg
+    topic: politics
+    note: "신인규 박영식의 시방쇼 · 채널 분야 news 인데 최근 영상 31개 중 71%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC4INGxzeQ7T5zkfU66mzw0w
+    topic: politics
+    note: "조국TV · 채널 분야 news 인데 최근 영상 4개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC6jYTOc0CbF-rqWxT2q3PBQ
+    topic: politics
+    note: "망기토TV · 채널 분야 news 인데 최근 영상 5개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC8PtMK-mkqIan3t9Se9pjyQ
+    topic: politics
+    note: "정민철의 진짜예요? · 채널 분야 news 인데 최근 영상 7개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCAT0PG3ebS-h6p8VHOC4O3w
+    topic: politics
+    note: "최민희TV · 채널 분야 news 인데 최근 영상 6개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCDukSO_5IzGHUvp8HCBLZBA
+    topic: politics
+    note: "360뉴스 · 채널 분야 news 인데 최근 영상 8개 중 88%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCIfXhS_je7BdEM7M8HGraug
+    topic: politics
+    note: "민주정치 · 채널 분야 news 인데 최근 영상 3개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCPvrHJx6U16X-NpM5iYj5Eg
+    topic: politics
+    note: "나경원TV · 채널 분야 news 인데 최근 영상 21개 중 71%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCQ-ZsbfbDwkCRN6Y9iStwHQ
+    topic: politics
+    note: "윤희숙TV · 채널 분야 news 인데 최근 영상 3개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCS96TXmqmmilTXL0FSAMDxA
+    topic: politics
+    note: "장동혁의 끝장TV · 채널 분야 news 인데 최근 영상 9개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCf8h3rgyIyV2_wmF5TiR85g
+    topic: politics
+    note: "조정훈 · 채널 분야 news 인데 최근 영상 6개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCfH-hmzHdzOwz6eTU_5Y3_A
+    topic: politics
+    note: "강작가 · 채널 분야 news 인데 최근 영상 8개 중 100%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCmWSQqLDN1Lq32J64qcsRqg
+    topic: politics
+    note: "추미애TV · 채널 분야 news 인데 최근 영상 6개 중 83%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCwMcnas9Gr3SNnBJxcORcNg
+    topic: politics
+    note: "동네사람 · 채널 분야 news 인데 최근 영상 5개 중 80%가 politics, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCE87MIn2qxudwuZM2xIKF6Q
+    topic: sports
+    note: "점점강하게 Bowling Youtube · 채널 분야 outdoor 인데 최근 영상 5개 중 80%가 sports, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCBFeV5LCrT4gk0XJldgIh5Q
+    topic: anime
+    note: "OrangeCat&Friends  귤냥이와친구들 · 채널 분야 pets 인데 최근 영상 6개 중 100%가 anime, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCxPtZG-Ou0v1hsUzXXu2Jsg
+    topic: sports
+    note: "이수근채널 · 채널 분야 pets 인데 최근 영상 7개 중 86%가 sports, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC-L6sIbZaywhoxj7fVfs1hQ
+    topic: issue
+    note: "그것이 블랙박스 · 채널 분야 real-estate 인데 최근 영상 8개 중 100%가 issue, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCm6zARdeYTtiHaZNF90fwkg
+    topic: music
+    note: "전유진 11조클럽TV · 채널 분야 sports 인데 최근 영상 6개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC9jilpNdE3kWaGGa9ce54HA
+    topic: outdoor
+    note: "낚율-낚시하는 유리 · 채널 분야 sports 인데 최근 영상 6개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCF0nZaT6u4Mr16tRj-Zt32Q
+    topic: outdoor
+    note: "국산낚시 · 채널 분야 sports 인데 최근 영상 3개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCIGekTUlm2Wzr61eNR5ct3g
+    topic: outdoor
+    note: "견지(Gyun-ji)낚시 수달TV · 채널 분야 sports 인데 최근 영상 7개 중 86%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCOL3t3mXCXi21yMy0fa1sTQ
+    topic: outdoor
+    note: "낚시가는길 · 채널 분야 sports 인데 최근 영상 4개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCPNz8bSOIcOVa7o91iGFtAw
+    topic: outdoor
+    note: "수봉언니낚시TV · 채널 분야 sports 인데 최근 영상 5개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCSOPXBPYrDzwtSUcHN1L-NQ
+    topic: outdoor
+    note: "진주거노-누구나 쉽게 배우는 생활 낚시 · 채널 분야 sports 인데 최근 영상 4개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCkrrxcVJMW-bbzxO6MGkWdA
+    topic: outdoor
+    note: "소야 낚시TV · 채널 분야 sports 인데 최근 영상 5개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCuI_6f02fLiL7T208gPshkQ
+    topic: outdoor
+    note: "볼락사랑의낚시일기 · 채널 분야 sports 인데 최근 영상 4개 중 100%가 outdoor, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCPMdoqVQdvJPtcR1TtFnQ5w
+    topic: cooking
+    note: "강미즈 · 채널 분야 tech 인데 최근 영상 4개 중 100%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCS0LAYR6VnTDIIz3_35vOgQ
+    topic: cooking
+    note: "하하공주 한끼 / Hahagongju's One Meal · 채널 분야 tech 인데 최근 영상 3개 중 100%가 cooking, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCfnqgWlC5IvJEAPTmyjaixA
+    topic: economy
+    note: "수페TV · 채널 분야 tech 인데 최근 영상 3개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCcVZPeRgiS_wyEwdnY_4Pfw
+    topic: fitness
+    note: "신규철 TV · 채널 분야 tech 인데 최근 영상 5개 중 100%가 fitness, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCk46q4gz3Hy4Xb1Nk45_8gg
+    topic: fitness
+    note: "바른몸사용법  |  자세교정 · 채널 분야 tech 인데 최근 영상 5개 중 100%가 fitness, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCY2wHBgv2W30w6lqoLxq99g
+    topic: movie-review
+    note: "소니픽쳐스코리아 · 채널 분야 tech 인데 최근 영상 5개 중 80%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCiFYUP4_TI70yCkkVJAlxoA
+    topic: science
+    note: "EBS 컬렉션 - 사이언스 · 채널 분야 tech 인데 최근 영상 50개 중 70%가 science, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC4-Y6u1a0j2et5k35EQHU0w
+    topic: economy
+    note: "런던고라니=김희욱 · 채널 분야 travel 인데 최근 영상 7개 중 100%가 economy, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCS4Nkl8F8U99K8zGPgIApXw
+    topic: issue
+    note: "땅튜브 · 채널 분야 travel 인데 최근 영상 3개 중 100%가 issue, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC2CjODHrJfDAoiT6zoNndYQ
+    topic: vlog
+    note: "송숲 세계여행 songforest · 채널 분야 travel 인데 최근 영상 5개 중 80%가 vlog, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCUxXrqHwz836pHcRZRVJLhw
+    topic: mukbang
+    note: "수향TV [suhyangTV] · 채널 분야 vlog 인데 최근 영상 6개 중 100%가 mukbang, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCTbKIRNAwupLIkA1J_kvTDg
+    topic: issue
+    note: "실화가 기가 막혀 · 채널 분야 web-drama 인데 최근 영상 5개 중 80%가 issue, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC4Iug4G0oshprppjVvfwHOw
+    topic: movie-review
+    note: "FlexTV-KOREA · 채널 분야 web-drama 인데 최근 영상 4개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC8y2ONQi2NQkelpUTbOBFaw
+    topic: movie-review
+    note: "숏드라마천하 · 채널 분야 web-drama 인데 최근 영상 17개 중 94%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCG5OziXmvOsEtDG8FEpgBug
+    topic: movie-review
+    note: "심연의 군주 드라마 · 채널 분야 web-drama 인데 최근 영상 3개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCQtk4MrNZjWcCv3bVx1SmKg
+    topic: movie-review
+    note: "운명의 드라마 · 채널 분야 web-drama 인데 최근 영상 6개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCUcZ60Sdxl4P2wWY4Nxx8fg
+    topic: movie-review
+    note: "회장님 드라마 · 채널 분야 web-drama 인데 최근 영상 5개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCVUPkGypCyjH4_fLt8CiNew
+    topic: movie-review
+    note: "첫사랑 극장 · 채널 분야 web-drama 인데 최근 영상 44개 중 84%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCVeXrH0jPcfplDB_AEqDTQw
+    topic: movie-review
+    note: "반숙베리 드라마 · 채널 분야 web-drama 인데 최근 영상 3개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCeeetFWtYgGvkfQL_jVsz7Q
+    topic: movie-review
+    note: "역전 드라마 · 채널 분야 web-drama 인데 최근 영상 3개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCqw3Uw3XJHelioJyrgXOxqg
+    topic: movie-review
+    note: "숏폼 드라마 · 채널 분야 web-drama 인데 최근 영상 24개 중 96%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCun85hz6xwojMN2VGflotWg
+    topic: movie-review
+    note: "러브 쇼트TV · 채널 분야 web-drama 인데 최근 영상 15개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCyn0hK9PoekrjPKrjx449ug
+    topic: movie-review
+    note: "버블 단막극장 · 채널 분야 web-drama 인데 최근 영상 9개 중 100%가 movie-review, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UC2A4rAbuSeaMOGcmfYjALvw
+    topic: music
+    note: "뉴쏭 · 채널 분야 web-drama 인데 최근 영상 6개 중 83%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCraWp23RO7wBq5S2Yifhz5w
+    topic: music
+    note: "임한별 · 채널 분야 web-drama 인데 최근 영상 7개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
