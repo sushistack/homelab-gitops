@@ -142,20 +142,20 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:7a895eb1050f3cfadfe9de983c468354d306cc4823c5ee2af5110436aab9fae9   # sha-3420f36 (main 2026-12-23 release #365: video_topics.temperature key; no other collector change since sha-2c0c241)
+    image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:6e4897c61d9770799dd32eb9277748a633c9107559805f225edca220df583b37   # sha-17f1989 (dev 2026-12-23: vignal #366 + #367 trend lists leave ad campaigns out, two in three; prod collector stays on sha-3420f36 until the user says)
+    image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:7a895eb1050f3cfadfe9de983c468354d306cc4823c5ee2af5110436aab9fae9   # sha-3420f36 (main 2026-12-23 release #365: video_topics.temperature key; no other collector change since sha-2c0c241)
+    image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
   vignal-rehearse:
     manifest: workloads/vignal/cronjob-rehearse.yaml
     # Weekly `vignal rehearse` (2026-12-14). Same image as vignal-shadow; bump both with the prod pin on a store schema change.
-    image: ghcr.io/sushistack/vignal@sha256:7a895eb1050f3cfadfe9de983c468354d306cc4823c5ee2af5110436aab9fae9   # sha-3420f36 (main 2026-12-23 release #365: video_topics.temperature key; no other collector change since sha-2c0c241)
+    image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
   anytype-heart:
     manifest: workloads/anytype/deployment-heart.yaml
     image: ghcr.io/sushistack/home.server/anytype-heart@sha256:8f1de0ea70e34ef976b98a2cbdc9622fd7ee24c713c724d301500a066f8aac73
