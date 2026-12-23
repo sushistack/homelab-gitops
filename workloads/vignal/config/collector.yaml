@@ -343,6 +343,7 @@ video_topics:
   enabled: true
   max_per_run: 3000 # 2026-11-12: back from the one-off 30000 kind backfill (dev, ≈ $3.5 spent)
   group_size: 25
+  temperature: 0 # 2026-12-23 사용자 결정: 같은 요청이면 같은 라벨이 나오게. 실측(302편): 기본값이면 다시 보낼 때 27~48편 바뀜, 0이면 0편. 정확도는 같음(약 95%). 이 키는 sha-3420f36 이미지부터 읽는다 (vignal docs/ops/topic-tagging.md)
 
 # 2026-11-26 (vignal, user-approved): 기획 주제 -- 제목 매칭 뒤에도 소재가 없는 30일 일반 영상에 고정 목록 58개 중 하나를
 # 제목으로 고른다 (Gemini batch, 300개 시험 2회: 95% 부여·약 94% 정확, 1천 개당 약 $0.02 -> 월 ~$0.35, 첫 따라잡기 ~$0.4).
