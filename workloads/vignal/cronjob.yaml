@@ -70,6 +70,8 @@ spec:
               env:
                 - name: TZ
                   value: Asia/Seoul
+                - name: GOGC   # 2026-12-23: publish peak 2,411 -> 1,841 MiB, +3% time (measured on the 12-23 snapshot); room for ~20k channels
+                  value: "50"
                 - name: GOMEMLIMIT   # 2026-12-18: GC works harder near this, lowering peaks and returning memory (limit 6Gi)
                   value: 5000MiB
                 - name: VIGNAL_PUBLISH_TARGET
