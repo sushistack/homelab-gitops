@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:afe208d6fdd1f8ef51dfea191aa027517f3a7288c688d40290cd8d4f01964ee9   # sha-6653996 (main 2026-12-24 release #387: a channel that uploads again returns to the lists)
+              image: ghcr.io/sushistack/vignal@sha256:997ef48b5c855ca2ecbdb9533d45521d6f7bce5db5cdfea782c9bef13745e1ac   # sha-b8fda87 (main 2026-12-24 release #388: observe reuses discover's channel answers)
               args: ["publish-dev"]
               env:
                 - name: TZ
