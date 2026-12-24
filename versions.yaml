@@ -142,12 +142,12 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
+    image: ghcr.io/sushistack/vignal@sha256:afe208d6fdd1f8ef51dfea191aa027517f3a7288c688d40290cd8d4f01964ee9   # sha-6653996 (main 2026-12-24 release #387: a channel that uploads again returns to the lists)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:760ee2cebe0a85d6abdd09bb180a7b3a11b0e3d4a7498f3b21674faf6d835204   # sha-1526d55 (main 2026-12-23 release #368: trend lists leave ad campaigns out; caps.read_every code, off)
+    image: ghcr.io/sushistack/vignal@sha256:afe208d6fdd1f8ef51dfea191aa027517f3a7288c688d40290cd8d4f01964ee9   # sha-6653996 (main 2026-12-24 release #387: a channel that uploads again returns to the lists)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
