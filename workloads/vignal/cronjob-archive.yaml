@@ -13,7 +13,7 @@ spec:
   schedule: "0 2 * * *"
   timeZone: Asia/Seoul
   concurrencyPolicy: Forbid
-  suspend: false
+  suspend: true   # 2026-12-25: 20채널 시험 실행을 확인한 뒤 false 로
   startingDeadlineSeconds: 600
   successfulJobsHistoryLimit: 3
   failedJobsHistoryLimit: 3
