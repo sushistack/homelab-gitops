@@ -1,0 +1,87 @@
+# vignal archive-feeds — 공개 피드 보관 (2026-12-25 사용자 결정: 공개 페이지에서 읽은 것은 API 데이터와 따로 5년 보관).
+# 매일 02:00 KST(00:30 수집이 끝난 뒤, 06:30 수집 전): 구독자 많은 standard 채널 2,000곳의 피드를 채널당 요청 1회로
+# 읽어(3~6초 간격, 약 2.5시간) 비공개 버킷 archive/feeds/YYYY-MM-DD.jsonl.gz 에 하루 한 파일로 쌓는다. 그날 파일이
+# 있으면 읽지 않고, 5년 지난 파일은 지운다. 수집기 DB 에는 요청 장부(quota_ledger crawl)만 쓴다 — 하루 상한과 막힌
+# 뒤 쉬는 시간을 월·목 점검과 나눈다. 막힘·상한·사이트 오류면 거기서 멈추고(읽은 데까지는 남김) ntfy crawl_archive
+# 카드 + Job 실패. 채널 수를 늘릴 때는 vignal docs/ops/crawl-switch.md "공개 피드 보관" 을 먼저 본다.
+# 끄기 = `spec.suspend: true` 를 PR 로 (kubectl patch 는 selfHeal 이 되돌림).
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: vignal-archive
+spec:
+  schedule: "0 2 * * *"
+  timeZone: Asia/Seoul
+  concurrencyPolicy: Forbid
+  suspend: false
+  startingDeadlineSeconds: 600
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 0            # 실패는 결과다. 다시 읽지 않는다(막힘 신호 뒤 재시도 금지)
+      activeDeadlineSeconds: 14400
+      template:
+        metadata:
+          labels:
+            app.kubernetes.io/name: vignal
+            app.kubernetes.io/component: archive
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          imagePullSecrets:
+            - name: ghcr-sushistack
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 65532
+            runAsGroup: 65532
+            fsGroup: 65532
+            seccompProfile:
+              type: RuntimeDefault
+          containers:
+            - name: vignal
+              # `archive-feeds` 명령이 들어 있는 첫 main 이미지. 수집기(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
+              image: ghcr.io/sushistack/vignal@sha256:f72d9da7341b04b0a97f658f604f5d38ab6ff572c1b9d80fecca0d5e8ef7648e   # sha-25281d2 (main 2026-12-25 release #431: archive-feeds command)
+              args: ["archive-feeds", "--channels", "2000"]
+              env:
+                - name: TZ
+                  value: Asia/Seoul
+                - name: VIGNAL_PUBLISH_TARGET   # 비공개 버킷(publish.private_bucket)에 쓴다
+                  value: r2
+                - name: VIGNAL_DB
+                  value: /data/vignal.db
+                - name: VIGNAL_CONFIG_DIR
+                  value: /config
+                - name: TMPDIR
+                  value: /tmp
+              envFrom:
+                - secretRef:
+                    name: vignal-secrets   # R2 키, AGE_RECIPIENT(비공개 대상 설정에 필요), NTFY_URL/TOKEN
+              resources:
+                requests:
+                  cpu: 20m
+                  memory: 64Mi
+                limits:
+                  memory: 512Mi
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop: ["ALL"]
+              volumeMounts:
+                - name: data
+                  mountPath: /data
+                - name: config
+                  mountPath: /config
+                  readOnly: true
+                - name: tmp
+                  mountPath: /tmp
+          volumes:
+            - name: data
+              persistentVolumeClaim:
+                claimName: vignal-data
+            - name: config
+              configMap:
+                name: vignal-config
+            - name: tmp
+              emptyDir: {}
