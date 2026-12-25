@@ -147,7 +147,7 @@ workloads:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:0be31f1e046fb2de97525d022621be3d66f23b36e76f238edc1328282e15204d   # sha-5eeed04 (dev 2026-12-25 #420: calendar slots need 2 channels)
+    image: ghcr.io/sushistack/vignal@sha256:3c11ca1e8c029be06f5dcc9187fe2323b4cfe771e3f066e69b95865e170ec225   # sha-4a2f5df (dev 2026-12-25 #424: calendar 5 years, one file a year)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
