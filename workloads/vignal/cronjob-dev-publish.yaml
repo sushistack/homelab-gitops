@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:e9783117d23e281dd20cbf64696d8cee317c6c5944bddbdade0ee76e3b878d14   # sha-51f9ac0 (dev 2026-12-25 #414: calendar by level 2, subject_days.topic_l2 added without a version step)
+              image: ghcr.io/sushistack/vignal@sha256:61a88efafe350e83681e0084e5b3103cb18d90bb17841fa8c8919a19bc45a7b4   # sha-409a74c (dev 2026-12-25 #418: calendar thin first topic = mixed, 10 rows a topic)
               args: ["publish-dev"]
               env:
                 - name: TZ
