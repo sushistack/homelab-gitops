@@ -40,7 +40,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:168c36fe5ca5307365ddf0a071420713d8615d2ee30c8cc734647ebd8bf8c0fc   # sha-f455b86 (main 2026-12-25 release #416: calendar by level 2; #407 first-topic rule; push shadow code, off)
+              image: ghcr.io/sushistack/vignal@sha256:1122ff269c0553f76a32789091a9446ad20755b17eec023af57b163d7b9b2917   # sha-d79dc8c (main 2026-12-25 release #421: calendar mixed rule, 10 a topic, slots need 2 channels)
               args: ["run", "--stage", "tag"]
               env:
                 - name: TZ

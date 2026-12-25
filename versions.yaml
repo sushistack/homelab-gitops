@@ -142,12 +142,12 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:168c36fe5ca5307365ddf0a071420713d8615d2ee30c8cc734647ebd8bf8c0fc   # sha-f455b86 (main 2026-12-25 release #416: calendar by level 2; #407 first-topic rule; push shadow code, off)
+    image: ghcr.io/sushistack/vignal@sha256:1122ff269c0553f76a32789091a9446ad20755b17eec023af57b163d7b9b2917   # sha-d79dc8c (main 2026-12-25 release #421: calendar mixed rule, 10 a topic, slots need 2 channels)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:61a88efafe350e83681e0084e5b3103cb18d90bb17841fa8c8919a19bc45a7b4   # sha-409a74c (dev 2026-12-25 #418: calendar thin first topic = mixed, 10 rows a topic)
+    image: ghcr.io/sushistack/vignal@sha256:0be31f1e046fb2de97525d022621be3d66f23b36e76f238edc1328282e15204d   # sha-5eeed04 (dev 2026-12-25 #420: calendar slots need 2 channels)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
