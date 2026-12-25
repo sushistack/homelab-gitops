@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:997ef48b5c855ca2ecbdb9533d45521d6f7bce5db5cdfea782c9bef13745e1ac   # sha-b8fda87 (main 2026-12-24 release #388: observe reuses discover's channel answers)
+              image: ghcr.io/sushistack/vignal@sha256:e9783117d23e281dd20cbf64696d8cee317c6c5944bddbdade0ee76e3b878d14   # sha-51f9ac0 (dev 2026-12-25 #414: calendar by level 2, subject_days.topic_l2 added without a version step)
               args: ["publish-dev"]
               env:
                 - name: TZ
