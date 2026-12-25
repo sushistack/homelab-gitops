@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:3c11ca1e8c029be06f5dcc9187fe2323b4cfe771e3f066e69b95865e170ec225   # sha-4a2f5df (dev 2026-12-25 #424: calendar 5 years, one file a year)
+              image: ghcr.io/sushistack/vignal@sha256:24ba954186e511513d7fdb585e1b3e5233c61400ffcfd91622a98a6ea8ca6081   # sha-e66130b (dev 2026-12-25 #427: subject_days shorts counts)
               args: ["publish-dev"]
               env:
                 - name: TZ
