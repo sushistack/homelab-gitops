@@ -148,6 +148,10 @@ workloads:
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
     image: ghcr.io/sushistack/vignal@sha256:24ba954186e511513d7fdb585e1b3e5233c61400ffcfd91622a98a6ea8ca6081   # sha-e66130b (dev 2026-12-25 #427: subject_days shorts counts)
+  vignal-archive:
+    manifest: workloads/vignal/cronjob-archive.yaml
+    # Daily `vignal archive-feeds` (2026-12-25). First main image that has the command; follow the prod pin once it passes this commit.
+    image: ghcr.io/sushistack/vignal@sha256:f72d9da7341b04b0a97f658f604f5d38ab6ff572c1b9d80fecca0d5e8ef7648e   # sha-25281d2 (main 2026-12-25 release #431: archive-feeds command)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
