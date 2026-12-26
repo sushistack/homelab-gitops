@@ -3442,6 +3442,187 @@ channels:
   - channel_id: UCraWp23RO7wBq5S2Yifhz5w
     topic: music
     note: "임한별 · 채널 분야 web-drama 인데 최근 영상 7개 중 100%가 music, 제목 확인 (2026-12-23 분류 점검 2차: 영상 적은 채널 포함, claude)"
+  - channel_id: UCFCtZJTuJhE18k8IXwmXTYQ
+    topic: travel
+    note: "EBSDocumentary (EBS 다큐) · cars → travel, 한국기행 등 지역 다큐 위주 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCoCvTlU0KpNYwnMIgs7MPrA
+    topic: science
+    note: "보다 BODA · sports → science, 과학을 보다·역사를 보다, 과학 비중이 가장 큼 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCiEEF51uRAeZeCo8CJFhGWw
+    topic: movie-review
+    note: "Netflix Korea 넷플릭스 코리아 · issue → movie-review, 시리즈·영화 예고편과 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCvil4OAt-zShzkKHsg9EQAw
+    topic: economy
+    note: "김작가 TV · tech → economy, 주식·집값 인터뷰 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCRO-l6Fli7rtpY2O9Y5NIzw
+    topic: history
+    note: "국가유산채널(K-Heritage Channel) · celeb → history, 유물·국가유산 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC6wiUwl7dPhZOAM92lGgKPg
+    topic: vlog
+    note: "KBS HUMAN : 뭉클티비 · tech → vlog, 인간극장 다큐 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCbCr1dWFedL5lMcRWthb_bA
+    topic: web-drama
+    note: "모비딕 Mobidic · pets → web-drama, 웹예능 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC-VbFgagk6GJGDJgRQIMpZw
+    topic: web-drama
+    note: "MBC every1 · sports → web-drama, 예능 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCTeyCGJfUixtN-pSivZMdpA
+    topic: politics
+    note: "김채환의 시사이다 · news → politics, 정치 평론 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCYt4Sto4vj6JMMDnEaUB6Iw
+    topic: web-drama
+    note: "나혼자산다 STUDIO · news → web-drama, 나 혼자 산다 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCaSHsWmh1CK8ptMAqSzDFCA
+    topic: self-dev
+    note: "라이프코드 LIFECODE · education → self-dev, 일·삶 태도 강연 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCbp1HhKUDmeI6enMXUxtgrg
+    topic: celeb
+    note: "리스팩트 이진호 · sports → celeb, 연예 뉴스 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCYAvG7-sBBztgDtwKil1RTQ
+    topic: tech
+    note: "JM · movie-review → tech, AI·테슬라 사용기 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCirC89qa2jcPemolzoJ3ISQ
+    topic: web-drama
+    note: "최현우 'HyunWoo Choi' · sports → web-drama, 마술사 공연·쇼 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCd-SfbUz8Xa5ypL_EpL3R0A
+    topic: web-drama
+    note: "노래하는코트 · fashion → web-drama, 스트리머 토크·노래 콘텐츠 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCbe-PEd4rZPMmITwDvgBj1Q
+    topic: vlog
+    note: "여에스더의 에스더TV · tech → vlog, 부부 일상·여행 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCrFNYY-siaJWTAAFxjcAeFA
+    topic: music
+    topic_l2: music/dance
+    note: "춤추는곰돌의 타이머댄스 · web-drama → music/dance, 타이머 댄스 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCnjRy7zD8J7eODTLksp5AZQ
+    topic: web-drama
+    note: "캡틴 김상호-군대의 모든 것 · cars → web-drama, 군대 상황극 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCaF15sSaClwGVpz-QV0ZzHw
+    topic: sports
+    topic_l2: sports/golf
+    note: "나연이즈백 LPGA Na Yeon Choi · music → sports/golf, LPGA 프로 골프 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCIpQ4Z_y2dObDVDt4T_nleQ
+    topic: education
+    topic_l2: education/lecture
+    note: "도올TV · news → education/lecture, 도올 김용옥 금강경·철학 강의 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCGrAnVVgQY66l9XHIzPxQEw
+    topic: outdoor
+    note: "Grrr · news → outdoor, 낚시 예능 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC2PSaEnLp6pyqFCvYvhrZmw
+    topic: cars
+    note: "다키포스트 DAKIPOST · news → cars, 운전·도로 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCRvrYUbatHPDc-snY-jCG0A
+    topic: news
+    note: "광주MBC · fitness → news, 지역 방송 뉴스 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCrx9k-CYntGH3NZ-EYJSAZA
+    topic: music
+    note: "트로트라디오: MBC RADIO · tech → music, 트로트 라디오 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCG5LQP1b0ZGyiedDgdcRetg
+    topic: music
+    topic_l2: music/dance
+    note: "[ 안은희라인댄스]AnEunHeeLinedance · fitness → music/dance, 라인댄스 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCw0ZKmxFBc9donV317twWeA
+    topic: movie-review
+    note: "ENA DRAMA · web-drama → movie-review, 드라마 클립·예고 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCCQhIl2GlTdwcrUb2-6UZLA
+    topic: politics
+    note: "라희아빠 즐거운 도전LaHeeStory · news → politics, 집회 현장 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC-kpZyBVvnnsEo_Wgvyvk7g
+    topic: history
+    note: "지식지상주의 · anime → history, 생활사 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC_7qxkXsdYHRvo3B9Z4DL_Q
+    topic: sports
+    note: "당구강좌 4구 & 3쿠션 · tech → sports, 당구 강좌 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCKgxSXLFNJ4vM4DaWyruRyQ
+    topic: travel
+    note: "목포MBC · celeb → travel, 남도 여행·맛집 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCXq7NNALDnqafn3KFvIyJKA
+    topic: economy
+    note: "오늘의 테슬라 뉴스 · news → economy, 테슬라 기업·주가 뉴스 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCeCnb5pIYnhRhjxSEu-mslA
+    topic: web-drama
+    note: "노래하는코트 풀영상채널 · fashion → web-drama, 스트리머 토크 풀영상 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCdy3v5Ftz5LutQXzb7v12Dw
+    topic: education
+    topic_l2: education/parenting-study
+    note: "산소형제TV · mukbang → education/parenting-study, 의사 형제의 임신·육아 정보 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCQDvxpdzfzSUg-QfO8BAEjQ
+    topic: news
+    note: "건강지인TV · economy → news, 매일 뉴스 브리핑 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCJjoMHK3lO5HlG14JikMYsg
+    topic: sports
+    topic_l2: sports/golf
+    note: "Golf_Doha · music → sports/golf, 골프 레슨 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCVl0RI6GA7UNR5Zg-hOD9OA
+    topic: news
+    note: "부산 꼴통할배 TV · travel → news, 부산 지역 소식·행정감사 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCtU-DFRFbOW2m5pgImSjEbA
+    topic: web-drama
+    note: "찹쌀턱 영상툰 · cooking → web-drama, 사연 영상툰 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC7NoRyQYoSMeN6BICFWpACA
+    topic: politics
+    note: "이슈리뷰 · news → politics, 정치인 발언 쇼츠 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCaiBniKLomFVHcb5zt3lnfQ
+    topic: economy
+    note: "중소벤처기업부 · mukbang → economy, 중소기업·소상공인 정책 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC-qAanNrl15qHXox2iLUq1A
+    topic: movie-review
+    note: "후루룩 · news → movie-review, 사극·재연 드라마 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC6e43Z5P_ThOnz7XaSe5zpw
+    topic: education
+    topic_l2: education/lecture
+    note: "jungbub2013 · mukbang → education/lecture, 천공 정법 강의 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCfBr7qdzETzhGDJRjf7APjQ
+    topic: celeb
+    note: "팔도강산낚시 · outdoor → celeb, 이름과 달리 트로트 가수 영상 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UChFt3kdhvJkcgheRJ5O-8eQ
+    topic: fitness
+    note: "메타맨 · economy → fitness, 근력 운동 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCW6dahBN55HTDrzELng_vtg
+    topic: cooking
+    note: "편스토랑X FUNSTAURANT-X · music → cooking, 편스토랑 요리 클립 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC47nZ90It99CYPq7wT5lfhg
+    topic: politics
+    note: "김정민 국제전략연구소 · news → politics, 국제정치 평론 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCk-Y9lv2UGfTfkfNw0j3WPQ
+    topic: beauty-life
+    note: "리뷰한다 송미니 · tech → beauty-life, 다이소·올영 뷰티템 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC4gVC69cFrMRdTBzUO7jXfA
+    topic: politics
+    note: "북에서온서현경 · economy → politics, 탈북민·북한 이야기 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC0OGisUcF1mAwL4pqjLCmhg
+    topic: economy
+    note: "토마토리빙 · news → economy, 주식·집값·보험 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC_0KlMiTzpejiet6ovAtoOQ
+    topic: sports
+    note: "정진화테니스레슨 · music → sports, 테니스 레슨 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCu83C870ZrwVlTpVqq1ihJg
+    topic: web-drama
+    note: "어쩌다시사 · news → web-drama, 가족 웃긴 장면 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCyeh44ljDOqRyifK86a3khg
+    topic: news
+    note: "OTSTVENM 동네의원 NEWS IT AD · tech → news, 정부·국회 생중계 다시보기 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCBbbO0r7VsmKkTro5vT-2cg
+    topic: web-drama
+    note: "그리려나 · anime → web-drama, 나는솔로 리뷰 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCYtvEpxYsV2EMaYwmWrqFRQ
+    topic: fitness
+    note: "^(^웅자와함께라면 WoongJa · travel → fitness, 음식 궁합·건강 정보 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCroefvXlvlhJ3ts7m7v4n_A
+    topic: music
+    note: "FairyLamp · celeb → music, ATEEZ 무대 직캠 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCfBS6HdZL9-5Ue68kGIqc0g
+    topic: tech
+    note: "가전상담소 · politics → tech, 가전 비교 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCIJr9vMgn9b-BhnFapusmYQ
+    topic: music
+    note: "오늘의강혜연 · celeb → music, 트로트 가수 강혜연 무대 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCpLsAwpBJzd6kUyKVfZeNAA
+    topic: politics
+    note: "speaker lee 스피커리 · issue → politics, 국회·정치 쇼츠 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UC6orvCNhe1jB_OU002ujViw
+    topic: web-drama
+    note: "킥킥켓 · issue → web-drama, 예능 클립 모음 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama

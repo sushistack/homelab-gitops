@@ -341,7 +341,7 @@ tagging:
 # video_l1 에 둔다(25개씩 한 요청, llm: 블록·월 상한 공유). 실측 영상 1만 개 ≈ $0.16 → 월 약 $3.
 video_topics:
   enabled: true
-  max_per_run: 3000 # 2026-11-12: back from the one-off 30000 kind backfill (dev, ≈ $3.5 spent)
+  max_per_run: 8000 # 2026-12-26 사용자 결정: 3000 → 8000. 채널 1.3만 곳에서 매 run 상한에 걸려 공개 영상 30일치의 52%가 판정 없이 채널 분야로 나감(최신순이라 밀린 것은 계속 밀림). 예상 월 +$1~2, 밀린 것 일회성 약 $2
   group_size: 25
   temperature: 0 # 2026-12-23 사용자 결정: 같은 요청이면 같은 라벨이 나오게. 실측(302편): 기본값이면 다시 보낼 때 27~48편 바뀜, 0이면 0편. 정확도는 같음(약 95%). 이 키는 sha-3420f36 이미지부터 읽는다 (vignal docs/ops/topic-tagging.md)
 
