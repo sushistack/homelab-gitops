@@ -1,6 +1,8 @@
 # vignal archive-feeds — 공개 피드 보관 (2026-12-25 사용자 결정: 공개 페이지에서 읽은 것은 API 데이터와 따로 5년 보관).
-# 매일 02:00 KST(00:30 수집이 끝난 뒤, 06:30 수집 전): 구독자 많은 standard 채널 2,000곳의 피드를 채널당 요청 1회로
-# 읽어(3~6초 간격, 약 2.5시간) 비공개 버킷 archive/feeds/YYYY-MM-DD.jsonl.gz 에 하루 한 파일로 쌓는다. 그날 파일이
+# 2026-12-27: 나눠 읽기 켬 — 상위 2,000곳은 매일, 나머지 추적 채널과 보관 전용 목록(archive/extra-channels.txt)은 1~30일마다
+# 차례로 하루 최대 --rotate 곳. 06:30 수집과 겹치지만 수집은 API 를 쓰고, DB 가 잠겨 있으면 기다린다.
+# 매일 02:00 KST(00:30 수집이 끝난 뒤): 구독자 많은 standard 채널 2,000곳의 피드를 채널당 요청 1회로
+# 읽어(3~6초 간격) 비공개 버킷 archive/feeds/YYYY-MM-DD.jsonl.gz 에 하루 한 파일로 쌓는다. 그날 파일이
 # 있으면 읽지 않고, 5년 지난 파일은 지운다. 수집기 DB 에는 요청 장부(quota_ledger crawl)만 쓴다 — 하루 상한과 막힌
 # 뒤 쉬는 시간을 월·목 점검과 나눈다. 막힘·상한·사이트 오류면 거기서 멈추고(읽은 데까지는 남김) ntfy crawl_archive
 # 카드 + Job 실패. 채널 수를 늘릴 때는 vignal docs/ops/crawl-switch.md "공개 피드 보관" 을 먼저 본다.
@@ -20,7 +22,7 @@ spec:
   jobTemplate:
     spec:
       backoffLimit: 0            # 실패는 결과다. 다시 읽지 않는다(막힘 신호 뒤 재시도 금지)
-      activeDeadlineSeconds: 14400
+      activeDeadlineSeconds: 28800   # 4,000채널 ≈ 5시간
       template:
         metadata:
           labels:
@@ -41,8 +43,8 @@ spec:
           containers:
             - name: vignal
               # `archive-feeds` 명령이 들어 있는 첫 main 이미지. 수집기(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
-              image: ghcr.io/sushistack/vignal@sha256:f72d9da7341b04b0a97f658f604f5d38ab6ff572c1b9d80fecca0d5e8ef7648e   # sha-25281d2 (main 2026-12-25 release #431: archive-feeds command)
-              args: ["archive-feeds", "--channels", "2000"]
+              image: ghcr.io/sushistack/vignal@sha256:4651438449a6f6519b8e44909feb5eca9a8dd11b78e5c69c3f2308428ee2bbc6   # sha-3f874ef (main 2026-12-26 release #455; same as the collector: archive-feeds --rotate, kept-only list)
+              args: ["archive-feeds", "--channels", "2000", "--rotate", "2000"]   # 2026-12-27 사용자 결정: 하루 4,000부터. 조용하면 올린다
               env:
                 - name: TZ
                   value: Asia/Seoul
