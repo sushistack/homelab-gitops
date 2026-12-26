@@ -291,3 +291,5 @@ channels:
     note: "소상공인시장진흥공단 · 공공기관 공식 채널 (2026-12-20 #440 반영 뒤 prod 화면에서 확인, 최근 제목 8~12개, claude)"
   - channel_id: UCld6Epn-M_QTqwW2le-7nZA
     note: "HD현대 · 기업 공식, 광고 영상(1550만 회 / 평소 2.4만)이 디시 글 후보에 들어옴 (2026-12-21 수동 검수, claude)"
+  - channel_id: UCaiBniKLomFVHcb5zt3lnfQ
+    note: "중소벤처기업부 · 정부 부처 공식 (2026-12-26, claude)"
