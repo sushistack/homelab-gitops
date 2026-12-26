@@ -3623,6 +3623,76 @@ channels:
   - channel_id: UC6orvCNhe1jB_OU002ujViw
     topic: web-drama
     note: "킥킥켓 · issue → web-drama, 예능 클립 모음 (2026-12-26 최근 제목 최대 15개와 영상별 분야 확인, claude)"
+  - channel_id: UCaZS_XwAu1yBMNoQDD1mR7g
+    topic: web-drama
+    note: "play 채널A · news → web-drama, 예능·상담 프로그램 다시보기 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCMv7hVTjBr0H4noHoOuqBJw
+    topic: education
+    topic_l2: education/lecture
+    note: "캐내네 스피치 · history → education/lecture, 과학·종교·북한 강연 클립 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCIn1p2ZbhOo8fyZp1S60uGg
+    topic: celeb
+    note: "백지영 Baek Z Young · fashion → celeb, 가수 본인 채널 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCWstEH0k34aMAMPb5cJ9okw
+    topic: politics
+    note: "유튜브가 낳은 의대교수였던 - 유나으리 · fitness → politics, 정치·부동산 논평 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCl-jqZgoQG_voiGO_AH2MEg
+    topic: music
+    topic_l2: music/dance
+    note: "춤추는라온(퀸즈라온) · celeb → music/dance, 댄스 챌린지 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC7eGNV3h-d4rCZe_hvtN9BQ
+    topic: travel
+    note: "Sira LIFE · science → travel, 일본 거리·맛집 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCKWnjBCdhVDedVCN8x6rQYg
+    topic: celeb
+    note: "몽식이 Mongsigi · sports → celeb, 가수 전유진 팬 채널 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCV9S0cUOWUQdh8QTJwecWMw
+    topic: news
+    note: "울산MBC · celeb → news, 지역 방송 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC85h5EUynSO2pK2Q0BEB6QQ
+    topic: politics
+    note: "스킬미디어 · news → politics, 집회·정치 논평 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCwZFBiznMA4tCBv33jomTRA
+    topic: music
+    topic_l2: music/dance
+    note: "SH Linedance 임선희 · fitness → music/dance, 라인댄스 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCD7SoPXP7bQ1nBtsT1W17tQ
+    topic: movie-review
+    note: "김치스매시 · web-drama → movie-review, 숏드라마 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCtG1xIg68ToTuwcQsosxolQ
+    topic: celeb
+    note: "동탄지기-정보마당 · fitness → celeb, 미스터트롯 출연자 소식이 다수 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCLAyZu2r6kwIaGewCY1CDJw
+    topic: music
+    topic_l2: music/dance
+    note: "박영재 댄스스포츠 · vlog → music/dance, 댄스스포츠 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCqZxCnBX4aL0ItzUW8E-kEA
+    topic: movie-review
+    note: "GoodShort_Korea · web-drama → movie-review, 숏드라마 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC0xmbsECFd6qz-RAgKZrzjg
+    topic: movie-review
+    note: "쇼쇼숏 · celeb → movie-review, 드라마 클립 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCodaGzMVl2QQCBA57hPAqFw
+    topic: sports
+    topic_l2: sports/golf
+    note: "오춘봉 · mukbang → sports/golf, 골프 라운드 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCP3ejYT3mAOh4RRLhig4Vog
+    topic: music
+    topic_l2: music/dance
+    note: "시저댄스TV · fitness → music/dance, 댄스 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCr7hX_Q9Tkie5prOqayJYjA
+    topic: music
+    note: "강유진과 강뚜기 · celeb → music, 트로트 가수 무대 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCrefF9zBP4uyV6eWWemtSFw
+    topic: music
+    topic_l2: music/dance
+    note: "안세진사교댄스 · fitness → music/dance, 사교댄스 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCH-aRTmAetjCfojT44UCeDA
+    topic: movie-review
+    note: "매일 중국 단편 드라마 · web-drama → movie-review, 숏드라마 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCf3R4KoPOILsD3-DOkScoEQ
+    topic: movie-review
+    note: "너의 목소리가 들려 · web-drama → movie-review, 숏드라마 요약 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
