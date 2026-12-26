@@ -151,7 +151,7 @@ workloads:
   vignal-archive:
     manifest: workloads/vignal/cronjob-archive.yaml
     # Daily `vignal archive-feeds` (2026-12-25). First main image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:d5c9897bc4bdb1870428c01e1392ce7748ebd9c5512d6f657456e97701e69d26   # sha-2994bd7 (main 2026-12-27 release #457: vtopic list_top)
+    image: ghcr.io/sushistack/vignal@sha256:4651438449a6f6519b8e44909feb5eca9a8dd11b78e5c69c3f2308428ee2bbc6   # sha-3f874ef (main 2026-12-26 release #455; same as the collector: archive-feeds --rotate, kept-only list)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.
