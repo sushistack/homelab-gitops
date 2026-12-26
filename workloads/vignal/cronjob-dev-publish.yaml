@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:558c33dca3e526dc078c6bee7adcc5034a88f4407b579e6988069d8ae5c58763   # sha-6aef554 (dev 2026-12-26: a subject's field counts mentions when few videos are about it, unlabeled videos by channel field)
+              image: ghcr.io/sushistack/vignal@sha256:4651438449a6f6519b8e44909feb5eca9a8dd11b78e5c69c3f2308428ee2bbc6   # sha-3f874ef (main 2026-12-26 release #455: thumbnail analysis only for videos a comparison reads; subject field votes; dev uses prod tags)
               args: ["publish-dev"]
               env:
                 - name: TZ
