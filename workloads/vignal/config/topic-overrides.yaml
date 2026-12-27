@@ -3693,6 +3693,53 @@ channels:
   - channel_id: UCf3R4KoPOILsD3-DOkScoEQ
     topic: movie-review
     note: "너의 목소리가 들려 · web-drama → movie-review, 숏드라마 요약 (2026-12-27 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCYDmx2Sfpnaxg488yBpZIGg
+    topic: celeb
+    note: "STARSHIP · game → celeb, 아이돌 소속사 공식 채널(IVE 뮤비·오디션) (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCZFglJIUsaCPRE_3yzr8zzg
+    topic: music
+    topic_l2: music/singing
+    note: "볼빨간사춘기 BOL4 · web-drama → music/singing, 가수 본인 채널(신곡·콘서트) (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UC4UnP3v-iaFaLdtKwp84Pmw
+    topic: music
+    topic_l2: music/trot
+    note: "이찬원 · web-drama → music/trot, 가수 본인 채널(콘서트·여행 예능) (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCPWLltIuHLCws1-O3B4ADtg
+    topic: celeb
+    note: "매니지먼트 숲 management SOOP Official · movie-review → celeb, 배우 소속사 공식 채널(공유·수지) (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UC-l0b4GO6iEntt-Dh_jwJqw
+    topic: tech
+    note: "하피TV HighFidelity TV · cars → tech, TV·사운드바·홈시어터 기기 분석 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCCfy_jauEe07jowzGkEqo-g
+    topic: tech
+    topic_l2: tech/tech-howto
+    note: "누나IT · pets → tech/tech-howto, 스마트폰·AI 앱 사용법 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCPR9uggZu956g8_SIcTyyJA
+    topic: education
+    topic_l2: education/language
+    note: "런던쌤 · travel → education/language, 영어 듣기·원서 학습 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCxDsmOAytp0iFvOaGMRwuNw
+    topic: anime
+    note: "빠퀴 · celeb → anime, 애니·캐릭터 비하인드(치이카와·검정고무신) (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCuffPygXAe4oPvqFMjWmjfA
+    topic: mystery
+    topic_l2: mystery/mys-ghost
+    note: "시선너머 · web-drama → mystery/mys-ghost, 괴담·무당 이야기 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCR93_qwfgePfdrJVyqYvVCg
+    topic: cooking
+    note: "술익는집 · economy → cooking, 술 만들기·전통주·와인 이야기 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCxCIsoyPUWY_A_007CqdFXQ
+    topic: politics
+    note: "최강욱TV · news → politics, 정치 라이브 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCuV_etBxr697iLA_lFByyfA
+    topic: politics
+    note: "까발려TV · news → politics, 국회·청문회 정치 영상 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCYJrfuYXNqb5XSRd22XRwGw
+    topic: mukbang
+    note: "양수빈 · vlog → mukbang, 먹방 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCdkCZUpTKqkjm1lXHeP8hnw
+    topic: outdoor
+    note: "리얼깽TV RealkkaengTV · tech → outdoor, 민물고기·보양식 잡기 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
