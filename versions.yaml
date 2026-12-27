@@ -155,7 +155,7 @@ workloads:
   vignal-directory:
     manifest: workloads/vignal/cronjob-directory.yaml
     # Daily `vignal directory` (2026-12-28). First image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:58f9ba64ca504ce15719c2732de88d125862906d69822576ebb2378d3bf8ca78   # sha-198710c (dev 2026-12-28 #495: vignal directory)
+    image: ghcr.io/sushistack/vignal@sha256:df51d6927e2a40ec968c20258548ec5cc6cda41fccbe8d72bda167a1172a7d92   # sha-630e9b5 (dev 2026-12-28 #497: read evenly, never drop for age)
   vignal-shadow:
     manifest: workloads/vignal/cronjob-shadow.yaml
     # Weekly `vignal shadow` (2026-12-14). First image that has the command; follow the prod pin once it passes this commit.

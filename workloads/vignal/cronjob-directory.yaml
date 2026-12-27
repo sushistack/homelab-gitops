@@ -1,6 +1,6 @@
 # vignal channel directory (2026-12-28, user) — daily `vignal directory`: profile numbers (no videos) of channels vignal
 # knows but does not track, so a search finds them at once (vignal docs/ops/directory.md). Reads the YouTube Data API
-# (channels.list, 50 channels a unit), refreshes rows at 25 days and drops them at 30 (YouTube API data rule).
+# (channels.list, 50 channels a unit), a fifteenth of the list a day so no row reaches 30 days (YouTube API data rule).
 # Two jobs, one database each: prod (vignal-directory) and dev (vignal-directory-dev).
 # KILL SWITCH = commit `spec.suspend: true` (PR -> merge); ArgoCD selfHeal reverts kubectl patches.
 apiVersion: batch/v1
@@ -56,7 +56,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:58f9ba64ca504ce15719c2732de88d125862906d69822576ebb2378d3bf8ca78   # sha-198710c (dev 2026-12-28 #495: vignal directory)
+              image: ghcr.io/sushistack/vignal@sha256:df51d6927e2a40ec968c20258548ec5cc6cda41fccbe8d72bda167a1172a7d92   # sha-630e9b5 (dev 2026-12-28 #497: read evenly, never drop for age)
               args: ["directory", "--units", "300"]
               env:
                 - name: TZ
@@ -65,6 +65,10 @@ spec:
                   value: /config
                 - name: TMPDIR
                   value: /tmp
+                - name: NTFY_URL   # one card when a run fails or the list gets old
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_URL } }
+                - name: NTFY_TOKEN
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_TOKEN } }
                 - name: YOUTUBE_API_KEY
                   valueFrom: { secretKeyRef: { name: vignal-secrets, key: YOUTUBE_API_KEY } }
                 - name: VIGNAL_PG_DSN
@@ -143,7 +147,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:58f9ba64ca504ce15719c2732de88d125862906d69822576ebb2378d3bf8ca78   # sha-198710c (dev 2026-12-28 #495: vignal directory)
+              image: ghcr.io/sushistack/vignal@sha256:df51d6927e2a40ec968c20258548ec5cc6cda41fccbe8d72bda167a1172a7d92   # sha-630e9b5 (dev 2026-12-28 #497: read evenly, never drop for age)
               args: ["directory", "--units", "300"]
               env:
                 - name: TZ
@@ -152,6 +156,10 @@ spec:
                   value: /config
                 - name: TMPDIR
                   value: /tmp
+                - name: NTFY_URL   # one card when a run fails or the list gets old
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_URL } }
+                - name: NTFY_TOKEN
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: NTFY_TOKEN } }
                 - name: YOUTUBE_API_KEY
                   valueFrom: { secretKeyRef: { name: vignal-secrets, key: YOUTUBE_API_KEY } }
                 - name: VIGNAL_PG_DSN
