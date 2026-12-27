@@ -142,7 +142,7 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:5b1fd83c6e9a672a67a37652a2a027140bb5dbf58ad5f53a2bd62e5ba7e4de9a   # sha-dd11ae3 (main 2026-12-28 release #498: classification on Qwen)
+    image: ghcr.io/sushistack/vignal@sha256:d66acf5d137cb83433069bd92fe6b48f0e16caa080de436920a0a12ac4a0d767   # sha-0885256 (main 2026-12-28 release #499: reads clip-channels.yaml; Qwen from #498)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
