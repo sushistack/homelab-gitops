@@ -248,12 +248,12 @@ coverage:
 # 바꾸면 GitOps ConfigMap 도 함께 동기화한다(docs/ops/scout.md).
 scout:
   disabled: false # 2026-12-08 사용자 결정: 다시 켬 — 채널을 천천히 늘리는 배치로 쓴다(하루 1회, 아래 상한). 12-07 에 끔
-  approval_mode: auto # 2026-10-25 운영자 결정으로 켬(채널 확산 가속). 끌 때는 manual. [ASSUMPTION] manual|auto. auto 는 pass+주제 후보를 승인 파일과 같은 경로로 자동 승인(docs/ops/scout.md "자동 승인 모드"). 켜기 전 점검 필수
+  approval_mode: manual # 2026-12-27 사용자 결정: 자동 발굴 멈춤(후보는 채널 수집 쪽에서 훨씬 많이 찾는다). auto → manual 이라 새 채널을 추적에 넣지 않는다. 단계를 통째로 끄지 않은(disabled: false) 이유: 설명란·추천 채널을 읽는 이 단계가 채널 화면 "서로 언급한 채널" 자료(channel_mentions, 30일)도 모은다. 12-30 확인 뒤 찾기 코드를 뺀다. 되돌리기: auto, daily_units 600, popular_categories 14개, mention_lookups 60
   auto_max_per_run: 100 # 2026-12-08 사용자 결정: 천천히 늘리기 — 하루 1회 실행이라 하루 최대 100채널 자동 승인(18,000 까지 약 4개월). 이전 150(하루 4회)
   every_hours: 24 # 2026-12-08 사용자 결정: 하루 1회. 12-07 에 876000(끔), 그 전 5
-  daily_units: 600 # 2026-12-08: 200 → 600 (인기 차트 28 + 추천 채널 조회 + 후보 점검 채널당 약 4 유닛 × 100). 프로젝트 쿼터 35,000 안의 여유에서 씀
+  daily_units: 251 # 2026-12-27: 600 → 251 = 설명란 150 + 핸들 1 + 추천 채널 100. 후보 점검에 쓸 몫이 없어 completed=false 로 남는 것이 정상
   recheck_days: 30 # [ASSUMPTION] 탈락(fail) 후보를 이 기간 안에는 다시 점검하지 않는다
-  popular_categories: ["1", "2", "10", "15", "17", "19", "20", "22", "23", "24", "25", "26", "27", "28"] # 2026-11-09 운영자: 8개 추가(자동차·음악·반려동물·스포츠·여행·일상·코미디·교육). KR 차트가 없는 카테고리는 경고 뒤 건너뜀 # [ASSUMPTION] videos.list chart=mostPopular regionCode=KR 에 넘길 videoCategoryId
+  popular_categories: [] # 2026-12-27: 인기 차트는 새 채널 찾기에만 쓰여 비움. 전: ["1", "2", "10", "15", "17", "19", "20", "22", "23", "24", "25", "26", "27", "28"]
   popular_pages: 2 # 2026-11-09: 1→2 (페이지당 1 유닛). 이전 주석: [ASSUMPTION] 카테고리당 읽을 페이지 수(페이지당 50개)
   popular_prefilter: true # [ASSUMPTION] 차트 영상 길이(같은 호출, 추가 유닛 없음)가 longform_min_seconds 이하면 그 채널을 후보로 넣지 않는다. 길이를 모르면(라이브 등) 넣는다. false 면 예전처럼 전부 점검
   # [ASSUMPTION] 인기 차트 카테고리 -> topics.yaml 슬러그. 목록에 없는 카테고리는 주제 미정(초안에서 주석 줄)
@@ -274,7 +274,7 @@ scout:
     "28": tech
   mention_per_channel: 10 # [ASSUMPTION] 그 기간 안에서도 채널당 최신 이 개수만 읽는다(뉴스 채널은 주 1천 개 이상 올려 설명란 조회가 scout 유닛 대부분을 썼다)
   mention_window_days: 7 # [ASSUMPTION] 추적 채널의 최근 영상 중 이 기간 안에 올라온 것의 설명란만 읽는다(메모리에서만 처리, 저장하지 않음)
-  mention_lookups: 60 # 2026-11-09: 30→60. 이전 주석: [ASSUMPTION] 한 번 실행에서 @핸들 -> 채널 ID 해석(channels.list forHandle)에 쓸 최대 호출 수
+  mention_lookups: 1 # 2026-12-27: 60 → 1 (모르는 @핸들 찾기. 0 은 설정 오류)
   mention_desc_calls: 150 # 2026-12-09: 설명란 읽기 호출 상한(호출당 영상 50개, 읽는 영상은 날마다 바뀜). 상한이 없을 때 이 경로가 하루 600 유닛을 다 써서 후보 점검에 도달하지 못했다(새 채널 0곳). sha-1e34f3d 이상 필요
   longform_sample: 50 # [ASSUMPTION] 롱폼 판단에 쓸 최신 영상 수. uploads 한 페이지(50)·videos.list 한 번(50 id)이라 10 과 같은 2 유닛
   longform_min_seconds: 180 # [ASSUMPTION] 이 초를 넘으면 롱폼으로 센다
