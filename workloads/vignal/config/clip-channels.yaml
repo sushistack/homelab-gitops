@@ -1,0 +1,68 @@
+# vignal 편집 채널 목록 (2026-12-28). 방송·드라마·다른 유튜브를 잘라 올리거나 남의 영상을 가져와 올리는데 영상별 분류가 놓치는 채널.
+# 이 채널의 영상은 클립으로 발행돼 잘 된 영상 기본 목록과 영상 기획의 숏폼에서 빠진다. 공식 채널이 아니므로 비교 상대·협찬 후보에는 남는다.
+# 이 저장소는 공개라 채널 이름은 적지 않는다. 최근 제목으로 확인한 것만 넣고, 직접 찍는지 애매하면 넣지 않는다. 형식은 official-channels.yaml 과 같다. 이 파일을 모르는 이전 이미지는 무시한다.
+channels:
+  - channel_id: UCs7jRCXsyapBugInGuYGn_A
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UC_UuMa-c-HmCSeMOx33cjCg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCKai3URoZ3kKGXSLGKHWIfA
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UC0_xOpSkhVUS5AYqrfVOpgw
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCvqNTkUoLmFjtkol2pnW84A
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCUF8HIo-Ver4h_uxIzKqlMQ
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UC7vmKNsDOTCfOYzRyiLJvdA
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCY1jAq_0NezcRKgi_hvUA5w
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCXgKSIKC_NuEZ3PeLdPsWBg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCHUZGGSQBbjdHGP24-9IMGg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCVBch0ZYeoO6nfhpJygr-tQ
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCCUg3LqRMPE4xbiMuity7XA
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCG4fRpHwvN6R4VqKr-L_ofw
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCTiYBrbiWMfO7nIdlkorebg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCkiW-oKaN1LGXdmT9uvKQHQ
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCgWZcs5XtgM_slmaf8-z0Vg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCt6OtRibxfjl8QsBb2FHHiA
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UC0PnLd8qJkzoi4c56n0YhPg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCZcd0rytrGvY2ZFyKcTS_YA
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCSzQSo5euIJ-_3rRtXQcDHw
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCP4ldC8HuKbdznYzLtLQH_w
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCECWCqN5O6PXCBND5eS35Aw
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCNr9gHQISm787yjfVtkbeBQ
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCDq8DReBjIVxkzPaWReSzkw
+    note: "일반인·해외 영상 모음 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCo76LFRqimsZ6LjSlt8ALSQ
+    note: "일반인·해외 영상 모음 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCPRXUSEdx6w5IXC2kGwdDmw
+    note: "일반인·해외 영상 모음 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCrfbDXYrmjnQy_3yxrdIqBg
+    note: "일반인·해외 영상 모음 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCoK2RcjrO3ykmqTK-tOJBVw
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCQ4UlSwfi-n5TdltVfsJc5A
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCNvjW4UzpYxtSR_V_7eGCeA
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCrmgOl2-SuUBzqZisiC3pGg
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UC6orvCNhe1jB_OU002ujViw
+    note: "방송·드라마·연예인 영상 편집 (2026-12-28 최근 제목 검수, claude)"
