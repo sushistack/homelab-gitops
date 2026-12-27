@@ -1571,8 +1571,8 @@ channels:
     topic_l2: sports/football
     note: "킥서비스 · web-drama -> sports/football, 축구 유니폼·선수 영상 (2026-11-15 수동 검수, claude)"
   - channel_id: UCrBpV_pG2kyMMEHCMTNzjAQ
-    topic: economy
-    note: "리뷰엉이: Owl's Review · movie-review -> economy, 기업·산업 해설 (2026-11-15 수동 검수, claude)"
+    topic: science
+    note: "리뷰엉이: Owl's Review · economy -> science, 최근 영상이 과학·사건 해설(슈퍼엘니뇨·황우석·뇌과학·비만약·탄저균) (2026-12-27 재확인, claude). 전에는 movie-review -> economy (2026-11-15)"
   - channel_id: UCpCDVbUD-3-A_SIfHuGNdFA
     topic: web-drama
     note: "예상치 못한 필름 · movie-review -> web-drama, 직장 스케치 코미디 (2026-11-15 수동 검수, claude)"
