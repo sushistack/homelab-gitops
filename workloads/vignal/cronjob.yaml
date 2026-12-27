@@ -86,6 +86,8 @@ spec:
                   value: /tmp
                 - name: VIGNAL_PG_DSN   # 2026-11-24: collector writes each batch into the public read Postgres
                   valueFrom: { secretKeyRef: { name: vignal-pg, key: VIGNAL_PG_DSN } }
+                - name: VIGNAL_PUSH_TOKEN   # upload-notice receiver (push.mode in collector.yaml); without it the run only logs a warning
+                  valueFrom: { secretKeyRef: { name: vignal-push, key: VIGNAL_PUSH_TOKEN, optional: true } }
               envFrom:
                 - secretRef:
                     name: vignal-secrets
