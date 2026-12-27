@@ -318,6 +318,13 @@ llm:
   model: gemini-3.1-flash-lite # D-42: 분류 작업이라 경량 모델. 2026-10-26 100장×3회에서 2.5 Flash-Lite 는 응답 ~43% 파싱 실패, 3.1 Flash-Lite 는 100% 파싱
   thinking_level: minimal # 비우면 thinkingConfig 를 보내지 않는다. Gemini 3 계열은 끌 수 없어 지원 최저값을 적는다
   monthly_budget_usd: 60 # 2026-12-08 사용자 결정: 30 → 60. 실측 12-01~12-07 주 $2.77(4,997채널, 월 약 $12) → 18,000채널이면 월 약 $43 + 새 채널 일회성
+  # 2026-12-28 사용자 결정: 분류·태깅을 모두 Qwen 으로 (Gemini 3.1 Flash-Lite 는 2027-05-07 종료). 되돌리기 = stages 를 [] 로.
+  # 시험 결과와 규칙: vignal docs/ops/qwen-prep.md. env DASHSCOPE_API_KEY·QWEN_BASE_URL 이 없으면 Gemini 로 돈다
+  qwen:
+    model: qwen3.7-flash
+    input_usd_per_million: 0.03
+    output_usd_per_million: 0.13
+    stages: [theme, observe_tags, tag, subject_burst, vtopic]
   batch:
     max_items: 100 # 작업 1건당 요청 수 (본문은 20MB 미만으로도 제한)
     jobs_per_run: 25 # 2026-10-29 운영자(vignal Story 30.5): run 당 Batch 작업 상한. 2500 ÷ max_items 100
@@ -365,7 +372,7 @@ video_themes:
 # 품질 확인 100장×3회(docs/ops/observe-tags.md)를 본 뒤에만 켠다.
 observe_tags:
   enabled: true # 2026-12-08 사용자 결정: prod 를 dev 와 같게 (policy observe_tags 도 allowed)
-  max_per_run: 500 # 2026-12-08: 50→500, 처음 밀린 분량을 며칠 안에 채우려고. dev 실측 50건 ≈ 입력 8만·출력 8천 토큰(약 $0.03). 밀린 분량이 끝나면 새 영상만큼만 돈다
+  max_per_run: 12000 # 2026-12-28: 500→12000 잠시만. Qwen 으로 옮기며 30일치 썸네일(약 3만 개, 약 $1.3)을 다시 읽는다. 3회쯤 돌고 끝나면 500 으로 되돌린다. 2026-12-08: 50→500, 처음 밀린 분량을 며칠 안에 채우려고. dev 실측 50건 ≈ 입력 8만·출력 8천 토큰(약 $0.03). 밀린 분량이 끝나면 새 영상만큼만 돈다
 
 # 평소보다 잘된 영상의 기준 (FR-85/86). 28.2 가 실측 분포로 이 값을 문서화한다.
 highlights:

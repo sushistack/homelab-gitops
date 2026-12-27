@@ -16,6 +16,7 @@ resources:
   - sealedsecret-ghcr.yaml   # ghcr-sushistack: pull cred for the PRIVATE collector image (re-sealed for ns vignal)
   - lazy.yaml                # 2026-12-07: `vignal lazy` Deployment + Service + cert + IngressRoute (on-request channel look-up for the web Worker)
   - sealedsecret-push.yaml   # vignal-push: bearer token for the upload-notice receiver (VIGNAL_PUSH_TOKEN)
+  - sealedsecret-qwen.yaml   # vignal-qwen (2026-12-28): Qwen API key + endpoint for classification (DASHSCOPE_API_KEY, QWEN_BASE_URL)
   - sealedsecret-lazy.yaml   # vignal-lazy: the bearer token the Worker sends (VIGNAL_LAZY_TOKEN)
 # NOT included on purpose: seal.sh / secrets.env.example (operator tooling; secrets.env is git-ignored).
 # The batch collector has no public inbound (vignal AD-1). The one exception is lazy.yaml (2026-12-07, user decision).

@@ -65,7 +65,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:d5c9897bc4bdb1870428c01e1392ce7748ebd9c5512d6f657456e97701e69d26   # sha-2994bd7 (main 2026-12-27 release #457: vtopic list_top)
+              image: ghcr.io/sushistack/vignal@sha256:5b1fd83c6e9a672a67a37652a2a027140bb5dbf58ad5f53a2bd62e5ba7e4de9a   # sha-dd11ae3 (main 2026-12-28 release #498: classification on Qwen)
               args: ["run"]
               env:
                 - name: TZ
@@ -88,6 +88,10 @@ spec:
                   valueFrom: { secretKeyRef: { name: vignal-pg, key: VIGNAL_PG_DSN } }
                 - name: VIGNAL_PUSH_TOKEN   # upload-notice receiver (push.mode in collector.yaml); without it the run only logs a warning
                   valueFrom: { secretKeyRef: { name: vignal-push, key: VIGNAL_PUSH_TOKEN, optional: true } }
+                - name: DASHSCOPE_API_KEY   # 2026-12-28: classification on Qwen (llm.qwen in collector.yaml); either one missing = Gemini
+                  valueFrom: { secretKeyRef: { name: vignal-qwen, key: DASHSCOPE_API_KEY, optional: true } }
+                - name: QWEN_BASE_URL
+                  valueFrom: { secretKeyRef: { name: vignal-qwen, key: QWEN_BASE_URL, optional: true } }
               envFrom:
                 - secretRef:
                     name: vignal-secrets
