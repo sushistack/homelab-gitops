@@ -1,0 +1,91 @@
+# vignal channel directory (2026-12-28, user) — daily `vignal directory`: profile numbers (no videos) of channels vignal
+# knows but does not track, so a search finds them at once (vignal docs/ops/directory.md). Reads the YouTube Data API
+# (channels.list, 50 channels a unit), refreshes rows at 25 days and drops them at 30 (YouTube API data rule).
+# DEV database only for now; prod gets its table and this job with the release.
+# KILL SWITCH = commit `spec.suspend: true` (PR -> merge); ArgoCD selfHeal reverts kubectl patches.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: vignal-directory
+spec:
+  schedule: "40 14 * * *"   # between the 12:30 and 18:30 collector runs
+  timeZone: Asia/Seoul
+  concurrencyPolicy: Forbid
+  suspend: false
+  startingDeadlineSeconds: 3600
+  successfulJobsHistoryLimit: 2
+  failedJobsHistoryLimit: 2
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 3600
+      template:
+        metadata:
+          labels:
+            app.kubernetes.io/name: vignal
+            app.kubernetes.io/component: directory
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          imagePullSecrets:
+            - name: ghcr-sushistack
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 65532
+            runAsGroup: 65532
+            seccompProfile:
+              type: RuntimeDefault
+          initContainers:
+            - name: pg-tunnel
+              image: cloudflare/cloudflared:2026.11.2@sha256:55c7e3e8d89d5e8d20b75a82f3602cbf98e06db406e73e282073cfdc5a9a3af6
+              restartPolicy: Always
+              args: ["access", "tcp", "--hostname", "pg.vignal.kr", "--url", "127.0.0.1:5432"]
+              env:
+                - name: TUNNEL_SERVICE_TOKEN_ID
+                  valueFrom: { secretKeyRef: { name: vignal-pg, key: TUNNEL_SERVICE_TOKEN_ID } }
+                - name: TUNNEL_SERVICE_TOKEN_SECRET
+                  valueFrom: { secretKeyRef: { name: vignal-pg, key: TUNNEL_SERVICE_TOKEN_SECRET } }
+              # No startupProbe (cloudflared listens on loopback): the command retries its connection for 30 s.
+              resources:
+                requests: { cpu: 10m, memory: 32Mi }
+                limits: { memory: 128Mi }
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop: ["ALL"]
+          containers:
+            - name: vignal
+              image: ghcr.io/sushistack/vignal@sha256:58f9ba64ca504ce15719c2732de88d125862906d69822576ebb2378d3bf8ca78   # sha-198710c (dev 2026-12-28 #495: vignal directory)
+              args: ["directory", "--units", "300"]
+              env:
+                - name: TZ
+                  value: Asia/Seoul
+                - name: VIGNAL_CONFIG_DIR
+                  value: /config
+                - name: TMPDIR
+                  value: /tmp
+                - name: YOUTUBE_API_KEY
+                  valueFrom: { secretKeyRef: { name: vignal-secrets, key: YOUTUBE_API_KEY } }
+                - name: VIGNAL_PG_DSN
+                  valueFrom: { secretKeyRef: { name: vignal-pg, key: VIGNAL_PG_DSN_DEV } }
+              resources:
+                requests: { cpu: 10m, memory: 32Mi }
+                limits: { memory: 256Mi }
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop: ["ALL"]
+              volumeMounts:
+                - name: config
+                  mountPath: /config
+                  readOnly: true
+                - name: tmp
+                  mountPath: /tmp
+          volumes:
+            - name: config
+              configMap:
+                name: vignal-config
+            - name: tmp
+              emptyDir: {}
