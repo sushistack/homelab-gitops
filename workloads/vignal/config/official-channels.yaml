@@ -295,3 +295,11 @@ channels:
     note: "중소벤처기업부 · 정부 부처 공식 (2026-12-26, claude)"
   - channel_id: UCtftOV8ehYjzkIYwlok-exw
     note: "식품의약품안전처 · 정부 부처 공식 (2026-12-28, claude)"
+  - channel_id: UCMBjm3vFTyK5VWYbx0K51YQ
+    note: "뉴스1해피펫 · 언론사 채널 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCS8gDzKEBFOaBpVCpbxOcpQ
+    note: "NH농협생명 · 기업 공식 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCqRZYiC0-5eKr9eXpavOH1Q
+    note: "EBN 산업경제 · 언론사 채널 (2026-12-28 최근 제목 검수, claude)"
+  - channel_id: UCo6HhzSfiIO_4BKGQ4_BY0g
+    note: "도깨비의세계 · 게임 공식 (2026-12-28 최근 제목 검수, claude)"
