@@ -2441,6 +2441,9 @@ untrack:
   - channel_id: UCeFqQ3MPK7koTo5DYPzq8GQ
     reason: not_korean_content
     note: "LoveWhirl Drama · 영어 드라마 요약"
+  - channel_id: UCX1ufnWuZ45jZeoJZQIUlFg
+    reason: not_korean_content
+    note: "nacoco music · 일본 기타 채널 (2026-12-28, claude)"
   - channel_id: UCGmX41-rmLWMfhgkeidhYDQ
     reason: not_korean_content
     note: "J.P.N.P · 영어 찬양곡"

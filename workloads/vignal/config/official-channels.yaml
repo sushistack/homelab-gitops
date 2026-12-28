@@ -293,3 +293,5 @@ channels:
     note: "HD현대 · 기업 공식, 광고 영상(1550만 회 / 평소 2.4만)이 디시 글 후보에 들어옴 (2026-12-21 수동 검수, claude)"
   - channel_id: UCaiBniKLomFVHcb5zt3lnfQ
     note: "중소벤처기업부 · 정부 부처 공식 (2026-12-26, claude)"
+  - channel_id: UCtftOV8ehYjzkIYwlok-exw
+    note: "식품의약품안전처 · 정부 부처 공식 (2026-12-28, claude)"
