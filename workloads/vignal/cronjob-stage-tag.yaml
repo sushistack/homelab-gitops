@@ -40,7 +40,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:d66acf5d137cb83433069bd92fe6b48f0e16caa080de436920a0a12ac4a0d767   # sha-0885256 (main 2026-12-28 release #499: reads clip-channels.yaml; Qwen from #498)
+              image: ghcr.io/sushistack/vignal@sha256:fc186b9eccde6ceae8b6d2ededdbdcf48ed37a5a3bd8a2cdb05dc43a72dd26aa   # sha-3820b07 (main 2026-12-28 release #524: channel rev split by format, long/shorts)
               args: ["run", "--stage", "tag"]
               env:
                 - name: TZ
