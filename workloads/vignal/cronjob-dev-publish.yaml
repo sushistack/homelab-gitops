@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:3baefc24a7be6edbb9f1e243b201bb3fd56900e8bdec8306f6cc3ac74c92ce35   # sha-f21df1d (dev 2026-12-28: thumbnail comparisons read one model's tags)
+              image: ghcr.io/sushistack/vignal@sha256:433b05080d395ed32a39d6a8c67846950f849d4e223f6ed3d74fcead196660ba   # sha-ec97624 (dev 2026-12-28: one model's tags, yesterday's state no longer overwrites newer prod tags)
               args: ["publish-dev"]
               env:
                 - name: TZ
