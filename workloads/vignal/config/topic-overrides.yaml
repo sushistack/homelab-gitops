@@ -3740,6 +3740,150 @@ channels:
   - channel_id: UCdkCZUpTKqkjm1lXHeP8hnw
     topic: outdoor
     note: "리얼깽TV RealkkaengTV · tech → outdoor, 민물고기·보양식 잡기 (2026-12-27 사용자 제보 뒤 영상이 적은 큰 채널 점검, 최근 제목 확인, claude)"
+  - channel_id: UCcOYEm78CpaZQvPE6LtoSeA
+    topic: web-drama
+    note: "SBS · pets → web-drama, 예능·드라마 방송 클립, 반려동물 아님 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCJ7LVh8ryq80sgZ4ufbXK-w
+    topic: news
+    note: "복지마블TV [Welfare Marble] · movie-review → news, 복지·정책 정보 (차살말과 같은 기준) (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC0E8F4w1ANCuHCS-a4SYS4g
+    topic: history
+    note: "설민석 Seol Min Seok · movie-review → history, 한국사 이야기 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC0dL5a0hU51bqQT4BCglHcQ
+    topic: mystery
+    topic_l2: mystery/mys-ghost
+    note: "썰챗 - 영상툰 · anime → mystery/mys-ghost, 이해하면 무서운 이야기 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCA-x_p2coOIWWdDf80DQ8sA
+    topic: music
+    note: "한본어 하는 고양이 · pets → music, 일본 노래 가사·발음 번역 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCIYOI59PWwwOtsXmTnLOp_w
+    topic: music
+    topic_l2: music/music-etc
+    note: "ASIA ARTIST AWARDS 스타뉴스 · news → music/music-etc, 가요 시상식 무대 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UClQ0qPykWZs1FWPVFRwVE4A
+    topic: celeb
+    note: "울지마트로트 · music → celeb, 연예인·유명인 패션 가격 이야기 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCj515KkJRYCIUbenzrbuXgw
+    topic: mukbang
+    note: "현주엽의 푸드코트 · fashion → mukbang, 먹방·맛집 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC0uJTXwMPGcQUj0YowS3puQ
+    topic: vlog
+    note: "소정아리 · celeb → vlog, 일상·브이로그 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCtftOV8ehYjzkIYwlok-exw
+    topic: fitness
+    topic_l2: fitness/health-info
+    note: "식품의약품안전처 · tech → fitness/health-info, 식품·의약품 안전 정보 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCxPcb3p7xndgnYBvZW_lcmg
+    topic: tech
+    topic_l2: tech/tech-howto
+    note: "홍아린 AI · self-dev → tech/tech-howto, AI 도구 사용법 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCleuNmUhU5NWQ-yyVtb-Nxg
+    topic: education
+    topic_l2: education/parenting-study
+    note: "지식 오예스 · real-estate → education/parenting-study, 자녀 교육·부모 말 습관 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCdp6cBoQXV_XWMDf4amCC8Q
+    topic: movie-review
+    note: "마블링 · science → movie-review, 마블 영화 이야기 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCNiGLVvvWa2P6N-9v8msw-Q
+    topic: outdoor
+    note: "낚시필드채널 fishing channel · sports → outdoor, 낚시 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCTGn0EVlTY8XYecx6oO5zpg
+    topic: politics
+    note: "Lemon Sisa | 레몬시사 · news → politics, 정치 해설 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCY4FGn0d7ltiW6GDypGnaMA
+    topic: economy
+    note: "코믹스 경제 · issue → economy, 경제·산업 이야기 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCjCD__dQJwVFsyy7c0197Gg
+    topic: sports
+    topic_l2: sports/golf
+    note: "용자골프 · outdoor → sports/golf, 골프 레슨 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC2PkTxLgCiFJK_AGPx8f8eA
+    topic: music
+    topic_l2: music/dance
+    note: "콜댄영상 · vlog → music/dance, 콜라텍 사교댄스 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC1UfpF5ir4oGfbxsZuE53zw
+    topic: music
+    topic_l2: music/trot
+    note: "강정숙 초아강 한강 엔터테인먼트TV · celeb → music/trot, 트로트 노래 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCdrvA5hCPGfc59fnLeG6WDg
+    topic: celeb
+    note: "송가인 · issue → celeb, 트로트 가수 소식 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC1D-pmkzd6dW4rjgKAP94TQ
+    topic: movie-review
+    note: "봄날 숏극장 · web-drama → movie-review, 숏드라마 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC9WmLgHCW-PeWxlulmBI5Vw
+    topic: music
+    topic_l2: music/trot
+    note: "조선풍류객 · mystery → music/trot, 트로트 노래 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCz5TsUmSzpTEaI9xbWDmzSA
+    topic: movie-review
+    note: "단편드라마 극장 · web-drama → movie-review, 숏드라마 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCw_ZJ6sStipGKIGEVzaVY0g
+    topic: vlog
+    topic_l2: vlog/vlog-etc
+    note: "된장언니 · outdoor → vlog/vlog-etc, 시장·반려견 일상 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCMRMANmO3mbZvGp4Dd9Sa7A
+    topic: movie-review
+    note: "캔디 숏드라마 · web-drama → movie-review, 숏드라마 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCS9Hk665uj6anEose2quMdw
+    topic: news
+    note: "천안시 · Cheonan · sports → news, 시청 소식 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UChejD8H36lbJSFc7m5oPNWQ
+    topic: movie-review
+    note: "사랑극장 쇼트TV · web-drama → movie-review, 숏드라마 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCXW-p71NbtJxXwANrRd1MGg
+    topic: fashion
+    note: "도도한 황사장 · vlog → fashion, 옷 판매 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC-PL55ZZotftu9dxYKzX0-w
+    topic: game
+    topic_l2: game/moba
+    note: "겜작 · music → game/moba, 롤 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCURPCQsZEryV0DlveWgM6wA
+    topic: politics
+    note: "청년촛불 · beauty-life → politics, 집회·시국 영상 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC3FSvWPQjnwKct5CDVzMGNA
+    topic: movie-review
+    note: "LUMI 드라마 · web-drama → movie-review, 숏드라마 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCMZ5CbZ4OhBuWEBy8RnyRyg
+    topic: music
+    topic_l2: music/dance
+    note: "김숙연 제주 쉘위 라인댄스 · fitness → music/dance, 라인댄스 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCyL8cB2ePCH72aSNNZCAvbQ
+    topic: economy
+    topic_l2: economy/ec-crypto
+    note: "민수네 거래소 사용법 · tech → economy/ec-crypto, 코인 거래소 사용법 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCfI3DOCx3bgxnZbwOrxu7DA
+    topic: politics
+    note: "호밀밭의 우원재 · news → politics, 정치인 해설 채널 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC1Vx63SINUqLuEKdH2uKqtw
+    topic: travel
+    note: "노홍철 · cars → travel, 해외여행 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCR1FcgQRu2fO70ZjzgmfzBw
+    topic: anime
+    note: "배꼽도둑 배춘용 · cars → anime, 만화 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCo1-HHsKhyK_LO4qqbmPkaQ
+    topic: economy
+    note: "정보의 신 · mukbang → economy, 기업·브랜드 경영 이야기 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCPv_FeQDOXx1gpNM9ZGUqsg
+    topic: education
+    note: "yearim TV · tech → education, 유아 동요·동화 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC6xRDwYtCdTF3E3FRTS8iXQ
+    topic: education
+    topic_l2: education/lecture
+    note: "지식스쿨 · news → education/lecture, 지리·세계 상식 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC9W57ylcrYHpgdsiuJO3PEQ
+    topic: fitness
+    topic_l2: fitness/health-info
+    note: "딱1분 · vlog → fitness/health-info, 혈당·심장 등 건강 정보 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCah-d4pYWd5UT6xFbUZgFtg
+    topic: web-drama
+    note: "스튜디오 훜 : STUDIO HOOK · politics → web-drama, 웹예능 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCQBAzpjuiBkCpAz9Aobew5g
+    topic: living
+    note: "블루베리 레드향솔림 농원 · fitness → living, 화목난로 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UC5R4VhnTNZvPRG1c5FEWlPw
+    topic: education
+    note: "설쌤TV · movie-review → education, 어린이 학습 만화 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
