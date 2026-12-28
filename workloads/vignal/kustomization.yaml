@@ -38,6 +38,7 @@ configMapGenerator:
       - config/topic-overrides.yaml   # 2026-11-13: hand-checked channel/video topics (source of truth lives only here, like approvals.yaml); images before sha-a486457 ignore it
       - config/official-channels.yaml   # 2026-11-15: official channels the name rule misses (left out of creator peers and sponsor candidates); images before this one ignore it
       - config/clip-channels.yaml   # 2026-12-28: channels that re-cut or repost other videos (left out of the makers' lists); images before the one that reads it ignore it
+      - config/second-topics.yaml   # 2026-12-29: hand-checked second field of a channel; images before the one that reads it ignore it
 generatorOptions:
   disableNameSuffixHash: true
 

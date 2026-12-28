@@ -3884,6 +3884,486 @@ channels:
   - channel_id: UC5R4VhnTNZvPRG1c5FEWlPw
     topic: education
     note: "설쌤TV · movie-review → education, 어린이 학습 만화 (2026-12-28 주간 분야 점검, 최근 제목 확인, claude)"
+  - channel_id: UCxfko2YOD6DODYRGzeOPhIQ
+    topic: economy
+    note: "머니인사이드 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC0SVqB_1E2Kgh3cx3Y8xtfA
+    topic: anime
+    note: "헬로카봇 - hello carbot official · cars → anime (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCYgUhR7EGKauFXgJS0pckGg
+    topic: web-drama
+    note: "와썹맨-Wassup Man · cars → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCYeeEwH_s9yD9HQe4e2JuBw
+    topic: music
+    note: "TVCHOSUN JOY · news → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCa2oXLnaegXJC33vLiX545g
+    topic: vlog
+    note: "김강우 KIMKANGWOO · movie-review → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCbbC0FaznmgJDuehIuQvYMA
+    topic: vlog
+    note: "뚜아뚜지TV · mukbang → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCBMBPRnwRgl3aJZDEpTu65Q
+    topic: issue
+    note: "장사의 신 · news → issue (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCIUni4ScRp4mqPXsxy62L5w
+    topic: economy
+    note: "언더스탠딩 : 세상의 모든 지식 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCWhiqHa4dVohOTSUQwK-l2g
+    topic: web-drama
+    note: "빨간내복야코 · mukbang → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCp94pzrtA5wPyZazbDq0CXA
+    topic: science
+    note: "긱블 Geekble · cars → science (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCbOIEn95Rvnk97KRtSFqvbQ
+    topic: economy
+    note: "웅달 책방 · real-estate → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCcc8hGY5L6S874k6o_J1v7w
+    topic: music
+    note: "고고씽 GOGOSING · politics → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC-75---6clEI74Ra6DZNYbw
+    topic: music
+    note: "유후의 피아노래 · issue → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCWskYkV4c4S9D__rsfOl2JA
+    topic: economy
+    note: "한경 글로벌마켓 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCfVWxOKzPwSZkEcxXmrH6yw
+    topic: celeb
+    note: "A급 장영란 · cooking → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC2wEx1iKCgXNliHYNDxIh2A
+    topic: web-drama
+    note: "빼밀리 · news → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCLqX6D0cDWGqMWToI4MZGDQ
+    topic: living
+    note: "원룸만들기 · vlog → living (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCz4CFx4eeELZNReE_Wyit4g
+    topic: real-estate
+    note: "행크TV · economy → real-estate (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCmoUsPP4mD9-PPdRmeUI05A
+    topic: education
+    note: "Aran TV · tech → education (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC2E-9AQ-kwOFlvvXLfY6V8Q
+    topic: vlog
+    note: "홍현희 제이쓴의 홍쓴TV · cars → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCZ1wYQHk1yVle18u8FA8AvA
+    topic: vlog
+    note: "배말랭 · cars → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCIs6AoWiNrN3P7fQqsxNncA
+    topic: self-dev
+    note: "최홍철 · cars → self-dev (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC7w2A4wJRVhini8DENeSXXw
+    topic: vlog
+    note: "남해동광호선장 박형일 · celeb → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCmbdw0aYjk7mVAip9RZ2Tzw
+    topic: politics
+    note: "위대한 이슈 · issue → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCpcD2T7V2TTzaT4ZMQEOm1w
+    topic: web-drama
+    note: "웃다가! · tech → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UChbtqXACn1iHDN7m_oZ5HgA
+    topic: web-drama
+    note: "B급스튜디오 · news → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCSLrpBAzr-ROVGHQ5EmxnUg
+    topic: tech
+    note: "코딩애플 · education → tech (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCDfZSAhIHRenIBCQt_AQ-Rg
+    topic: politics
+    note: "이영돈TV · tech → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC2IIBYSTMSvJaK2UJzCC06g
+    topic: cooking
+    note: "공격수셰프 Striker chef · web-drama → cooking (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCu-1ENoajw23ec9ItPw0WcA
+    topic: politics
+    note: "인싸it · tech → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCQyxOz9CAWelhRbXYdKaWqA
+    topic: celeb
+    note: "스타뉴스 STARPLUS · news → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCc6sEta0lPmVJ3TFIw8s-wA
+    topic: issue
+    note: "현장포착 핫이슈 · politics → issue (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCk0_b4YlVwHMUJofZTSb3ww
+    topic: education
+    note: "영어독립 · self-dev → education (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCsuOO7Qws7gtknOW8H0q9hw
+    topic: politics
+    note: "60인사이트 · movie-review → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC4HJ-Z-ddHOc3CMoiVnZXfQ
+    topic: politics
+    note: "조한범TV · economy → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCWV2Uy79TOpB1bk8hnq1nGw
+    topic: tech
+    note: "월텍남 - 월스트리트 테크남 · economy → tech (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCQN8kxyq6a_z0-49pG8g09w
+    topic: beauty-life
+    note: "장수의 비밀 · fitness → beauty-life (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCn_xouXYolNtAlaAJvySoPg
+    topic: music
+    note: "찬또러브 · web-drama → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC4i-B6xzR70bAWlEbOVt7QA
+    topic: history
+    note: "기묘한 교양이 · education → history (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC3rh49w_BDPMuvUNOJJDZxg
+    topic: vlog
+    note: "김알파카 썩은 인생 · fitness → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCEV9-3sqX_Foy6CCemQHveg
+    topic: economy
+    note: "이투데이TV · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCmcSbRX1q3c0XDeI9HeXfFw
+    topic: economy
+    note: "CBS 경제연구실 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCK1s-Tktj8knN__JuObrHyQ
+    topic: web-drama
+    note: "오레오 사냥꾼과 오폐수들 · living → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC1AbNPOrkzCxtiPP4v712Vg
+    topic: mukbang
+    note: "승빠 · game → mukbang (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCzc9NNZHsjgGTpkfWdZ7mgA
+    topic: living
+    note: "해피 라이프 · cooking → living (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCvFqejfxHH-p5_qDzCrUbpA
+    topic: history
+    note: "아트인문학 · self-dev → history (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCtXocyhqRnJdUU9eKSMiXxQ
+    topic: pets
+    note: "귀농이 cute farmer · vlog → pets (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCH9TEq76pujGPUquE_thwLQ
+    topic: celeb
+    note: "빨간이슈 RedIssue · issue → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCly2mHGHktbgG2QpvudXDzQ
+    topic: fashion
+    note: "GinaJung 지나정 · fitness → fashion (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCjmkt3e6vVHygqBBh43eq0A
+    topic: web-drama
+    note: "짤공감 · cooking → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCHHJfl8eF20y2y3SmkS3MEg
+    topic: cooking
+    note: "맛있다 그리드 · mukbang → cooking (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCDMvEcwLM7Vth4h-lWFurAQ
+    topic: news
+    note: "아주ABC · economy → news (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCVTdK_EozBDQ7ICMPJdbpzQ
+    topic: economy
+    note: "국세청 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCb2wZpcjci_WoSwFkTL9fxw
+    topic: economy
+    note: "지식한끗 · real-estate → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCicqK3Kaq9bJONz76NofZRQ
+    topic: politics
+    note: "변기클리닉 · fitness → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCAA_OMo9r0b-iUs3VrPuwPw
+    topic: web-drama
+    note: "예능한바퀴 · history → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCPe8r7OGO9HhCxzq8HnEMLg
+    topic: living
+    note: "건강이좋다 · cooking → living (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCj3a6oCN0YKCg8dNYHfQysQ
+    topic: cooking
+    note: "카리의 일상💞웰빙 라이프 · vlog → cooking (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCiWnCbb9k3ZbirIIbwncjrw
+    topic: issue
+    note: "지릿지릿 · sports → issue (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCLDLy1NhwAceDL-UX50I9Cw
+    topic: self-dev
+    note: "건심선생 · fitness → self-dev (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCD8iGKJV1wGBgrvMsulayOw
+    topic: living
+    note: "잘사는 재미 · beauty-life → living (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCX7BO9TGCu8yql-4f0-RPOw
+    topic: politics
+    note: "이슈알림봇 · issue → politics (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCgh_AmbO5BiXvRcOL_ZAiOA
+    topic: self-dev
+    note: "1일1교양 · education → self-dev (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCh_YxYAPCqMEncYkVlqqCrA
+    topic: celeb
+    note: "헉이슈 · issue → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCgM2LlBDkKYhDUAkJeMGjwA
+    topic: web-drama
+    note: "연기만냥 · economy → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCuTMqcP_waXNHXS6bxanTYQ
+    topic: web-drama
+    note: "숏밍아웃 · news → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC4oe-OVZ2Ho-03yrMkrXomQ
+    topic: game
+    note: "김로나 · mukbang → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC_oIz7_AHOXaRSaWQcpqNAA
+    topic: real-estate
+    note: "재테크 신선배, 부룡TV · economy → real-estate (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCCLDxT2cEfnmNfi5Oy77skA
+    topic: sports
+    note: "[투어프로]윤영호 · music → sports (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCc4OjoRnYstTi9PXMIZOnCg
+    topic: travel
+    note: "안근투어 [AnGeun TOUR] · music → travel (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC-nDmsKIIJ0UUO23c3QEhWQ
+    topic: issue
+    note: "재미슈퍼 · cars → issue (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCB5Bu2cxdzO_uK5GIYNIahQ
+    topic: issue
+    note: "철리버 IRON RIVER · news → issue (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCITOHduLjAAavIr8tVmr-wg
+    topic: pets
+    note: "청송이네 앵천사(blue bird 🐦🐦)수pm8시 · vlog → pets (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCmTSPV37cO8PKo1Vg8KGIuw
+    topic: economy
+    note: "경제상담소 · tech → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCd6g8R2QWwiCTU7rYRHjblw
+    topic: news
+    note: "JCN울산중앙방송 공식채널 · travel → news (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCGzH9GPNhe3xL7kxP5GeahQ
+    topic: tech
+    note: "AI수익화초월차선, AI상상력대장 · self-dev → tech (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCbyIkgmfjb8Fwjp6SX9dGEg
+    topic: vlog
+    note: "야미일상노트 · travel → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCpJAlSrzXw5RMA9SogVj8PQ
+    topic: history
+    note: "오늘의시각 · news → history (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCZL4evQI84QBt5pjrsSFm3g
+    topic: cars
+    note: "휘투어스 노트 (hwi2us note) · music → cars (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCxPClUl0bh7BgJajD5k483g
+    topic: web-drama
+    note: "우리 사이엔 편지가 있다 · news → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCHlFllT9yhLACsGPcMaqQPQ
+    topic: web-drama
+    note: "이러쿵 저러쿵 예능 · movie-review → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCh2r2uIuiAreVV9Nfr_JhVA
+    topic: economy
+    note: "근본의사 김동욱 · fitness → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCCCYKnRB6yP3XNkUDwRtnWQ
+    topic: science
+    note: "틈새지식 · self-dev → science (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC5djM-JKQQLvVi-oiBRzUlA
+    topic: economy
+    note: "News Issue · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCbl1MI8Dowtn7qEZTudlh8Q
+    topic: sports
+    note: "하이망탱 · fitness → sports (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCKa490GhWcI_cc5z5ltdWug
+    topic: game
+    note: "삐약이의다른그림찾기 · music → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCB9jJFGtcDm6722VfZW2J0Q
+    topic: fitness
+    note: "키키홈트 · living → fitness (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCCskOmXHWJZSsGN1uz6eDfQ
+    topic: economy
+    note: "경제를 알리자 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCbBj-zjcJqUD8j6wpa4L8fQ
+    topic: music
+    note: "효르 HYOR · celeb → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UClC33JU0pEneVmPApSS3Vtw
+    topic: mukbang
+    note: "시골PD · vlog → mukbang (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC43OUqdMtA72sbzjBUyTvCw
+    topic: web-drama
+    note: "엘군의시선 · celeb → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCcc7eutCZI-8lEKeesZFJGA
+    topic: vlog
+    note: "편의점주식국찐 · pets → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCjdxj0s6deBfkjZG4Psyc3Q
+    topic: living
+    note: "greengreenstory · pets → living (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCrV3tZobkio0e6zxoBI5xgg
+    topic: celeb
+    note: "k인정 · tech → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCzDDBRAhEhmXYBiFRefazqQ
+    topic: cooking
+    note: "금동이네⚘️각종명품김치판매 · celeb → cooking (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UChlGdImhOBo3SwFFF9mRCcQ
+    topic: real-estate
+    note: "돈보라 · news → real-estate (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCO6hREphAYa51IO_m-ob8iQ
+    topic: self-dev
+    note: "지혜jiejie · real-estate → self-dev (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCVtgBRL9STIJF0yLyf28QRQ
+    topic: web-drama
+    note: "숏그랭 · beauty-life → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCoIWFmdeqJ3Jm--aURISNVA
+    topic: web-drama
+    note: "채널크크 · celeb → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCJG0rQ2Un50w5QjZwG-cFjQ
+    topic: pets
+    note: "랭킹쿠키 · vlog → pets (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCvHSQ01XuAK0K5aVV02sfRQ
+    topic: movie-review
+    note: "마블비트 · web-drama → movie-review (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC7u6LF0y9vFDFeHHTlz7f2Q
+    topic: sports
+    note: "파크골프 파미언니 · outdoor → sports (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCpDQl06Nc-8LKPemXHbTKDQ
+    topic: economy
+    note: "서울경제 이슈를 부탁해 · news → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCSIsx2yG0RGNc9g6DjJVcdw
+    topic: music
+    note: "제이오댄스 성남댄스학원 · celeb → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCutuCVnhApA5GqAP2MI9feA
+    topic: vlog
+    note: "엄마와삼마니 · travel → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCzyydhJkUU_rSVXqIgVkZNA
+    topic: mukbang
+    note: "별별템 미슐랭 · cooking → mukbang (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCUoONe-FSJg_glrI5rMSThg
+    topic: celeb
+    note: "스마일강아지 · history → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UClfjWqymoB14AeGnP132N1A
+    topic: music
+    note: "스브스 아트로그 · news → music (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCp4EYAgHq-nVeD8yNgyKCpQ
+    topic: game
+    note: "민준 · mystery → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC-X6oxZ_VXBWFiNCB9DIvtQ
+    topic: education
+    note: "윾머벨 [유대종 유튜브] · cars → education (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC-EGSdvtv-2DU0379QyjamQ
+    topic: vlog
+    note: "갈때까지간 남자- · cars → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCystdrNVOsgcICROHFaipiA
+    topic: vlog
+    note: "이미숙_숙스러운 미숙씨 · cars → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC499dzcb2Fx9RD39Vqpz-lg
+    topic: travel
+    note: "강원특별자치도 - GANGWON · celeb → travel (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCMMRxhOov9iB3TI2SgDsbfw
+    topic: vlog
+    note: "베리의 헬로토이 Berry's Hellotoy · celeb → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCXRlkKtaSUSAiZXQrpOFwaA
+    topic: economy
+    note: "연금이야기 · education → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC2husR8jU_zq89M8vNc9dAA
+    topic: mukbang
+    note: "JBS-TV 행복한 전북방송 · fashion → mukbang (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCh0kCEM5e628e2VJ0Fds9pA
+    topic: self-dev
+    note: "마선생 · fashion → self-dev (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCu38CqTttqEQFwVccmFPlyQ
+    topic: vlog
+    note: "진자림 Jinjalim · fashion → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCncvTX_XAYv87Fym6JVmOGQ
+    topic: tech
+    note: "정프로JUNGPRO | 삶은 계란이다. · fitness → tech (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCkL4DqgiHNB4sVCQ1PhUFFg
+    topic: vlog
+    note: "박진영힐링여행 .일욜밤 7시 · fitness → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCYKSRriF4-avWsEOSjALM_A
+    topic: web-drama
+    note: "나히트 - 고독한갱년기 · fitness → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC-ehnem-k8Z9mXeCykuZkag
+    topic: celeb
+    note: "알이에프터 · game → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UClE2hKVqycauBKmXwawizEg
+    topic: issue
+    note: "뻑가 PPKKa · game → issue (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCaWOQq12LbtZ8n02lTYBbuA
+    topic: education
+    note: "날라리데이브! · issue → education (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCQJuZxeDv2P05YHcC-tIEVQ
+    topic: game
+    note: "악어 유튜브 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCilYpdgaNbW8x8_E83vomNw
+    topic: game
+    note: "하창봉 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCvAetSOU_4lyjM5hVMNzN0Q
+    topic: game
+    note: "뽀융쨩 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC0Rpopg5aBFi6xv0mfQnJSg
+    topic: game
+    note: "유잉어 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCdxH-lSfguAR0hpx8r2uyXA
+    topic: game
+    note: "흑빈 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC0XpOtlB4CHcMC6uFuFYLAw
+    topic: game
+    note: "여까네 유튜브 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCM45HgkHTD47GIjxeY2r0AQ
+    topic: game
+    note: "남궁세가 비급서고 · issue → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCuI4wBWXeRu56J0fKp8XnGg
+    topic: celeb
+    note: "대파민 · living → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCWI2LIxZM8d6jEN3boLmbcQ
+    topic: news
+    note: "JBN뉴스 · movie-review → news (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCCDR82XXlqgHREhdVU7-yOA
+    topic: news
+    note: "KTN한국방송 · movie-review → news (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC3cbHRtZyreuQ57WHn_sgIA
+    topic: news
+    note: "슈퍼미디어tv🎗️⭐ · movie-review → news (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCafdaMoUgftag08nDFd6X1A
+    topic: economy
+    note: "강호의발바닥TV · music → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC2Zi06YjNBM37g8d0IkHPMA
+    topic: web-drama
+    note: "TVCHOSUN STAR · news → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC7zTWmu4ROVaLvIrUamsSiw
+    topic: vlog
+    note: "일등석 · pets → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCpjGx5G4prqiBP2ie_1snyw
+    topic: web-drama
+    note: "슈뢰딩거의고양이 · pets → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCKR3cXHN4kCRbD9Eaa-ROpQ
+    topic: cars
+    note: "Turbo832 TV · real-estate → cars (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCMO1O4EG6NWD_OwSPYd0_Yg
+    topic: education
+    note: "생선꾹 · self-dev → education (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCRLM0MWS7m8vXzQ_5z2e7fA
+    topic: history
+    note: "히스토리 · sports → history (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC1PqFAlePcXy419VNXVOqCA
+    topic: history
+    note: "이강민의 잡지사 · sports → history (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCSHbm2TrspNZ_p_yd39kMNg
+    topic: economy
+    note: "하나TV [하나은행] · tech → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UChevSvAw-DEATKQz49uYyJw
+    topic: game
+    note: "공구시공 · tech → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCTXCLIVOOid6DF5o0ThbB_g
+    topic: game
+    note: "현우네 Pc방 · tech → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC48HrtY4Gp90BYBSxylIFLg
+    topic: vlog
+    note: "solalatv 솔랄라티비 · tech → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCNyMd4gei03PAlexFKi0RzA
+    topic: web-drama
+    note: "한드TV · tech → web-drama (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCXa8wKOc48Y_CSXSOgwO4zw
+    topic: game
+    note: "꿀멩이는 여왕님 · vlog → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC6oI7ceQkDkSAkR3uu2BVow
+    topic: celeb
+    note: "권영찬TV · web-drama → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCA1-dX_WymWeQXsYp963mjA
+    topic: celeb
+    note: "연예계수사멍 · web-drama → celeb (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCtjj8T7n2_jS92pfMeWdoWQ
+    topic: economy
+    note: "머니인더트랩 · web-drama → economy (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC3DpqLLh3qI6V5Gl1N9XL7A
+    topic: fashion
+    note: "중고명품 엘라부티크 ELLA BOUTIQUE · web-drama → fashion (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCoNPTfleaF58461y-YIAnDA
+    topic: game
+    note: "모아재 · web-drama → game (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UC26FDNYwqaOz-RU3UnZ4Z3g
+    topic: real-estate
+    note: "두들 · web-drama → real-estate (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCgQjz7Q975i9nNLgsQVoiHg
+    topic: history
+    note: "몽르메이슨 MRMASON · news → history (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCvocJZFgcr3w8EAa85iGWLA
+    topic: vlog
+    note: "찰스알레 Charles Allez · cars → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCDBr5TfaSHWVnifL2uy2bEw
+    topic: living
+    note: "유부남 · cooking → living (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCbc04h2e5R3c4qN-JPQ3NsQ
+    topic: vlog
+    note: "강현이어라 · mukbang → vlog (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
+  - channel_id: UCxNjT4waCdo5aBgp8B0pBuA
+    topic: education
+    note: "지구만사 · pets → education (2026-12-29 분야 전수 점검, 최근 30일 제목 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama

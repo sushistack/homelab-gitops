@@ -1,0 +1,826 @@
+# vignal 채널의 둘째 분야 (2026-12-29). 두 분야를 꾸준히 다루는 채널을 두 분야의 채널 목록·비교 검색에 모두 보이고, 화면에 두 분야를 함께 적는다.
+# 최근 30일 제목을 읽고 "이 채널이 이 분야라고?" 싶지 않은 것만 넣는다. 비율만으로 넣지 않는다 (골프 레슨이 운동·건강, 고양이 숏폼이 음악으로 잡힌다).
+# 첫째 분야는 topic-overrides.yaml. 이 저장소는 공개라 채널 이름은 적지 않는다. 이 파일을 모르는 이전 이미지는 무시한다.
+channels:
+  - channel_id: UCAPaoc3UVKNhUVNO9Mu_XzA
+    topic_2: anime
+    note: "코미디·예능 + 애니·만화 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCkiW-oKaN1LGXdmT9uvKQHQ
+    topic_2: anime
+    note: "코미디·예능 + 애니·만화 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UChaTUCM7bPBTJaIZQ83PNwQ
+    topic_2: beauty-life
+    note: "패션 + 뷰티 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC3t7W6c34YnCAQXGdfhBFhw
+    topic_2: beauty-life
+    note: "운동·건강 + 뷰티 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC6sg3L-sqo4K0iL_5AlvjrQ
+    topic_2: cars
+    note: "낚시·아웃도어 + 자동차 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCXuiJgFGFlMZN4kj2LnWf6A
+    topic_2: cars
+    note: "낚시·아웃도어 + 자동차 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCYlHKws0GeBWg9JSSKDFZcw
+    topic_2: cars
+    note: "테크 + 자동차 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCVBch0ZYeoO6nfhpJygr-tQ
+    topic_2: celeb
+    note: "패션 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC6r8JUDUxBup0p7OwH9IacQ
+    topic_2: celeb
+    note: "이슈·사건 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCCZOXQpGRVnDM5MaiMf2h0w
+    topic_2: celeb
+    note: "이슈·사건 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCISJYxhA_5XG1BEKSw3X-dA
+    topic_2: celeb
+    note: "이슈·사건 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCpcXDBNz4aOwhoQfPX8OrsA
+    topic_2: celeb
+    note: "이슈·사건 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCOFqO5GUWOrJCUCSIdoDZ8g
+    topic_2: celeb
+    note: "영화·드라마 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCPpfTHg0QAHH4WqKZuLzimg
+    topic_2: celeb
+    note: "영화·드라마 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC1VKQty650N44-CzB3uqHqA
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC1vwHgUMBqA8JuJg619n4MQ
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC9dDP1j40hd0YfjaGClE6lw
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCIYOI59PWwwOtsXmTnLOp_w
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCLL5EY5drRvrdaKzuo8_2jA
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCn_xouXYolNtAlaAJvySoPg
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCrx9k-CYntGH3NZ-EYJSAZA
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCskalnp0PZkBKeBCqELqLMg
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCui0AOoWKNLSMWYQv5CLgyQ
+    topic_2: celeb
+    note: "음악 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCCHDXeSnxeqnttqeoCQ2G3A
+    topic_2: celeb
+    note: "뉴스·시사 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCMkePTnTtIO5pKOAmZo9B4g
+    topic_2: celeb
+    note: "뉴스·시사 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCpMAeVWwRcvwa8yILRICMFw
+    topic_2: celeb
+    note: "뉴스·시사 + 연예·아이돌 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2W7rhtkwrRoAuCTKcpDnGA
+    topic_2: cooking
+    note: "운동·건강 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCYtvEpxYsV2EMaYwmWrqFRQ
+    topic_2: cooking
+    note: "운동·건강 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCqwuJmYXRiuMbYoa4jkajrg
+    topic_2: cooking
+    note: "운동·건강 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCPe8r7OGO9HhCxzq8HnEMLg
+    topic_2: cooking
+    note: "살림·리빙 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCV6zwqLmF2WrcfbmTMMDN2w
+    topic_2: cooking
+    note: "살림·리빙 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCqp72t-eSw3AFSesyjzk59g
+    topic_2: cooking
+    note: "살림·리빙 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCzc9NNZHsjgGTpkfWdZ7mgA
+    topic_2: cooking
+    note: "살림·리빙 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC1AbNPOrkzCxtiPP4v712Vg
+    topic_2: cooking
+    note: "먹방·맛집 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCG4L0wKH0Utcq5i9zE7eOXg
+    topic_2: cooking
+    note: "먹방·맛집 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCet4VXBGsHn8PRUOOhnCFgQ
+    topic_2: cooking
+    note: "먹방·맛집 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCMY1exRtcV1hHzEe5HhSvPA
+    topic_2: economy
+    note: "자동차 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCih5R4KGQHEYqox1FI-5Atg
+    topic_2: economy
+    note: "이슈·사건 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC6kZpTl39-_SqfBrF1-N2oQ
+    topic_2: economy
+    note: "뉴스·시사 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCDMvEcwLM7Vth4h-lWFurAQ
+    topic_2: economy
+    note: "뉴스·시사 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCGF6SQDqskBZXubOiHiuq8Q
+    topic_2: economy
+    note: "뉴스·시사 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCM7elYzCE2qPqSdtevV243g
+    topic_2: economy
+    note: "뉴스·시사 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCodOTAa3scrEUkAANyZm7Gg
+    topic_2: economy
+    note: "뉴스·시사 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2QeHNJFfuQWB4cy3M-745g
+    topic_2: economy
+    note: "부동산 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC_oIz7_AHOXaRSaWQcpqNAA
+    topic_2: economy
+    note: "부동산 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UChlGdImhOBo3SwFFF9mRCcQ
+    topic_2: economy
+    note: "부동산 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCz4CFx4eeELZNReE_Wyit4g
+    topic_2: economy
+    note: "부동산 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCzwT19hkdAkZIil8WdgzdgA
+    topic_2: economy
+    note: "부동산 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCId55ph0gspBax7VQKBqTYg
+    topic_2: economy
+    note: "자기계발 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCYigs8o_hgHJtfE0KnqVLeA
+    topic_2: economy
+    note: "자기계발 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCw8hsZYZcasyyLrfOFP8D-w
+    topic_2: economy
+    note: "자기계발 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCxynZ2aGjbUQTJa_pGXbESg
+    topic_2: economy
+    note: "자기계발 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCWV2Uy79TOpB1bk8hnq1nGw
+    topic_2: economy
+    note: "테크 + 경제·재테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCgh_AmbO5BiXvRcOL_ZAiOA
+    topic_2: education
+    note: "자기계발 + 교육·언어 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCSLrpBAzr-ROVGHQ5EmxnUg
+    topic_2: education
+    note: "테크 + 교육·언어 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCjBFXhM1tmWXrolnbNo21Yw
+    topic_2: fashion
+    note: "뷰티 + 패션 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCwhegDfCyzBBKZnJgs6ggqw
+    topic_2: fashion
+    note: "뷰티 + 패션 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCQN8kxyq6a_z0-49pG8g09w
+    topic_2: fitness
+    note: "뷰티 + 운동·건강 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCckFoj5_q4FfO_knQvz5HDg
+    topic_2: game
+    note: "자동차 + 게임 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC0sb50-RVN7Tfj7YrLS9Ohw
+    topic_2: game
+    note: "테크 + 게임 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCRIomWe2by56WTTeoRFdEJA
+    topic_2: game
+    note: "테크 + 게임 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCyh9GgmSkI6tfJNzuIxu4bg
+    topic_2: history
+    note: "교육·언어 + 역사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCoCvTlU0KpNYwnMIgs7MPrA
+    topic_2: history
+    note: "과학 + 역사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCh_YxYAPCqMEncYkVlqqCrA
+    topic_2: issue
+    note: "연예·아이돌 + 이슈·사건 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCS53-3qww14r4jCIrAw-xsA
+    topic_2: issue
+    note: "역사 + 이슈·사건 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCqRHncabshHQm_8t2SuMUrA
+    topic_2: issue
+    note: "뉴스·시사 + 이슈·사건 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCxluHoCg7gNWN0vwsbZx5lw
+    topic_2: issue
+    note: "뉴스·시사 + 이슈·사건 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC4qT4d9xXRhEW049XNxBprA
+    topic_2: living
+    note: "낚시·아웃도어 + 살림·리빙 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCLYfVlKyWyEjREuccfe1HNw
+    topic_2: living
+    note: "테크 + 살림·리빙 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCl1GG7SRsZwwWsQDwyia8rQ
+    topic_2: living
+    note: "테크 + 살림·리빙 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCKuUYspmBI6-dNB1YebhD3w
+    topic_2: movie-review
+    note: "애니·만화 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNK0-1KNIwowKzZu6tSjqsw
+    topic_2: movie-review
+    note: "연예·아이돌 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCOi1mdpXOEx-8kPXemmwSaQ
+    topic_2: movie-review
+    note: "공포·미스터리 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC3UEHMIODVe7LDMZ48YXoBg
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC9JaThlsDum4tXQlphkUQ5A
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCA6_208BsvUw53fD86X-MXg
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCHBUoCjrPnOdlru1uaVLhHg
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCLHvicu5dFYMX8qTfByanVg
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCM9EnPH8sV_51fw5_wLGSMQ
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCQhfxFi9coDtnMwC6COd9Og
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCX2VRPPCDpur-bsj1h1vrrQ
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCbVkvvHgfvxsjqXH0cIkBVA
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCcOYEm78CpaZQvPE6LtoSeA
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCjM_lNXTqGoatuUBzXF2mdg
+    topic_2: movie-review
+    note: "코미디·예능 + 영화·드라마 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCHHJfl8eF20y2y3SmkS3MEg
+    topic_2: mukbang
+    note: "요리 + 먹방·맛집 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCSDupq9n-SKGx3hKDuEhcMw
+    topic_2: mukbang
+    note: "운동·건강 + 먹방·맛집 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCr0HTuqFmLId-sGxImxEBkg
+    topic_2: mukbang
+    note: "테크 + 먹방·맛집 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmp61ap5-dkuBBaIjfrYdVQ
+    topic_2: mukbang
+    note: "여행 + 먹방·맛집 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCbbC0FaznmgJDuehIuQvYMA
+    topic_2: mukbang
+    note: "일상·브이로그 + 먹방·맛집 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC--Ng5tYJZ4TOpX6Q5YbNeA
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC3-GMF1Paua20tJvgZbL0Ww
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC6O70FNLUsjYCL77RFNyCqw
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC7zqW45liqpGvEuFeyRwrmA
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC8S6MTcmMRK5A8R2sB5KIJg
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCB-dPJ_n5ELvUwJyOXcnmmg
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCKWnjBCdhVDedVCN8x6rQYg
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCN-F1myCRkQ1kygS_QmlsPw
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNdJa6LN5t-fj1L-wObDDqA
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCZMYvSPulDSUdx7bdtTFdrg
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCl23-Cci_SMqyGXE1T_LYUg
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UClQ0qPykWZs1FWPVFRwVE4A
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCp_gPPf2Qvhhr_kLKQz69Rg
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCritGVo7pLJLUS8wEu32vow
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCyB63TRow29xvz1n4En2U_g
+    topic_2: music
+    note: "연예·아이돌 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmp88_vcnsu-wabHt1XdsJg
+    topic_2: music
+    note: "여행 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2kPiS-BcDwSei14ORViq5A
+    topic_2: music
+    note: "코미디·예능 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCWhiqHa4dVohOTSUQwK-l2g
+    topic_2: music
+    note: "코미디·예능 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmjNKt6kITwaZTqvWuaSPLg
+    topic_2: music
+    note: "코미디·예능 + 음악 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCEV9-3sqX_Foy6CCemQHveg
+    topic_2: news
+    note: "경제·재테크 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCS39xgo-p0XUnbtDSZNYFuQ
+    topic_2: news
+    note: "경제·재테크 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC_pRKRffGwlBvdW31dBU0HQ
+    topic_2: news
+    note: "경제·재테크 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCFg8jw3ZIK50CW0G2P_13cA
+    topic_2: news
+    note: "이슈·사건 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCVHf2Ne1-jZwlvYgTcfL7jw
+    topic_2: news
+    note: "이슈·사건 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCawCv9kO2UXbTtsK4EammRQ
+    topic_2: news
+    note: "이슈·사건 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCIOhLDkpNcQyHsHSBwd5y_Q
+    topic_2: news
+    note: "정치 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCPLGgr178Y4nM88NtarpPpg
+    topic_2: news
+    note: "정치 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCTTmtS2ljy1vyl_s-d_LEHQ
+    topic_2: news
+    note: "정치 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCVcNP-G3-f56N7f1JXKOc6w
+    topic_2: news
+    note: "정치 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCv923HGDWMBrnHpC-dkQ3hQ
+    topic_2: news
+    note: "정치 + 뉴스·시사 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCA-EHy1SvIheIH3HLca0eAQ
+    topic_2: outdoor
+    note: "여행 + 낚시·아웃도어 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2HnpRBh-6D0aFhu6YFL0IA
+    topic_2: pets
+    note: "일상·브이로그 + 반려동물 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC7w2A4wJRVhini8DENeSXXw
+    topic_2: pets
+    note: "일상·브이로그 + 반려동물 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC89TnVvZmRv6Yk3we0U02AQ
+    topic_2: pets
+    note: "일상·브이로그 + 반려동물 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCW9bf-tAbhpuyTeT3S_sPSw
+    topic_2: pets
+    note: "일상·브이로그 + 반려동물 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCZFLnJ-lXqroU_NIhm_LXdQ
+    topic_2: politics
+    note: "이슈·사건 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCbouR-45rChK6ou95zSlNxA
+    topic_2: politics
+    note: "이슈·사건 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC0b7pdHf7Bs2DA9OVUe0XQA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC0xm3nsJXdMEA6ILZRHCXvQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC1TJWSNXCeMPuW2v5i8ZEyQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC24-0T7ELw7-NkkiVyQ6fdQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC29y4xJfoZJ3J8wywxySXaQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2W_rkgLeh1ZNoMQQse_0Lg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC3QLlk9paMQn1iRpSsxN77Q
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC3e3Yciz4reeEcWH6vP0QmQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC4rFSUIL1_oEkaT5FeBQbqg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC4y2Jx26qCb7CrSt_i5bf1A
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC5PyThzBbMZyYmqZkpR7n_w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC5glYgTyE9HZXUeP0dJgkQA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC7QQmI_4e2pnUNecazGZ-gQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC8QC-KiXyJaAb4gf-hkmMiA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC8rMw0Si9hXsyB0HZ62Kgiw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC8tH3EF_zmxnKwmpuy9LbYw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC9r83YLj-LvZzqEAIJB5jkQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCAVVxLmPDFkSTROPue8ZrRA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCAY_dUmsjz0pkBcOpcfyhvg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCAoSVcAzo82fAZhYD8Mevvw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCDkEJniW4YTHU4nokWi4ILw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCE9PHKsLJbfdrJeLCLqDY3g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCFAszsF3c6U-Bh-T7BOEZpg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCFWIofVBqseX6Bmd9Dn7kgg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCFu6x3WDRbWW4epdb-Jjv4g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCGd1rNecfS_MND8PQsKOJhQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCHIX6Bn5kTuMfiV2_hAu-Eg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCI788NxeJn_gr5GlzmnD3vw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCKIy9p9fqtELaxTLp_MwbWA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCKIyfHqMrvQWNnHgop0VVjQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCKsehTG1cZIeb80J4AyiJ6Q
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCL8kNPduTzVOX1CvHDkqEhQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCLiK08tsWKL5bNoz1f8sHsw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCLlFpTn7rGlSF4WS7w2hRXA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCMNGwNS4yCEsCCyu2soQDrQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNRVHeIfz11ggS_JJvJFTnw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNUleuFSRbSxAqOFHdrJixg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNcRdXzJpFCTN3vc8RjNhDg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNho5dYgBAz1eeI0BkIAtQw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCOLoHD66dpN-zIqdLY0JUyA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCOi03n0Y6KNUQ78dDFYj30w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCR-RJLCiS2SpX6s8hsFPYrQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCRF8BPNd8U4HiX_K-pog0fA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCRfLPJxAHWWH70Av0XUMvNQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCSd6jlFPB6iVG3eCTH7XJZA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCTYfJ6IIFID0KOK9B2kHtiw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCU76w3ZugfpQ9HUUpNj2utw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCUFpe4kv7GRPEddLfCJOIzQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCUhc4lwQp4s5lsZxMSinzzg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCV9gIwasozKlwz5U2Sa2q6g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCVSLceEllrTq79omaJBIDNg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCVUiHNWzFDptOY39UqRv5Sg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCYjejbSuJ3hh1YYvYlCAOPQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCYo4GYn_GeqRcdkraHe83GQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCZDdOWNsClqU4vFM2kFaNwQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC_MWUMJ-v-bYvi6vnVW_lww
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCavKamt3zRQ0hyoj9ClbnKw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCbCjcJ2G5zqZ5TBeN6DriPQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCcnTo9FIpadCyY9RlCMcYQw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCgHG6kRpULWaJ1AGUr2pOXQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCh4U3eUwSbCD4vj3uURS1tw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UChp4bL1Eskb2O93rl-J2gHg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UChpr9PGx8z3rneV1YMbqCUw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCkI2g2FvX-haxXqqDMqc96A
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCkmFwnvIFPJb48T2vdn9eMQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UClfnwyDy1janeAYc4Pssk8g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UClgTJWXTyDDBVWr0g5LjR8w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmV5u40Qgy9cLEKwudaSKHg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmd961UeQtKwsw6_assnw3g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCnHyx6H7fhKfUoAAaVGYvxQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCnv9v2uwiz1g2wdgTw8XR3g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCoDL8jnKGoIXA1iXGiS0pIg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCoFvuvMlEPICy1ClmlgzA4g
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCoQD2xsqwzJA93PTIYERokg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCoUB2z5tihgLvN2heFOea7w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UComlpgUGqObTKu7xe_Y-ROw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCqxKRpDGJ75srl-G8UWZhkw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCsDabkwhqYsy_sK4Stb0dVw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCsqWTNmoaNPvsfeCgaD7BpQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCt77qfhriWeDMbSNft8bdHQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCu0b6ODtYia0snp9JE4UUDw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCu1FzjrHosuKGvgIx8oBi8w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCuCECsh_wb-C4loI4xboWVw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCukAp8j-ElDCmRi76KHQzkQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCv-Y1O4TrE4KUsDBB85ZLzQ
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCvHHrZ8QNVSkPC3YGHHoU2A
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCvm91pJsxBES2xBpvVPyeyg
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCwRljhjVWtLqAKbsWGPU_OA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCwRsb5iojmDGSRY8jT1-sbA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCwlzyGmiUR513PgQQ82ahEw
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCx6jlbmWly0SmVDMIOT0w8w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCxExFuw1-6w73660hyz_Z5A
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCx_Ld7-myGqjcZj257EM2IA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCyeVEuBHGDRZGt4krdMOhMA
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCysXc-X9ZyUrcxcPMDRm16w
+    topic_2: politics
+    note: "뉴스·시사 + 정치 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC0OGisUcF1mAwL4pqjLCmhg
+    topic_2: real-estate
+    note: "경제·재테크 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2_iKYWKetnvJPCac1rMU3w
+    topic_2: real-estate
+    note: "경제·재테크 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCDSj40X9FFUAnx1nv7gQhcA
+    topic_2: real-estate
+    note: "경제·재테크 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCVgJmWWGidkyJschob9SnvA
+    topic_2: real-estate
+    note: "경제·재테크 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCb2wZpcjci_WoSwFkTL9fxw
+    topic_2: real-estate
+    note: "경제·재테크 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCprFxGNTnhkQQolvfPZmbBA
+    topic_2: real-estate
+    note: "경제·재테크 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCD9E2R9VkCeVjfu7B385pQQ
+    topic_2: real-estate
+    note: "교육·언어 + 부동산 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCtQYhzJWFai1y30UIA3uwYQ
+    topic_2: science
+    note: "교육·언어 + 과학 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCiIuHqGT1XwSZxGtn5t-1qw
+    topic_2: science
+    note: "운동·건강 + 과학 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCleuNmUhU5NWQ-yyVtb-Nxg
+    topic_2: self-dev
+    note: "교육·언어 + 자기계발 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCnoMoEViyPVWsKch6X-N61w
+    topic_2: self-dev
+    note: "교육·언어 + 자기계발 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCONUFWDbb9Y338NVLGQid3Q
+    topic_2: self-dev
+    note: "테크 + 자기계발 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCpw4o6HRpDyLGa8XNKrMAkA
+    topic_2: sports
+    note: "이슈·사건 + 스포츠 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCF1MSeJpguIvkw77YP-fFug
+    topic_2: tech
+    note: "자동차 + 테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCytBYTjlE45XxrJ7SxO2igg
+    topic_2: tech
+    note: "뉴스·시사 + 테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCu-1ENoajw23ec9ItPw0WcA
+    topic_2: tech
+    note: "정치 + 테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCp94pzrtA5wPyZazbDq0CXA
+    topic_2: tech
+    note: "과학 + 테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UChdVrewKcV9b_PMmvscTdGg
+    topic_2: tech
+    note: "자기계발 + 테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCoCcl0EPTI5ow7ohGh311fw
+    topic_2: tech
+    note: "자기계발 + 테크 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCYhJcg4BcEXd3hckQ1yQzbQ
+    topic_2: travel
+    note: "낚시·아웃도어 + 여행 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC-8qGTKdgPNc-4j1Q1v1Kfg
+    topic_2: travel
+    note: "일상·브이로그 + 여행 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC_tG7UgjBkmy3uNmXKyWt9w
+    topic_2: travel
+    note: "일상·브이로그 + 여행 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCpDzj4jej3Hfk32eiktOfdw
+    topic_2: vlog
+    note: "뷰티 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC2tfQfxl_wmAosF4ES_zULw
+    topic_2: vlog
+    note: "연예·아이돌 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCC2qck1kxXmLbzvJFwLK02w
+    topic_2: vlog
+    note: "연예·아이돌 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCIn1p2ZbhOo8fyZp1S60uGg
+    topic_2: vlog
+    note: "연예·아이돌 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCBN8m2_nlydXi09guL0PO1Q
+    topic_2: vlog
+    note: "살림·리빙 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCHfaf_dhw6y6uKIMcyHFSvA
+    topic_2: vlog
+    note: "살림·리빙 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmcFTYWB9kPmsj7jQjc4NnQ
+    topic_2: vlog
+    note: "살림·리빙 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UClC33JU0pEneVmPApSS3Vtw
+    topic_2: vlog
+    note: "먹방·맛집 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC5ZqaJ9klJrwgsKjYW42JtA
+    topic_2: vlog
+    note: "반려동물 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCtXocyhqRnJdUU9eKSMiXxQ
+    topic_2: vlog
+    note: "반려동물 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC1Rz7a_DWtsE9cQwSyElE0Q
+    topic_2: vlog
+    note: "코미디·예능 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCF2ecghgS_p1F925r-cIfdQ
+    topic_2: vlog
+    note: "코미디·예능 + 일상·브이로그 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCdU5-Xpiyx2DruGPBu63FPA
+    topic_2: web-drama
+    note: "애니·만화 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCGBmvr-czofcWD9MuFC1GaA
+    topic_2: web-drama
+    note: "연예·아이돌 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCUyfkq9e9ZfPzxOW5WQ9rzQ
+    topic_2: web-drama
+    note: "연예·아이돌 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCcOPi_JjdrLR_KLmu_Z53EQ
+    topic_2: web-drama
+    note: "연예·아이돌 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCdE-H24lt2LnwiGu-SH-iAQ
+    topic_2: web-drama
+    note: "연예·아이돌 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCdzWRTVzOj-WNcrqnZjpbsg
+    topic_2: web-drama
+    note: "연예·아이돌 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCmgS7e5hTBgekhwXsYAiETA
+    topic_2: web-drama
+    note: "연예·아이돌 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCW6dahBN55HTDrzELng_vtg
+    topic_2: web-drama
+    note: "요리 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCkO6FQ8JkmYdyYKnRji8zcA
+    topic_2: web-drama
+    note: "교육·언어 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCnkytUgy0CtWd06up9CjNxg
+    topic_2: web-drama
+    note: "게임 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCnuTtt0V9U7L1mVqlvCWB6A
+    topic_2: web-drama
+    note: "게임 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC0xmbsECFd6qz-RAgKZrzjg
+    topic_2: web-drama
+    note: "영화·드라마 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCNIiH_4ArJNd_cDZApZ7AFg
+    topic_2: web-drama
+    note: "영화·드라마 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UChY4PXxJI0aJYsGT1X6INWA
+    topic_2: web-drama
+    note: "영화·드라마 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCI8SROmdZUHQhgrCJwlbeqQ
+    topic_2: web-drama
+    note: "먹방·맛집 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC-Jp4WHCXhxvWQ5Ab4JibJQ
+    topic_2: web-drama
+    note: "공포·미스터리 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC09BKYatZGcK1mKTZ4P4ZCw
+    topic_2: web-drama
+    note: "일상·브이로그 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UC1PNhKsPBvvHKfKLBetZpOw
+    topic_2: web-drama
+    note: "일상·브이로그 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCCLD41Qs7YnqLsXhWjkX8qQ
+    topic_2: web-drama
+    note: "일상·브이로그 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
