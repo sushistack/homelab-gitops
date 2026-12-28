@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:433b05080d395ed32a39d6a8c67846950f849d4e223f6ed3d74fcead196660ba   # sha-ec97624 (dev 2026-12-28: one model's tags, yesterday's state no longer overwrites newer prod tags)
+              image: ghcr.io/sushistack/vignal@sha256:41cf9053c278e1c5c45e597e485eb159116d6b9e61af93fd9739a15b794fc071   # sha-49d008f (dev 2026-12-29 #549: trending.json shared, a field also lists subjects it covered notably)
               args: ["publish-dev"]
               env:
                 - name: TZ
