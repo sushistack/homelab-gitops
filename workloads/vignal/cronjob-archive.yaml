@@ -1,6 +1,7 @@
 # vignal archive-feeds — 공개 피드 보관 (2026-12-25 사용자 결정: 공개 페이지에서 읽은 것은 API 데이터와 따로 5년 보관).
 # 2026-12-27: 나눠 읽기 켬 — 상위 2,000곳은 매일, 나머지 추적 채널과 보관 전용 목록(archive/extra-channels.txt)은 1~30일마다
 # 차례로 하루 최대 --rotate 곳. 06:30 수집과 겹치지만 수집은 API 를 쓰고, DB 가 잠겨 있으면 기다린다.
+# 2026-12-29: 구독자 수 보관 켬(사용자 결정) — 피드 뒤에 채널 공개 페이지를 하루 --pages 곳 읽어 archive/channels/ 에 쌓는다.
 # 매일 02:00 KST(00:30 수집이 끝난 뒤): 구독자 많은 standard 채널 2,000곳의 피드를 채널당 요청 1회로
 # 읽어(3~6초 간격) 비공개 버킷 archive/feeds/YYYY-MM-DD.jsonl.gz 에 하루 한 파일로 쌓는다. 그날 파일이
 # 있으면 읽지 않고, 5년 지난 파일은 지운다. 수집기 DB 에는 요청 장부(quota_ledger crawl)만 쓴다 — 하루 상한과 막힌
@@ -22,7 +23,7 @@ spec:
   jobTemplate:
     spec:
       backoffLimit: 0            # 실패는 결과다. 다시 읽지 않는다(막힘 신호 뒤 재시도 금지)
-      activeDeadlineSeconds: 43200   # 7,500채널 ≈ 9.5시간 (02:00~11:30)
+      activeDeadlineSeconds: 43200   # 7,500채널 9시간(12-29 실측) + 채널 페이지 600곳 약 45분
       template:
         metadata:
           labels:
@@ -43,8 +44,8 @@ spec:
           containers:
             - name: vignal
               # `archive-feeds` 명령이 들어 있는 첫 main 이미지. 수집기(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
-              image: ghcr.io/sushistack/vignal@sha256:4651438449a6f6519b8e44909feb5eca9a8dd11b78e5c69c3f2308428ee2bbc6   # sha-3f874ef (main 2026-12-26 release #455; same as the collector: archive-feeds --rotate, kept-only list)
-              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500"]   # 2026-12-28 사용자 결정: 하루 4,000 → 7,500 (12-27·12-28 실행이 막힘 없이 끝남)
+              image: ghcr.io/sushistack/vignal@sha256:41caa4e7ca6d24d0806d4ddababa5b2cbebbc4d0342df8f6caf78a4c9b12edd4   # sha-cbb00ca (main 2026-12-29 release #548; same as the collector: archive-feeds --pages)
+              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500", "--pages", "600"]   # 2026-12-28 사용자 결정: 하루 4,000 → 7,500 (12-27·12-28 실행이 막힘 없이 끝남)
               env:
                 - name: TZ
                   value: Asia/Seoul
@@ -56,6 +57,8 @@ spec:
                   value: /config
                 - name: TMPDIR
                   value: /tmp
+                - name: VIGNAL_CRAWL_KEEP_DIR   # 예상 밖 페이지를 통째로 남기는 곳(최대 20개, 30일 지나면 지움)
+                  value: /data/crawl-kept
               envFrom:
                 - secretRef:
                     name: vignal-secrets   # R2 키, AGE_RECIPIENT(비공개 대상 설정에 필요), NTFY_URL/TOKEN
