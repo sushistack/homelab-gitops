@@ -333,3 +333,15 @@ channels:
     note: "IB토마토 · 경제 언론사 채널 (2026-12-29 이름·핸들·최근 영상으로 확인, claude)"
   - channel_id: UCl2RLfgLz9_NQdORnKzzCnA
     note: "팜이데일리 · 경제 언론사 채널 (2026-12-29 이름·핸들·최근 영상으로 확인, claude)"
+  - channel_id: UC-oeDuoqDPpQ_OmgVP2Rh2Q
+    note: "아주르 프로밀리아 · 게임 공식 (2026-12-29 핸들과 최근 영상으로 확인, claude)"
+  - channel_id: UCjlbr88kuWy4sMtvLv6f5vQ
+    note: "소녀전선2: 망명 · 게임 공식 (2026-12-29 핸들과 최근 영상으로 확인, claude)"
+  - channel_id: UCmry1hfaRHI_iTfxUMhC8mA
+    note: "젠레스 존 제로 · 게임 공식 (2026-12-29 핸들과 최근 영상으로 확인, claude)"
+  - channel_id: UCEyX9FmzeFuDIEMIEDXzw4Q
+    note: "쿠키런: 오븐스매시 · 게임 공식 (2026-12-29 핸들과 최근 영상으로 확인, claude)"
+  - channel_id: UCr-Eaw_CBpAqKHbzV_GidQQ
+    note: "쿠키런: 오븐브레이크 · 게임 공식 (2026-12-29 핸들과 최근 영상으로 확인, claude)"
+  - channel_id: UCPxSQrpLyon5LA_19oYmaDQ
+    note: "네오위즈 · 게임사 공식 (2026-12-29 핸들과 최근 영상으로 확인, claude)"
