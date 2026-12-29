@@ -3272,3 +3272,43 @@ subjects:
     subject: s_zeiyoyek
     into: s_4xhn3s2d
     note: "전국법원장 → 전국법원장회의 (2026-12-10 새 단어 감지 중복, 사용자 승인)"
+  - action: merge
+    subject: s_zxtox5pw
+    into: s_fjor6zyf
+    note: "수출통제법 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_x6rngg5k
+    into: s_fjor6zyf
+    note: "반도체 수출통제법 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_rpb6b2rh
+    into: s_fjor6zyf
+    note: "반도체 수출규제 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_rygxqvfn
+    into: s_fjor6zyf
+    note: "수출통제 강화법 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_npcmunhe
+    into: s_fjor6zyf
+    note: "대중국 AI 반도체 수출 통제 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_gsbokkv7
+    into: s_fjor6zyf
+    note: "대중 칩통제법 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_khrhptvd
+    into: s_fjor6zyf
+    note: "반도체통제법 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_y7ufobky
+    into: s_fjor6zyf
+    note: "칩통제법 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_aoegvgnz
+    into: s_yoa6yilt
+    note: "무역휴전 → 미중 무역휴전 (같은 사건, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_uojdmzxb
+    into: s_fjor6zyf
+    note: "반도체 규제법안 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
