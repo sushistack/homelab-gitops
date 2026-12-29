@@ -86,8 +86,10 @@ spec:
               persistentVolumeClaim:
                 claimName: vignal-data
             - name: config
-              configMap:
-                name: vignal-config
+              projected:   # two ConfigMaps in one /config (2026-12-29): together they neared the 1 MiB limit of one
+                sources:
+                  - configMap: { name: vignal-config }
+                  - configMap: { name: vignal-topics }
             - name: tmp
               emptyDir:
                 sizeLimit: 6Gi   # DB 두 벌(각 약 0.9Gi) + 실행 중 WAL

@@ -6014,6 +6014,339 @@ channels:
   - channel_id: UCU5Bngb-griCg_96ZXpXOgg
     topic: web-drama
     note: "정서불안 김햄찌 · politics → web-drama (2026-12-29 2차 점검, 제목 확인, claude)"
+  - channel_id: UCWdrj1tZIr9WYpQedCi2yYg
+    topic: anime
+    note: "루피덕후 · game → anime (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCrj7CWIm1UvoeRM6kXld74g
+    topic: beauty-life
+    note: "된다Doenda · education → beauty-life (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCqvuYT-sSb3heg7fdp731-w
+    topic: beauty-life
+    note: "한쌤TV · living → beauty-life (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC2BQFKumhNvH31LLMnr7KoQ
+    topic: beauty-life
+    note: "김윤 Yoon2K · music → beauty-life (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UClQyCCKyZkwGzegMAJy6XEw
+    topic: beauty-life
+    note: "강메루 kangmeru · news → beauty-life (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCNjG_3pIuyhchH0rZSQdMww
+    topic: cars
+    note: "대발이랑 안전운전 · real-estate → cars (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCFqNw3d9vqbMl7shBUjK8pw
+    topic: celeb
+    note: "연예뉴스_TV1 · news → celeb (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCccvLqqFIIMIC7OqKUe3Z8Q
+    topic: celeb
+    note: "함은정 · news → celeb (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCw7yRqEtg39mNy2EfJCz7mg
+    topic: celeb
+    note: "백봉기티븨 BBGtv · travel → celeb (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC1LWbxc3tNlZvtN7Rz5ag0Q
+    topic: cooking
+    note: "랄라의살림기록 · beauty-life → cooking (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCYaR6mBObxUBE6D5M_XEx2A
+    topic: cooking
+    note: "건강정보 TV · fitness → cooking (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCCCKyCfqmRyPVT-1tRSHw2A
+    topic: cooking
+    note: "건강10초 · fitness → cooking (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC5K79DsObA2Zqz109HcrwSA
+    topic: cooking
+    note: "메일Mail Cook연구소 · tech → cooking (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCYACPSk6AewCzGHFaTBgdCA
+    topic: cooking
+    note: "요미쿡 Yummy Cook · vlog → cooking (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCRdMRndxhmWcpLNKosr06Jg
+    topic: cooking
+    note: "연홈 yeonhome · vlog → cooking (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC1_LQyQ5pDqHH3QE9NpiBpg
+    topic: economy
+    note: "윤춘모교수의 행복한 세상 · education → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCr99Lzknlp05Fwf8caGHjsg
+    topic: economy
+    note: "실버튼튼 · fitness → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCDYlPDa-9A2y_VO7GK6MTsA
+    topic: economy
+    note: "코 앞의 경제 (자산 방어 전략) · game → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UChA3dQal5xPt15cwPEsh2sg
+    topic: economy
+    note: "비트코인거래소사용법 · tech → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCKkRLiHw0uJ9R0MvzPLIVoA
+    topic: economy
+    note: "코인구조대 · tech → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCCv74U2BUFUL2Jgwnd9iG_A
+    topic: economy
+    note: "에버그린 Evergreen · tech → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCRFfharRb6m_8RbjDrH8D8g
+    topic: economy
+    note: "바이비트 사용법 · tech → economy (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCrhsqLBUMK8q72wLK-t9D1w
+    topic: education
+    note: "최성운의 사고실험 · music → education (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCAtz75SqWRqRrn6kclKdiBg
+    topic: education
+    note: "삼성언론재단 · news → education (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCQDNLKX2ZPW-ovRtErMXvJQ
+    topic: education
+    note: "아동 전문가들의 육아토크 아육톡 : · vlog → education (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCzDwRo3XkLgfPRgLQF3ilkA
+    topic: fashion
+    note: "만두의 옷장 · mukbang → fashion (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCOcC03WTSNOCoAkCDide6jA
+    topic: fitness
+    note: "이택민 레슨중 · music → fitness (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCsFfz8N75xDwoT-7zqfpH5g
+    topic: sports
+    note: "백성열 · politics → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCNnBtT5wnRCYLiZ3d4pdWZA
+    topic: game
+    note: "쭈굴팡 · anime → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCHJOXV-vyDtKK6iF1c5xSeg
+    topic: game
+    note: "바이낸스 선물거래 방법 · economy → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC6xWZn2suKPqAQkidOiMeHg
+    topic: game
+    note: "에렌디라 · issue → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCp6Qsw4FxLJHeAVU27-8ExQ
+    topic: game
+    note: "하이슈 · issue → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCfE_3eL2D9VB7nF1ZChZkzA
+    topic: game
+    note: "히 상병 · news → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCtJpqaQ0XAmX5uYZ48crOdQ
+    topic: game
+    note: "모아요 · web-drama → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCAmbKzSrw3pYKlu38hj_xlQ
+    topic: game
+    note: "0삽살개0 · web-drama → game (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC47fc5gC9v0fZbzESUErBWg
+    topic: movie-review
+    note: "중국어 맛집 엘리네 · education → movie-review (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCaQgjkAJDuahKTB31isbH6A
+    topic: movie-review
+    note: "내해남 · vlog → movie-review (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCMyZTXtkHYpOFlX4cLMrwmw
+    topic: mukbang
+    note: "뭐하냐 · game → mukbang (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC0905YjG4vZcKEhc9cJGHbw
+    topic: mukbang
+    note: "다ᅩ뜨 · news → mukbang (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCuzivGhgSXRTbQUTbx6IUIg
+    topic: mukbang
+    note: "유쿡 · web-drama → mukbang (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCWYFmqYrYyLdyuExjDuBn3Q
+    topic: mukbang
+    note: "쇼츠클립 · web-drama → mukbang (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCH_fE0pUV4yOVssP0RfqeZA
+    topic: music
+    note: "한국우쿨렐레교육협회 · education → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCBBtcz23oi3SXoIr4Gui9EQ
+    topic: music
+    note: "같이발성 · education → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCyXejStyw7VrXNdYVfGvTLw
+    topic: music
+    note: "에녹이가취미로발음하는채널 · education → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCpLketeRauEYjtuo0Zh13ZA
+    topic: music
+    note: "HipShuffle Korea · fitness → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC1CJvCb5_NLK0AT_aEZ8qLg
+    topic: music
+    note: "류현준 official · sports → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCeoT_eWmYP5h7m4cjNjZ4Mw
+    topic: music
+    note: "전유진감성트롯유진1010 · sports → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC3_tJVnWvyjEnRDL7g2zMqw
+    topic: music
+    note: "Saree McIntosh - 새리 · vlog → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UClQLZ6IhugUkyRWjoVKPQVg
+    topic: music
+    note: "Ode Studio Seoul · vlog → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCH_GRHtzVObBWPT9d8qhqsw
+    topic: music
+    note: "머무르 MEOMURU · vlog → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCVBZFDcUMjGk0gFBS6cRXfg
+    topic: music
+    note: "뚱치땅치 Fingerstylish · vlog → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCwk-TaC8rgj7BMzxY3Zu4UQ
+    topic: music
+    note: "장재훈 Jaehoon Jang · vlog → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCvK--hbdMSweh6ExmiY4ljA
+    topic: music
+    note: "1분 뮤지컬 · web-drama → music (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC5IRvBJPLTMF4-FhyVmbBbQ
+    topic: mystery
+    note: "림툰_limtoon · anime → mystery (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCbEk7ipcmAx6db6VoOegqpw
+    topic: mystery
+    note: "범굴 · cooking → mystery (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCK9PdJPUyAQy3iQIb7CnnEA
+    topic: mystery
+    note: "금도깨비툰 · movie-review → mystery (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCOQfelmR1U-KykUl7R66OOw
+    topic: news
+    note: "전국공무원노동조합 · education → news (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCIZMo6a5cFr2b7DG328gpDw
+    topic: outdoor
+    note: "들뫼곳간 · living → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCZq3L2-MC_Q2Bbi68ckQF7A
+    topic: outdoor
+    note: "라욘의 낚시일기 · sports → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCmlJS5FQ2Gr2xWhX1h-ygGQ
+    topic: outdoor
+    note: "RAMP · vlog → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCqJF60_Dzg5e1YDmtUIgeSA
+    topic: outdoor
+    note: "빅바디 Bigbody · vlog → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCj7uVJPy5m4SgvwL5p8fsfA
+    topic: outdoor
+    note: "치우했치우Chiwoo Camp · vlog → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC0O51eKTjV-1PS4KGyAwtlA
+    topic: outdoor
+    note: "아빠본능TV · vlog → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC99XVeo7YY8ImdDo6iZ7K7w
+    topic: pets
+    note: "편의점고양이코코(코코패밀리) · mukbang → pets (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC6kOh6PXbc75dYTDSdbkYQA
+    topic: politics
+    note: "민주카톡 · economy → politics (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCOo1TMHUNV0zhBdIo6aN3vg
+    topic: politics
+    note: "장경태TV · real-estate → politics (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCEATH4gbMJuS0u1T8inV-pw
+    topic: real-estate
+    note: "이슈 미식회 · issue → real-estate (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCCBq25TNYFfN-nOJ7S4XrlA
+    topic: real-estate
+    note: "자소채널(임야개발 & 조경) · living → real-estate (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCfN4xUd6rU3crutmjItsYzQ
+    topic: real-estate
+    note: "PHM TV · tech → real-estate (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCD8IanqPZ4awBVBWSB1N2Rw
+    topic: science
+    note: "메타볼스튜디오 · economy → science (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCoYg1ogSvJUNlckBZ2lHVhQ
+    topic: self-dev
+    note: "교보문고 보라 · real-estate → self-dev (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCxCT546pMj4jLcgTFgvXPew
+    topic: self-dev
+    note: "나이듦의 품격 · real-estate → self-dev (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCYpihRVnFtHcNrMIZPAwxbg
+    topic: sports
+    note: "축구친구 · game → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCkl4YH6GVz6QwT-XLXSMw-w
+    topic: sports
+    note: "수호신당구레슨 · music → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCD902zDdQCJSRDh5CPvWbig
+    topic: sports
+    note: "최예지 골프TV · real-estate → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCvtD2WPCqgtG4RBOaz0ci5w
+    topic: sports
+    note: "GKR 지케이알 · tech → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCImqaGskQdEGCMkOjcda-kg
+    topic: sports
+    note: "골신골덕 · travel → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCOCtAtFKN6tphwA_VR7LKuw
+    topic: sports
+    note: "말팡킥 · vlog → sports (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCEtI8QbOcwcCsOFt-kgr2gg
+    topic: tech
+    note: "LG에너지솔루션 [LG Energy Solution] · economy → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCj6n9wBH-xl2lC66ohVlK7A
+    topic: tech
+    note: "Samsung Display · economy → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCNKX-ZuhSKzjxiqsJT_TuVg
+    topic: tech
+    note: "친절한 밴다쌤 · education → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCtLeA3Mss63j1cqDcVCsF5g
+    topic: tech
+    note: "AI쌉파써블 · issue → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCpGckZ8X4J0UJ1yqYqKpLig
+    topic: tech
+    note: "삼성전자 반도체 뉴스룸 · news → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCSkpTOEl_zW6b4Y7M_Prefg
+    topic: tech
+    note: "일잘러 장피엠 · self-dev → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCOdkzcXREGDtubFl6ANxkFA
+    topic: tech
+    note: "마머스 MaMurs · self-dev → tech (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCEQ8N53Qnq5-MFmEwBvI6Xg
+    topic: travel
+    note: "헤어바이무진 / HairbyMujin · beauty-life → travel (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCyQLxSgbcCBEYmXdUaSMUeA
+    topic: travel
+    note: "무리아MuRia · beauty-life → travel (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCnSxZRyyhueEfQ-A6kZTk-w
+    topic: travel
+    note: "윤티피 · cars → travel (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCBc_DlHpenJQGM9cjifVFkw
+    topic: travel
+    note: "갑조네TV · living → travel (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCkmsExq3baemFUcpKB2atQw
+    topic: outdoor
+    note: "산데렐라 san_derella · movie-review → outdoor (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCfDRm9EQCBBR3oxXZuqXcHg
+    topic: travel
+    note: "삐까뚱씨 PKDC · web-drama → travel (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCE8SAlfZT-T8iwa7aOD8vaQ
+    topic: vlog
+    note: "아옳이 · beauty-life → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCGIjeBB5ZLBAhQvDxiZpGmw
+    topic: vlog
+    note: "홀리 holy · beauty-life → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC7buwq_navFjilxdYaGO0xw
+    topic: vlog
+    note: "0zoo 영주 · beauty-life → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCXhx08i15BtvkBMQuQ0C3zA
+    topic: vlog
+    note: "얼굴두개유진 · beauty-life → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCHcY90vjkxjLTVBROTT7TBQ
+    topic: vlog
+    note: "함민서 · beauty-life → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCGloQUvVcQ5UNMcpmyhkW_Q
+    topic: vlog
+    note: "오르막길 · economy → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCKkdtZKeOmWS-dcAak-yWIg
+    topic: vlog
+    note: "Yasmin In Korea · education → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCDclK5IY0nYFaJQKf1aCORw
+    topic: vlog
+    note: "정 미니미 · fashion → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC26QQCGh66xFU_NjhYLwdQQ
+    topic: vlog
+    note: "살빼조DietJo · fitness → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCUXYT0CqvBx1ZysmxSW7EDQ
+    topic: vlog
+    note: "공혁준 RHDGURWNS · fitness → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCUlYGk6Ac1Vcor0ShWjbMQw
+    topic: vlog
+    note: "철없는부부 Chulbubu · fitness → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCY3kO8lmM7QuGcYsfBBzOXg
+    topic: vlog
+    note: "소터플라이 · fitness → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCwiCv-ym6TQhMWhN23jVQkA
+    topic: vlog
+    note: "plaire · game → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCYpiChjgGyPt3WggIPNf29A
+    topic: vlog
+    note: "지니몬JINIMON · news → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCDvazhEPkMkIsDJGZsGw1zQ
+    topic: vlog
+    note: "배라소니 · tech → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC5okSG00MkKrGRtqhOD2L_g
+    topic: vlog
+    note: "랭구티비ranggoo · tech → vlog (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UC0SoPwEH3idvemSDvKaYgGA
+    topic: web-drama
+    note: "달라스튜디오 · fitness → web-drama (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCxNz_Df6xySql3ZY7iDeEiw
+    topic: web-drama
+    note: "한편의 영상소설 · history → web-drama (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCue8W0IVdMt7bZfhTsBKL2A
+    topic: web-drama
+    note: "살림아리 · living → web-drama (2026-12-29 3차, 지난 제목 확인, claude)"
+  - channel_id: UCxLBniSutKslvTxTkPA_PFg
+    topic: web-drama
+    note: "트로트가수 서민희 · music → web-drama (2026-12-29 3차, 지난 제목 확인, claude)"
 videos:
   - video_id: FwccZHAHu3U
     l1: web-drama
@@ -6027,3 +6360,6 @@ videos:
   - video_id: YaiyD6j4tNk
     l1: mukbang
     note: "제이제이Lite '…짬뽕라면? 전 오늘 여기에 눕습니다' · 라면 시식, tech 아님 (2026-12-23, claude)"
+  - video_id: B9G_gDQkFro
+    l1: fitness
+    note: "꽉TV '마운자로보다 더 강력한 약이 나왔다' · 비만약 소개인데 tech (2026-12-29 사용자 질문에서 발견, claude)"
