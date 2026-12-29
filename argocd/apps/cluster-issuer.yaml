@@ -16,6 +16,8 @@ spec:
     repoURL: https://github.com/sushistack/homelab-gitops.git
     targetRevision: HEAD
     path: infra/cluster-issuer
+    plugin:  # explicit: auto-discovery falls back to plain kustomize when the CMP times out (unrendered ${SECRET:*})
+      name: render-v1.0
   destination:
     server: https://kubernetes.default.svc
     namespace: cert-manager   # ClusterIssuer is cluster-scoped; the ACME solver secret resolves here
