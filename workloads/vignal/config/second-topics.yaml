@@ -824,3 +824,6 @@ channels:
   - channel_id: UCCLD41Qs7YnqLsXhWjkX8qQ
     topic_2: web-drama
     note: "일상·브이로그 + 코미디·예능 (2026-12-29 최근 30일 제목 확인, claude)"
+  - channel_id: UCv3mfz9gg35cBOT2yNc1P_Q
+    topic_2: cooking
+    note: "살림·리빙 + 요리 (2026-12-29 최근 30일 제목 확인, claude)"

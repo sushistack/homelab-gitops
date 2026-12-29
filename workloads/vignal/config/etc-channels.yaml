@@ -1,0 +1,283 @@
+# vignal 기타 분야 (2026-12-29). 맞는 분야가 없는 채널(점술, 설교·법문 등)과 그 영상을 발행할 때 기타(etc)로 낸다.
+# 최근 제목으로 확인한 것만 넣는다. 찬양·CCM 은 음악, 종교 언론은 뉴스, 사찰 여행은 여행에 둔다.
+# topics.yaml 에 etc 를 넣지 않는다 (분류 모델이 애매한 영상을 모두 기타로 보낸다).
+# 이 저장소는 공개라 채널 이름은 적지 않는다. 이 파일을 모르는 이전 이미지는 무시한다.
+channels:
+  - channel_id: UC-8TLqxxOwACWkCXhMWYFoQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC-FXy3Lg9Gm84xIoAxUBjgg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC-SsCweblwxALNIMkoHCiPQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC-Uhq4ABtd13Td032FHMFVQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC-m-CWIgM2fFPTrmbUSscrw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC0BS01g1Wm1ChEeaT1HE8ow
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC0asDkei6mvw2YXcq6had8g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC0djSp-1qCyj3EM_c5g8PNg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC0oGlKrGoT4pEj2rLL1wZpA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC0sKd8rAwhUqOwnxBf_FOLg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC1DvxzxiCKx7WCyISrhwPeg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC1Plw1X_HQ1AJX14-NMkQhg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC1d1JHGuJxSe0quoN6v345A
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC2p947D46OP_nZ0yu_GtUnw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC32IOisFxLTONS6edpJWWkA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC49bEUi1y44Yf5HCqeJo5FQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC4bbeipO3PFwAH4Osu2Rfuw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC4vixRMoeQGcjGvJWcYLKxQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC5AVL9zsZy6xkZcuJNw-xDg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC5P1v3rL5N8lu6JqXSIeByg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC5YHB-c4TAbEc35nYYhNb-Q
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC5aHQoU3oYqhe-9AqElUEww
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC7E-tCoV9fumM_da6ChBzgg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC7gfGuKn0iY47h_3nt9NGWg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC8N0_kO0ja3J0pbJGqvyfDQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC8znMQduwY02G7Y4iBfO_fw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC9IJmU2dp_fi_W4iyzEkeeg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC9nG1WmqwDdOe8A_5gBxMRg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC9o3U4KCa451pdKq83C-Vvw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UC9pqnztZBUTADtN3_7t5h7g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCAAzQVrDX8kZnptq-QnqwSg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCAIPhZSFIEJ0ceCkr2ZdPkg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCB8GtWm-5xKmIeh9ssIDyBA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCBEfwo1PDrZbvBLmAHiMGgw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCBZb1WwKAjTP8HseLRlksoQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCBvpXfc2GY6LZnnKmoy-JMQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCC2IBOytsu3ovkwmIUn3d8Q
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCC4R2T8oBcqSO0qyu91Rgzg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCD4krBkd3S4NSIOSPgucxpg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCDGuwYNlT8wBmMZresvB1YQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCE3oEDjGupLCLtZ_NStWygw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCEkyfybIGnHwiCjGO19VjuA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCEpw8ILQDGKvtl3IxKdeM0Q
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCEv9BH5M3IKbgHEFL5urb8g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCFedtwqkwPCAI5oh1XO2NHA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCFfQEbxMgi8OCJfs2XP2DPw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCFpKyPNPndHR6Zu8yjytZEg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCFyPBnOts3MuZ37JGTq7IPg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCG0OR-luty_FsqE7D7oeJGw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCGBJpKc4WXUUwSq1DoCl4lw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCH6gj64ilYvsCUvrKy0QBNw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCHFR84nup5zCrmM384wbBDQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCHe8RB1qKEUULDuTJINu-9g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCIDakRwtZhk29JK2STygn5w
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCJ_b0m9H3VQq-wMgEVTBeZQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCJc0AUs6kbwzy23DGyERahg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCKKIJZpEm8lF_RCVXMHVIVA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCKRsZQSkFrS3TrtPZ_nsfXA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCKf5rbWhaLjnRmIzVQvBTyQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCLQEOx2_Utf3sqXLescmh2Q
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCLbOYoltlCD0LN06fSwKTsQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCLs5vaVleurw4zQPyBubdPA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCLyHZ5D8FJ5r9M9Tju5SsJA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCMqsPR3RFYP2L7iLeMQhUDQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCNWXQRJSSY-hYMC_z7ddfDw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCNcD5SlfjOVvl4uxaCox1kA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCOBV3sxGVoBTVAeS3z3CKSw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCOSJRrtx0Gq5Y_SGRRz-3jA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCOf1YTicu1WUtffjThah6dQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCOmWH8ModRi_KK0M7hYc0xA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCP2p32Gz20PLa1-5itufwqA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCPi3-1DWLuZfu8TUWN-8f0A
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCQg_Y9uQBKfC-CCBMdksrVw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCQggkFMilrUb8ru2Uu5kOxA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCQq8i4cIllrsAxzZDXlHX9g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCRI2oUviOl_qv5yZWuXzDPw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCRV_YQNDlj-OPKJutlWJPYA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCRcUcQxPbgb6Z8ZeUeCPWWg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCRf7Duoz-kvpB7yKBDJHCfg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCRv5biV9lv-yImBR3tj0dIA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCRx3dwAqDSsCFvZx37ocyRw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCSkShe7xgan4IIMf799euhg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCSlkvbG4ze4aRHRGY9K1kTg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCTAg4UgHGeT1HKj8rQt76XQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCTasOwow_gw2e3MCB2vkXEw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCTleh456GChX4bbmHXbkDwA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCTwQ9iAIojmsw_mFlYj54SA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCUT6QLUNgJ764bHq54Eapeg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCUTS7_mnFAJI3g-sKZVS0Jg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCV5jzEeY_Z_GHcVLwVyY4aw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCVtOyY7qAWy8Lpc0L1FVTFQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCX3eXHFxWmVFLTSegK9SdLQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCXBMRS14cCbC7ZYNgt-Kuag
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCYG-lSA8ncFAbBZFJ7Dde9A
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCZTsJqPjKdkdSv7ghkexmmA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCa8wnCd7PgB5ohcxwnl5zXw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCa9GtW6feedZ8EeNpoYRYdA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCaNr2zmijVMmGdWmnppCIjg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCbPMLKzSCNeEhRy786Iyl-w
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCbpMN5MpTr3r0Ip1UN04nRw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCcQlSfBOTONfcCYG65AIIJQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCcxtuvt27KKGPOk82ywIOxg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCdZ2Bja2PeXWul_r88E9p-g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCdacdEjPCECoEMn8A4LrJqg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCeMPgo_YXIH58JVYlurURoQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCiD4gFQERCZtUCSieVUuDFg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCiHSecS0lgiyhdauJnumXzg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCiOlEit-GxhNmtlTeWL0FIw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCit_z7USCN4WeSSNbyLCBmA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCjLNYkFf9litvp6oYj6XgiQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCjbLLe1sLRIqzh5YPqnOFiA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCjmKSobSx_ydVdwik_pEaag
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCk9nXMCHaKKjEV3waM5327g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCkZT_XwotpM3D9JXQELcKKw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCkx7GfmRA5AvH1UmcLhN0dw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCl0-6OJUDhsmAuK2mXvz2cg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCle6bwEyXqckJMaai9BrxCw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UClhZujXse9vlOhEC0iCW12w
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCm9_2M7vqqMn_Xt0dN8IbEQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCmY0EWFQgdsRpQNNUGXfjhw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCmpiTmeMBPnaK6JAS12pe7w
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCnBhuf6L39wDn4e1Am9bPGw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCqCqf21juyyL_8peGs2CWGg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCr0Rr6fMCeobsY_ntkcw0kw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCr8I490PHdlw4hM0kfVlTHw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCrMBLGzYhQBnB5eq00VMV0g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCrZxdF-Cb4fYoQHMjQuPFDg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCsIAuv29LejTMQJZcCHPb1g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCtNNsMHiWhAqt3ojGE8YKaA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCv8fa_cRRKbshJpjughv1XQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCw6ItG8wmIvpBRx_FSWYX7g
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCx-zIUgOFiq-OFBh4YlDR-A
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCxFohOTbYm0KpjF9krPp9zA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCy-iyBvtLsdYNWi_309NHzw
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCyjyfEkAg3gNJ-rKVN-P_KA
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCz91gsVzc31VsJLunLF5LVg
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCzWYpokwcpsQDHYKMFybpvQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCzg8sZeTsD82uggjc0B6igQ
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
+  - channel_id: UCzgnlRv6UBwhqEMlW5oxd9Q
+    note: "맞는 분야 없음 (2026-12-29 최근 제목 확인, claude)"
