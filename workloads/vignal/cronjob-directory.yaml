@@ -89,8 +89,10 @@ spec:
                   mountPath: /tmp
           volumes:
             - name: config
-              configMap:
-                name: vignal-config
+              projected:   # two ConfigMaps in one /config (2026-12-29): together they neared the 1 MiB limit of one
+                sources:
+                  - configMap: { name: vignal-config }
+                  - configMap: { name: vignal-topics }
             - name: tmp
               emptyDir: {}
 ---
@@ -180,7 +182,9 @@ spec:
                   mountPath: /tmp
           volumes:
             - name: config
-              configMap:
-                name: vignal-config
+              projected:   # two ConfigMaps in one /config (2026-12-29): together they neared the 1 MiB limit of one
+                sources:
+                  - configMap: { name: vignal-config }
+                  - configMap: { name: vignal-topics }
             - name: tmp
               emptyDir: {}
