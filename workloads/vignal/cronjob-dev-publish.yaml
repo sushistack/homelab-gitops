@@ -72,7 +72,7 @@ spec:
                   drop: ["ALL"]
           containers:
             - name: vignal
-              image: ghcr.io/sushistack/vignal@sha256:53c9f8b8f93ec6ebdb80863ee38e8b688c8b7601df2391d62b570067ce1ed30d   # sha-79b1513 (dev 2026-12-29: subject score in subjects/{id}.json)
+              image: ghcr.io/sushistack/vignal@sha256:78b130b4275a94c97dc1e52adedad565f569577a58a3a278fb4164fb80db60b9   # sha-74cd09e (dev 2026-12-29: subject score + its hit channels)
               args: ["publish-dev"]
               env:
                 - name: TZ
