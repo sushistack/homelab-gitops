@@ -142,7 +142,7 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:41caa4e7ca6d24d0806d4ddababa5b2cbebbc4d0342df8f6caf78a4c9b12edd4   # sha-cbb00ca (main 2026-12-29 release #548: thumbnail comparisons read one model's tags; feed_values code, off; push shadow counts by publish time)
+    image: ghcr.io/sushistack/vignal@sha256:a608f0ddbf14fea200727333ed7f1ff2d8f8cd48185ead3ee9f526d70fe0b314   # sha-6ab4175 (main 2026-12-29 #575: tag stage asks the topic hints once per topic, 20 min -> 1.5 min on a prod copy; stage timing logs)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
