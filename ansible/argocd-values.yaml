@@ -18,10 +18,17 @@
 # falls back to built-in kustomize for all workloads.
 
 repoServer:
+  # CPU requests on both containers: with none, CI runners on the same node starve rendering past its 60s deadline.
+  resources:
+    requests:
+      cpu: 250m
   extraContainers:
     - name: cmp-render
       image: quay.io/argoproj/argocd:v3.6.6   # reuse the argocd image: kustomize + argocd-cmp-server present, no custom build
       command: ["/var/run/argocd/argocd-cmp-server"]
+      resources:
+        requests:
+          cpu: 250m
       env:
         - name: RENDER_TOKENS
           value: /render/tokens/tokens.env
