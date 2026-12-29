@@ -29,6 +29,13 @@ this doc stays inside the public-repo exposure gate — same convention as
   comments yet are mandatory. A not-yet-hard-refreshed app shows `Synced` from
   cache and only blows up on the next poll — latent landmine.
 
+- **Every rendered Application must name the plugin (`source.plugin.name:
+  render-v1.0`).** With auto-discovery, a CMP timeout during type detection makes
+  ArgoCD fall back to plain kustomize and deploy the raw `${SECRET:*}` text
+  (2026-12-29: komga + suwayomi 404 for 10 min while CI loaded the repo-server's
+  node). Named, a timeout is a render error and the live objects stay.
+  Recovery: hard-refresh the affected app.
+
 - **Never bulk-recreate `argocd-render-tokens` from a local `tokens.env`.** If
   the local file is a partial copy, `create secret --from-file=... | apply`
   silently drops the missing keys → every app referencing them breaks as above
