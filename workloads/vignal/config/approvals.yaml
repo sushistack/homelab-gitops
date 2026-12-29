@@ -3308,3 +3308,7 @@ subjects:
     subject: s_aoegvgnz
     into: s_yoa6yilt
     note: "무역휴전 → 미중 무역휴전 (같은 사건, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_uojdmzxb
+    into: s_fjor6zyf
+    note: "반도체 규제법안 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
