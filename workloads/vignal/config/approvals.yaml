@@ -3312,3 +3312,139 @@ subjects:
     subject: s_uojdmzxb
     into: s_fjor6zyf
     note: "반도체 규제법안 → 대중국 반도체 수출 통제법 (같은 법안, 2026-12-29 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_mtkhfgqj
+    into: s_s6pt3tsh
+    note: "클링 → Kling (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_4wxhzuvo
+    into: s_umutosro
+    note: "Claude Code → 클로드 코드 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_i7ay5jcr
+    into: s_jhkyeaeg
+    note: "Temu → 테무 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_l552uxw2
+    into: s_qqhkfhma
+    note: "에고라이트 → Ego Lite (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_zdgtol2z
+    into: s_u54kkvld
+    note: "클로드AI → Claude (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_hqnm6c3k
+    into: s_7jpcmrnr
+    note: "Newtake → 뉴테이크 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_367sdpg2
+    into: s_tzflcfwi
+    note: "챗지피티 → 챗GPT (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_b5ste3th
+    into: s_5zydi4rk
+    note: "이븐 리얼리티 G2 → 이븐 리얼리티스 G2 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_pssz2yje
+    into: s_5zydi4rk
+    note: "Even Realities G2 → 이븐 리얼리티스 G2 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_gqepph23
+    into: s_pvg4tmbv
+    note: "현대 팰리세이드 → 팰리세이드 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_hludgoyd
+    into: s_ansnid6u
+    note: "Grok → 그록 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ejixdalk
+    into: s_ikgqb7ps
+    note: "아이폰 18 Pro → 아이폰 18 프로 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_2buwqoz3
+    into: s_hntnvz66
+    note: "Muse → 뮤즈 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_vomce33m
+    into: s_tf75agii
+    note: "메르세데스-벤츠 S클래스 → 벤츠 S-클래스 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_rdpo6jwr
+    into: s_vgd7jqao
+    note: "Seedance → 시댄스 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_blxpidyo
+    into: s_53rpd57d
+    note: "Figma → 피그마 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_vzndkhr3
+    into: s_qf5tmquq
+    note: "Google Flow → 구글 플로우 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_6dnol2ce
+    into: s_gzqyopfb
+    note: "드리미나 → Dreamina (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_j6du7rfe
+    into: s_mowdwize
+    note: "DJI 로모 P2 → DJI ROMO P2 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_nxkqtrge
+    into: s_lx7mlyjf
+    note: "Astra → 아스트라 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_qszizruw
+    into: s_nl2h55pu
+    note: "SUNO AI → Suno (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ydclkpty
+    into: s_nl2h55pu
+    note: "수노AI → Suno (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_54thptnq
+    into: s_puzn4yu4
+    note: "Aside → 어사이드 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_u2dai6pl
+    into: s_vygtnpgb
+    note: "플레이스테이션 포털 → 플레이스테이션 포탈 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_3rutqmf2
+    into: s_mb54do2h
+    note: "Pickle → 피클 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_njplju3c
+    into: s_wldfcz6d
+    note: "CapCut → 캡컷 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_5ijf64m7
+    into: s_p7vb2b7i
+    note: "나노바나나 3 → Nano Banana 3 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_zm3622j2
+    into: s_uv3dyu2r
+    note: "GPT 6.3 아스트라 → GPT-6.3 Astra (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_6exq3lwm
+    into: s_jg4symyn
+    note: "Skydive → 스카이다이브 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_tba6uxyg
+    into: s_fqkdorig
+    note: "Kling 4.5 → 클링 4.5 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_bczwjjkw
+    into: s_bfp22wzg
+    note: "클로드 오퍼스 → 클로드 Opus (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_arl6pdxm
+    into: s_lbg6fv36
+    note: "Astra 6.3 → 아스트라 6.3 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_s472aic3
+    into: s_siwv6yom
+    note: "뮤즈 비디오 2 → Muse Video 2 (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_uhcelsev
+    into: s_ucd64w34
+    note: "GPT 에이다 → GPT-Ada (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
