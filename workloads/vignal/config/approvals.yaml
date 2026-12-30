@@ -3448,3 +3448,483 @@ subjects:
     subject: s_uhcelsev
     into: s_ucd64w34
     note: "GPT 에이다 → GPT-Ada (같은 제품, 2026-12-30 제목 확인, 사용자 승인)"
+  - action: merge
+    subject: s_h3ppivml
+    into: s_y5jsgqvy
+    note: "롤 → 리그 오브 레전드 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_z4btxlei
+    into: s_y5jsgqvy
+    note: "리그오브레드전드 → 리그 오브 레전드 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_sivrgmqj
+    into: s_jmobgv6m
+    note: "MLB 더 쇼 26 → MLB The Show 26 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_vrcu2pzk
+    into: s_zv5chziq
+    note: "니케 → 승리의 여신: 니케 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_4zs4w5go
+    into: s_thbwbwz2
+    note: "Path of Exile 2 → 패스 오브 엑자일 2 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_iskbuu6t
+    into: s_z53imi5g
+    note: "99-Nights-in-the-Forest → 99 나이트 인 더 포레스트 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_43auyjpr
+    into: s_oy3y3hss
+    note: "뱀파이어 서바이버즈 → 뱀파이어 서바이벌 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_4qsmtsqb
+    into: s_nwhhswom
+    note: "TXT → 투모로우바이투게더 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_kdfjgjdk
+    into: s_lrdus5i5
+    note: "앤스로픽 → 앤트로픽 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xd5takrd
+    into: s_fcz6kcsv
+    note: "어벤저스: 둠스데이 → 어벤져스: 둠스데이 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ejou4yx2
+    into: s_5ngded4p
+    note: "6.25 한국전쟁 → 6.25 전쟁 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_5eslyrb7
+    into: s_e6gd6mln
+    note: "NAVER → 네이버 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_dkzkhhsu
+    into: s_addopm5k
+    note: "토트넘 홋스퍼 → 토트넘 홋스퍼 FC (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_tisdt4bf
+    into: s_yck44lhq
+    note: "맨유 → 맨체스터 유나이티드 FC (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_qkm43cww
+    into: s_gqjju5gq
+    note: "부산시 → 부산 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_qp37df76
+    into: s_odk35d5z
+    note: "SM엔터테인먼트 → 에스엠 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_bg34ch25
+    into: s_odk35d5z
+    note: "에스엠엔터테인먼트 → 에스엠 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_4p7xxntd
+    into: s_bsccwdos
+    note: "BESTie → 베스티 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_wxvrmbhz
+    into: s_rnkb2giq
+    note: "인테르나치오날레 밀라노 → 인터 밀란 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ebfqb2su
+    into: s_z77rzokr
+    note: "인천 유나이티드 FC → 인천 유나이티드 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xewifyxh
+    into: s_hhnoie5m
+    note: "Project Zomboid → 프로젝트 좀보이드 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_7xkfhkib
+    into: s_oyu2gy5h
+    note: "DokeV → 도깨비 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_f3px54w5
+    into: s_ice3gwwv
+    note: "LG 세이커스 → 창원 LG 세이커스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ueimdqdk
+    into: s_w6ma7nmr
+    note: "푸틴 → 블라디미르 푸틴 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_wsua4nww
+    into: s_lnua4hew
+    note: "맨시티 → 맨체스터 시티 FC (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_aebj5kjr
+    into: s_oflhwgwj
+    note: "삼성SDS → 삼성에스디에스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_un6d3xst
+    into: s_mhwd6tfo
+    note: "FC 바이에른 뮌헨 → 바이에른 뮌헨 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_b3adnjcy
+    into: s_bhieff2c
+    note: "비니시우스 → 비니시우스 주니오르 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_gn7pladn
+    into: s_bq72taxr
+    note: "올데프 → 올데이프로젝트 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_yay4dtlf
+    into: s_tbqzqksr
+    note: "에이치엘비 → HLB (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xjtxc6z5
+    into: s_3iqzcmlr
+    note: "LG씨엔에스 → LG CNS (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_6e6xsngu
+    into: s_dmihdpc4
+    note: "VR챗 → VR CHAT (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ajismu5u
+    into: s_4prflnvt
+    note: "마벨 테크놀로지 → 마벨 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ahcjk4bt
+    into: s_lr4nr2bi
+    note: "POSCO홀딩스 → 포스코홀딩스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_oewtrvao
+    into: s_kfopw2dp
+    note: "샘 알트먼 → 샘 올트먼 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_fbenx64f
+    into: s_kfopw2dp
+    note: "샘 알트만 → 샘 올트먼 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_2tonhopz
+    into: s_7cnn6473
+    note: "Escape from Tarkov → 이스케이프 프롬 타르코프 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_jpnbpvhf
+    into: s_pdc3vlro
+    note: "아이쇼스피드 → 아이스쇼스피드 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_fgy22gp6
+    into: s_cqigr4pe
+    note: "시간의 오카리나 → 젤다의 전설 시간의 오카리나 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_7sbrjas6
+    into: s_5fvua7nf
+    note: "도올 김용옥 → 김용옥 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_upzqaefx
+    into: s_ajl4ecs3
+    note: "듄 3 → 듄: 파트3 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_z5wcjkta
+    into: s_offvzwdj
+    note: "HYROX → 하이록스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_745mz35m
+    into: s_wcobskcz
+    note: "제프리 힌튼 → 제프리 힌턴 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_rxgwl4xo
+    into: s_5z245dc6
+    note: "포항시 → 포항 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ft3diuap
+    into: s_7ojpm5sd
+    note: "증안펀드 → 증권시장안정펀드 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_eddf63in
+    into: s_hq4oddv7
+    note: "협착증 → 척추관 협착증 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_mufezeth
+    into: s_hq4oddv7
+    note: "척추협착증 → 척추관 협착증 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ag4ltuw2
+    into: s_5akghq5v
+    note: "청주시 → 청주 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_lenci35y
+    into: s_j3bm5qcg
+    note: "홍성군 → 홍성 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_dgu4o2sm
+    into: s_ep3l2tvn
+    note: "달걀 → 계란 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_2lvuzlyb
+    into: s_yr4ng7lt
+    note: "스시 → 초밥 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_hpxab3bj
+    into: s_tmn7shkq
+    note: "구미시 → 구미 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xu3vyhrv
+    into: s_cbsosnle
+    note: "과일찹쌀떡 → 과일 모찌 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xcaxi3cz
+    into: s_6hgexc32
+    note: "랍스타 → 랍스터 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_5euzjgg4
+    into: s_3gvw3ord
+    note: "스마트글래스 → 스마트안경 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_6p7afgtq
+    into: s_3gvw3ord
+    note: "스마트 글라스 → 스마트안경 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_kvvpy5l3
+    into: s_crqdvm2c
+    note: "압구정현대아파트 → 압구정 현대 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_kqipcnzt
+    into: s_eto5ctey
+    note: "생산자물가 → 생산자물가지수 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_4tlkgujp
+    into: s_eto5ctey
+    note: "PPI → 생산자물가지수 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_65nmtaip
+    into: s_rghz56om
+    note: "제네시스 네오룬 → 네오룬 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_elslc5e6
+    into: s_ijmrjoaz
+    note: "Asia Artist Awards → 아시아 아티스트 어워즈 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_msqrcs7e
+    into: s_q4ar5ov6
+    note: "영동군 → 영동 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_zroc4zrt
+    into: s_kxgscdz2
+    note: "헌터×헌터 → 헌터X헌터 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_yt2y6osd
+    into: s_iz2hazfw
+    note: "엑스러브 → XLOV (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_pco5pidn
+    into: s_uytdhslk
+    note: "양도세 → 양도소득세 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_cbgi2oz5
+    into: s_elf3aj56
+    note: "쌀밥 → 흰쌀밥 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_rkeendyd
+    into: s_yuddn755
+    note: "올리브유 → 올리브오일 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_zerzlocg
+    into: s_z2bbhu6p
+    note: "옥연지 송해공원 → 송해공원 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_led45zri
+    into: s_2prcrpx7
+    note: "Slay the Spire 2 → 슬레이 더 스파이어 2 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_n6gtly5s
+    into: s_wiet2cbc
+    note: "Moonsweepers → 문 스위퍼스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_sgto2jw4
+    into: s_v4ypc45e
+    note: "소고기뭇국 → 소고기무국 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_crhcrdta
+    into: s_xigzqegw
+    note: "정읍시 → 정읍 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_od3lscdn
+    into: s_cj4bpjws
+    note: "제천시 → 제천 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_x3iswybi
+    into: s_vc3bxhw6
+    note: "대구광역시 → 대구 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_vvw4zt63
+    into: s_gsxqt3tj
+    note: "포체티노 → 마우리시오 포체티노 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_zu2ffhar
+    into: s_svkszahr
+    note: "오징어국 → 오징어무국 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_lezka7p2
+    into: s_gz7ls5sb
+    note: "비비큐 → BBQ (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_nli4bzfe
+    into: s_e5lwojmu
+    note: "LNGSHOT → 롱샷 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_z3ftxleu
+    into: s_lw5f77vn
+    note: "굴착기 → 굴삭기 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_e4dcpxwj
+    into: s_6ejfdytx
+    note: "izna → 이즈나 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_65dnmoar
+    into: s_lesjq76y
+    note: "사레레 → 사이드 레터럴 레이즈 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_cfp4t5sq
+    into: s_ed7dveyv
+    note: "원랜디 → 원피스 랜덤 디펜스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_qnsfp5d2
+    into: s_vvos7mjq
+    note: "니콜로 마키아벨리 → 마키아벨리 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_kb3vvdb5
+    into: s_tn35zq6c
+    note: "포터블 모니터 → 휴대용 모니터 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ov6p6cry
+    into: s_uvdu6mje
+    note: "PCE → 개인소비지출 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_7hfuy47d
+    into: s_5umodhjh
+    note: "슈베르트 → 프란츠 슈베르트 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_mci6y2st
+    into: s_yvqrm42p
+    note: "ForgeTax → 포지택스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_fvka2mg2
+    into: s_znaznpwm
+    note: "FIFA U-17 월드컵 → U-17 월드컵 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_y5uyjy27
+    into: s_sslsvucx
+    note: "농심배 → 농심신라면배 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_cpynmsre
+    into: s_hxrv5k7y
+    note: "산타 → 산타클로스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_urpb2jxf
+    into: s_6cmlmxhp
+    note: "벤투 → 파울루 벤투 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_i7ofxehd
+    into: s_fml6qe6w
+    note: "사토시 나카모토 → 나카모토 사토시 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xk3wpq4j
+    into: s_5fiun6kl
+    note: "살림남 → 살림하는 남자들 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_s2zvfceo
+    into: s_eztqtyib
+    note: "우마무스메 → 우마무스메 프리티 더비 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_lum7ahri
+    into: s_4zoa3lcc
+    note: "JP모건 헬스케어 컨퍼런스 → JP모건 헬스케어 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_nlbuvsy5
+    into: s_n3pp3ndo
+    note: "알콜중독 → 알코올 중독 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_hm6qclgz
+    into: s_l3gljrer
+    note: "하이신 → Haishin (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_epoizwn7
+    into: s_zozdoqrd
+    note: "자율신경 실조 → 자율신경실조증 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_jhrqlz7p
+    into: s_yjkxux2x
+    note: "인천광역시 → 인천 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_btpzgiys
+    into: s_5bg64t4c
+    note: "기아 모닝 → 모닝 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_onhekbfg
+    into: s_ubgbx3i6
+    note: "Goshiwon → 고시원 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_6tiesdmo
+    into: s_462tx7in
+    note: "PUKEY GODDESS SHOT TRICK → 퓨키 가디스 샷 트릭 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_gy6456en
+    into: s_km4qwpji
+    note: "숏츠드라마 → 쇼츠 드라마 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_nm4oe46o
+    into: s_axtmejek
+    note: "동짓날 → 동지 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_f4rx7njt
+    into: s_zs5uyzno
+    note: "소셜연금 → 미국소셜연금 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_7lf6evhw
+    into: s_e4nn24r7
+    note: "끝나지않는NowLoading → NowLoading (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_vwdnob42
+    into: s_44nzw4ai
+    note: "제주대 → 제주대학교 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_us2hp6b5
+    into: s_swdhtx4q
+    note: "SCRAPSCRAP → 스크랩 스크랩 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_vqkyx7ww
+    into: s_nwp2b7qp
+    note: "유엔 안보리 → 안보리 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ubhav556
+    into: s_a3c2g2yj
+    note: "Roblox → 로블록스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_tqc2kvy6
+    into: s_nmdlryaa
+    note: "케이팝 → K-POP (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_ft2i2fsn
+    into: s_gqjju5gq
+    note: "부산광역시 → 부산 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_mgnjmrqu
+    into: s_b6cocbpb
+    note: "AFC 본머스 → 본머스 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_dkordv2o
+    into: s_ix57jbul
+    note: "aespa → 에스파 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_gzyz32vi
+    into: s_zxokerh5
+    note: "대전광역시 → 대전 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_iui2s2zb
+    into: s_pligvbuc
+    note: "천안시 → 천안 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_sku2ndyk
+    into: s_ckckqpkj
+    note: "울산광역시 → 울산 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_xdwgnxap
+    into: s_deymc5qg
+    note: "문경시 → 문경 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_dohq4svq
+    into: s_nwyx7rdf
+    note: "순댓국 → 순대국 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
+  - action: merge
+    subject: s_dsiobfyp
+    into: s_ha4ll2dc
+    note: "여수시 → 여수 (같은 대상의 다른 이름, 2026-12-30 확인, 사용자 승인)"
