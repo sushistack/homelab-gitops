@@ -23,7 +23,7 @@ spec:
   jobTemplate:
     spec:
       backoffLimit: 0            # 실패는 결과다. 다시 읽지 않는다(막힘 신호 뒤 재시도 금지)
-      activeDeadlineSeconds: 43200   # 7,500채널 9시간(12-29 실측) + 채널 페이지 600곳 약 45분
+      activeDeadlineSeconds: 43200   # 7,500채널 9시간(12-29 실측) + 채널 페이지 800곳 약 1시간(12-30: 600곳 포함 전체 10시간 10분)
       template:
         metadata:
           labels:
@@ -44,8 +44,8 @@ spec:
           containers:
             - name: vignal
               # `archive-feeds` 명령이 들어 있는 첫 main 이미지. 수집기(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
-              image: ghcr.io/sushistack/vignal@sha256:41caa4e7ca6d24d0806d4ddababa5b2cbebbc4d0342df8f6caf78a4c9b12edd4   # sha-cbb00ca (main 2026-12-29 release #548; same as the collector: archive-feeds --pages)
-              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500", "--pages", "600"]   # 2026-12-28 사용자 결정: 하루 4,000 → 7,500 (12-27·12-28 실행이 막힘 없이 끝남)
+              image: ghcr.io/sushistack/vignal@sha256:e56f607bd136f84174861fa31efb20c1ca98c6a307a1765275b071bd5db9cb1e   # sha-9b802bd (main 2026-12-30 release #582: publish memory + archive; rollback = sha-9286dbc sha256:8a065fcd...)
+              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500", "--pages", "800"]   # 2026-12-28 사용자 결정: 하루 4,000 → 7,500 (12-27·12-28 실행이 막힘 없이 끝남)
               env:
                 - name: TZ
                   value: Asia/Seoul

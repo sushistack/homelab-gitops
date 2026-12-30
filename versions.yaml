@@ -142,7 +142,7 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:8a065fcdcf46122f4e8ade28991c83ba75c87bf01c24271db5b2df1be3ea9495   # sha-9286dbc (main 2026-12-30 release #583: tagging.shorts_all_topics)
+    image: ghcr.io/sushistack/vignal@sha256:e56f607bd136f84174861fa31efb20c1ca98c6a307a1765275b071bd5db9cb1e   # sha-9b802bd (main 2026-12-30 release #582: publish memory + archive; rollback = sha-9286dbc sha256:8a065fcd...)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
@@ -151,7 +151,7 @@ workloads:
   vignal-archive:
     manifest: workloads/vignal/cronjob-archive.yaml
     # Daily `vignal archive-feeds` (2026-12-25). First main image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:41caa4e7ca6d24d0806d4ddababa5b2cbebbc4d0342df8f6caf78a4c9b12edd4   # sha-cbb00ca (main 2026-12-29 release #548; same as the collector: archive-feeds --pages)
+    image: ghcr.io/sushistack/vignal@sha256:e56f607bd136f84174861fa31efb20c1ca98c6a307a1765275b071bd5db9cb1e   # sha-9b802bd (main 2026-12-30 release #582: publish memory + archive; rollback = sha-9286dbc sha256:8a065fcd...)
   vignal-directory:
     manifest: workloads/vignal/cronjob-directory.yaml
     # Daily `vignal directory` (2026-12-28). First image that has the command; follow the prod pin once it passes this commit.
