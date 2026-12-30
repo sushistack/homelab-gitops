@@ -327,7 +327,7 @@ llm:
     stages: [theme, observe_tags, tag, subject_burst, vtopic]
   batch:
     max_items: 100 # 작업 1건당 요청 수 (본문은 20MB 미만으로도 제한)
-    jobs_per_run: 25 # 2026-10-29 운영자(vignal Story 30.5): run 당 Batch 작업 상한. 2500 ÷ max_items 100
+    jobs_per_run: 50 # 2026-12-30: 25→50, tagging.max_per_run 5000 에 맞춤. 전: 2026-10-29 운영자(vignal Story 30.5): run 당 Batch 작업 상한. 2500 ÷ max_items 100
     max_attempts: 3 # 항목당 실패 허용 횟수. 넘으면 미분류로 두고 report 가 센다
 
 # 주제 순위 계획 1 (docs/superpowers/specs/2026-10-25-topic-ranking-design.md §3.3).
@@ -335,7 +335,7 @@ llm:
 tagging:
   enabled: true # 2026-10-28 운영자: G-5 회신 전 켬(파생 지표 아님, vignal 자체 분류). vignal docs/ops/topic-tagging.md
   auto_accept: 0.8 # 이 신뢰도 이상이고 후보 안의 노드면 자동 확정, 아니면 검수 대기열
-  max_per_run: 2500 # 2026-10-29 운영자(vignal Story 30.5, D-44): 100→2500. 하루 새 영상 1만 개 ÷ run 4회. 월 예산이 상한
+  max_per_run: 5000 # 2026-12-30 사용자 결정: 2500→5000. 채널을 1,417곳 추가한 날 그 채널들의 지난 일반 영상이 2,500 을 다 채워 요리·먹방·뷰티·살림 숏폼(shorts_all_topics)이 0편 나감(4,950편 대기). 같은 영상을 앞당기는 것이라 총비용은 거의 그대로(2,500편 약 $0.11), 수집 +3~4분. 전: 2026-10-29 운영자(vignal Story 30.5, D-44): 100→2500. 하루 새 영상 1만 개 ÷ run 4회. 월 예산이 상한
   description_chars: 400 # 설명란 앞부분(메모리에서만 사용). 2026-11-03 200→400(33.10 소재 정확도)
   skip_short_s: 180 # 2026-10-30 운영자(vignal D-45, FR-92): 이 초 이하 영상은 태깅 안 함. 0 = 끔
   per_channel_per_day: 2 # 2026-10-30 운영자(vignal D-45, FR-92): 채널·UTC 게시일당 K 개만 태깅. 0 = 끔
