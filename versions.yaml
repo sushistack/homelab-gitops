@@ -142,12 +142,12 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:eacf53aa8e654ec802a5bd99cdbf2397ca780faacc092cfef7d90b9586ed7409   # sha-4e77fde (main 2026-12-29 release #581: subject score in subjects/{id}.json)
+    image: ghcr.io/sushistack/vignal@sha256:8a065fcdcf46122f4e8ade28991c83ba75c87bf01c24271db5b2df1be3ea9495   # sha-9286dbc (main 2026-12-30 release #583: tagging.shorts_all_topics)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
     # CI is out of minutes; tag dev-<sha>), pinned by digest. Dev data only.
-    image: ghcr.io/sushistack/vignal@sha256:78b130b4275a94c97dc1e52adedad565f569577a58a3a278fb4164fb80db60b9   # sha-74cd09e (dev 2026-12-29: subject score + its hit channels)
+    image: ghcr.io/sushistack/vignal@sha256:f40239c5780b03c15fcab5bf28ac17189c13934292697c1b59583bda4886ebea   # sha-e7d011b (dev 2026-12-30: subject graph; publish memory stages 1-3)
   vignal-archive:
     manifest: workloads/vignal/cronjob-archive.yaml
     # Daily `vignal archive-feeds` (2026-12-25). First main image that has the command; follow the prod pin once it passes this commit.
