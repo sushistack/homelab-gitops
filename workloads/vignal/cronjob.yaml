@@ -65,7 +65,7 @@ spec:
             - name: vignal
               # Immutable sha tag from the app repo's CI (NOT :latest — version-lint rejects
               # floating refs). Upgrade = bump here + versions.yaml in one PR.
-              image: ghcr.io/sushistack/vignal@sha256:72a4ee408f11c8820bd1c32198e597040d902f2bf817ed4fa734adb7cb4cfab3   # sha-fd43116 (main 2026-12-30 release #588: observe_tags holds only its candidates; same as sha-482f78a otherwise)
+              image: ghcr.io/sushistack/vignal@sha256:ac9ef6e0240e96895b045287318d8b3d7a8add6fadde03b848bc244e58aad63d   # sha-c7c5a32 (main 2026-12-30 releases #592, #593: upload notices by VIGNAL_PUSH_MODE, backup streams its file; rollback = sha-fd43116 sha256:72a4ee408f11c8820bd1c32198e597040d902f2bf817ed4fa734adb7cb4cfab3)
               args: ["run"]
               env:
                 - name: TZ
@@ -86,6 +86,10 @@ spec:
                   value: /tmp
                 - name: VIGNAL_PG_DSN   # 2026-11-24: collector writes each batch into the public read Postgres
                   valueFrom: { secretKeyRef: { name: vignal-pg, key: VIGNAL_PG_DSN } }
+                # 2026-12-30 사용자 결정: 새 영상 알림 켬(vignal docs/ops/push-discover.md). 이 작업에만 켠다: collector.yaml 의
+                # push.mode 를 on 으로 바꾸면 같은 파일을 읽는 다른 작업(옛 이미지)이 실패한다. 끄기 = 이 env 를 지운다(shadow 로 돌아감).
+                - name: VIGNAL_PUSH_MODE
+                  value: "on"
                 - name: VIGNAL_PUSH_TOKEN   # upload-notice receiver (push.mode in collector.yaml); without it the run only logs a warning
                   valueFrom: { secretKeyRef: { name: vignal-push, key: VIGNAL_PUSH_TOKEN, optional: true } }
                 - name: DASHSCOPE_API_KEY   # 2026-12-28: classification on Qwen (llm.qwen in collector.yaml); either one missing = Gemini
