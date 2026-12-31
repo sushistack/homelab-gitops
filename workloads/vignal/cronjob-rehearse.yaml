@@ -12,7 +12,7 @@ spec:
   schedule: "30 21 * * 4"
   timeZone: Asia/Seoul
   concurrencyPolicy: Forbid
-  suspend: false
+  suspend: true  # 2026-12-31 한 번 쉼: 낮에 보관 작업이 503 연속으로 멈춤. 같은 주소라 여기서 또 막히면 01-01 02:00 보관까지 못 돈다. 01-07 전에 false 로
   startingDeadlineSeconds: 600
   successfulJobsHistoryLimit: 2
   failedJobsHistoryLimit: 2
