@@ -55,6 +55,7 @@ push:
 # 일반 추적 요청처럼 후보만 만든다. Worker AUTO_TRACK_ENABLED 와 함께 켠다.
 auto_track:
   enabled: true # 2026-10-28 운영자: 소유자 자동 편입 켬(감사팀 고지 없이, 다음 G-5 메일에 포함). Worker AUTO_TRACK_ENABLED 와 짝
+  requests: true # 2026-12-31 사용자 결정: 이용자의 추적 요청도 다음 실행에서 자동으로 확인해 추적하거나 이유를 붙여 닫는다(vignal docs/ops/auto-track.md). 이 키를 아는 이미지(01-01 릴리스)부터 적용되고 옛 이미지는 무시한다. 끄기 = false
   max_per_run: 20 # [ASSUMPTION] 실행당 승격 + 새 편입(대기 포함) 최대 수
 
 # discover 단계 스위치. rss_precheck 를 켜면 채널마다 공개 RSS 피드
