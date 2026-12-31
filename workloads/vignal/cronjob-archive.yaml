@@ -45,7 +45,7 @@ spec:
             - name: vignal
               # `archive-feeds` 명령이 들어 있는 첫 main 이미지. 수집기(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
               image: ghcr.io/sushistack/vignal@sha256:e56f607bd136f84174861fa31efb20c1ca98c6a307a1765275b071bd5db9cb1e   # sha-9b802bd (main 2026-12-30 release #582: publish memory + archive; rollback = sha-9286dbc sha256:8a065fcd...)
-              args: ["archive-feeds", "--channels", "2000", "--rotate", "9500", "--pages", "800"]   # 2026-12-30 사용자 결정: 피드 하루 7,500 → 11,500 (12-28~30 실행 19,000회 실패 0). 전: --rotate 5500
+              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500", "--pages", "800"]   # 2026-12-31 되돌림: 11,500 첫 실행이 7,748곳에서 503 연속 3곳으로 멈추고 채널 페이지를 못 읽음. 12-29·30 의 7,500 은 실패 0
               env:
                 - name: TZ
                   value: Asia/Seoul
