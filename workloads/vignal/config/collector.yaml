@@ -45,6 +45,9 @@ caps:
 push:
   mode: shadow
   url: https://vignal-push.navy-applen.workers.dev
+  # 알림이 끊긴 실행에만 목록을 덜 읽는다 (2026-12-31 사용자 결정, vignal docs/ops/push-discover.md). 이 키를 아는 이미지부터 적용되고
+  # 옛 이미지는 무시한다. 구독자 상위 2,000곳은 매 실행, 30일 최고 1만 회 미만 채널은 3일에 1번, 나머지는 하루 1번.
+  outage: { top_channels: 2000, rest_hours: 24, quiet_views: 10000, quiet_hours: 72 }
 
 # Story 27.6 (주제 순위 계획 5): 채널 연결(owner_link) 추적 요청의 자동 편입. scout 최소 조건
 # (scout.criteria, longform_sample)으로 한 번 검사하고(약 4 유닛, 일반 예산) 통과하면 승인 파일과 같은
