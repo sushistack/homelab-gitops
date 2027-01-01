@@ -45,6 +45,7 @@ caps:
 push:
   mode: shadow
   url: https://vignal-push.navy-applen.workers.dev
+  count_every_hours: 24 # 2027-01-01 사용자 승인: 채널의 영상 수·구독자 확인을 하루 4번 → 1번(4분의 1씩 나눠 매 실행). 알림이 끊긴 실행은 저절로 전부 확인. 끄기 0. 예상 하루 약 1,300유닛 절약
   # 알림이 끊긴 실행에만 목록을 덜 읽는다 (2026-12-31 사용자 결정, vignal docs/ops/push-discover.md). 이 키를 아는 이미지부터 적용되고
   # 옛 이미지는 무시한다. 구독자 상위 2,000곳은 매 실행, 30일 최고 1만 회 미만 채널은 3일에 1번, 나머지는 하루 1번.
   outage: { top_channels: 2000, rest_hours: 24, quiet_views: 10000, quiet_hours: 72 }
