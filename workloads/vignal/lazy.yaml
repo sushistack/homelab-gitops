@@ -22,6 +22,9 @@ spec:
       labels:
         app.kubernetes.io/name: vignal-lazy
         app.kubernetes.io/component: lazy
+      annotations:
+        # The config is read at start and its ConfigMap keeps one name: change this when `crawl.lazy` changes.
+        vignal.kr/config-rev: "2027-01-02-cap300"
     spec:
       automountServiceAccountToken: false
       imagePullSecrets:
