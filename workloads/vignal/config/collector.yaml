@@ -440,6 +440,6 @@ crawl:
     archive_check_hours: 168 # archive 채널의 영상 수 확인 간격(50채널 1 유닛). 늘었으면 infrequent 로
     demand_key: ops/demand.json # 웹이 하루 1번 private 버킷에 쓰는 이용자 행동 집계(채널 id → pinned, viewers_7d, last_touch)
   lazy:
-    source: api # 2026-12-08 사용자 결정: YouTube Data API 로 읽는다(조회 1건 = 3~4 유닛). pages(공개 페이지 읽기)는 예비 경로이고 켜지 않는다
-    daily_cap: 300 # 2027-01-02 사용자 결정(2000 → 300, 쿼터는 정기 수집에 쓴다). UTC 하루 상한(api 면 유닛 → 조회 약 75~150건). 정기 수집의 quota.daily_cap 과 따로 센다. 프로젝트 쿼터는 하루 35,000
+    source: api # 2026-12-08 사용자 결정: YouTube Data API 로 읽는다(조회 1건 = 2~3 유닛). pages(공개 페이지 읽기)는 예비 경로이고 켜지 않는다
+    daily_cap: 300 # 2027-01-02 사용자 결정(2000 → 300, 쿼터는 정기 수집에 쓴다). UTC 하루 상한(api 면 유닛 → 조회 약 100~150건). 정기 수집의 quota.daily_cap 과 따로 센다. 프로젝트 쿼터는 하루 35,000
     cache_minutes: 1440 # 같은 채널을 다시 열면 24시간 동안 유닛 0

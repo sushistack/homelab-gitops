@@ -9,7 +9,7 @@ metadata:
   name: vignal-lazy
 spec:
   # 2026-12-08 (user decision): on again, reading through the YouTube Data API (config crawl.lazy.source: api,
-  # three or four quota units a look-up). Page reading stays in the image as a fallback (source: pages) and must not
+  # two or three quota units a look-up). Page reading stays in the image as a fallback (source: pages) and must not
   # be switched on while vignal is an API client (Developer Policies III.E.6). Never more than 1 replica.
   replicas: 1
   strategy:
@@ -37,7 +37,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: vignal-lazy
-          image: ghcr.io/sushistack/vignal@sha256:a70b8f282dec0f7ab6e6e785b5cc7dd827406ae97cfe648db61a934863bfa357   # sha-c1b0c5f (dev 2026-12-28 #494: POST /find, a channel by name)
+          image: ghcr.io/sushistack/vignal@sha256:8a8c5b9de474138406eff849a19f640dcafad555dbf343d771655c24b025fed3   # sha-5569ed8 (dev 2027-01-02 #615: videos only for a listed channel, 2 units; before: a70b8f28…, sha-c1b0c5f)
           args: ["lazy"]
           env:
             - name: TZ
