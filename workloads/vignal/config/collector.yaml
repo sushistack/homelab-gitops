@@ -256,6 +256,8 @@ coverage:
 # 비공개 저장소(ops/scout/)에 남긴다. 승인은 운영자가 GitOps approvals.yaml 에 옮겨 커밋해서 한다.
 # 아래 값은 모두 [ASSUMPTION] 이며 운영하면서 조정한다. collector.yaml 은 ConfigMap 으로 배포되므로
 # 바꾸면 GitOps ConfigMap 도 함께 동기화한다(docs/ops/scout.md).
+# 2027-01-01: 채널 찾기 코드는 수집기에서 지웠다. approval_mode·auto_max_per_run·popular_*·mention_lookups·search·topic_keywords·min_subs 는 이제 쓰지 않지만,
+# 같은 파일을 읽는 옛 이미지(dev 발행·채널 목록·즉석 조회·점검)가 시작할 때 검사하므로 그 이미지들을 올린 뒤에 지운다.
 scout:
   disabled: false # 2026-12-08 사용자 결정: 다시 켬 — 채널을 천천히 늘리는 배치로 쓴다(하루 1회, 아래 상한). 12-07 에 끔
   approval_mode: manual # 2026-12-27 사용자 결정: 자동 발굴 멈춤(후보는 채널 수집 쪽에서 훨씬 많이 찾는다). auto → manual 이라 새 채널을 추적에 넣지 않는다. 단계를 통째로 끄지 않은(disabled: false) 이유: 설명란·추천 채널을 읽는 이 단계가 채널 화면 "서로 언급한 채널" 자료(channel_mentions, 30일)도 모은다. 12-30 확인 뒤 찾기 코드를 뺀다. 되돌리기: auto, daily_units 600, popular_categories 14개, mention_lookups 60

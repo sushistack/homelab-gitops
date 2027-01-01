@@ -2,7 +2,7 @@
 # 2026-12-27: 나눠 읽기 켬 — 상위 2,000곳은 매일, 나머지 추적 채널과 보관 전용 목록(archive/extra-channels.txt)은 1~30일마다
 # 차례로 하루 최대 --rotate 곳. 06:30 수집과 겹치지만 수집은 API 를 쓰고, DB 가 잠겨 있으면 기다린다.
 # 2026-12-29: 구독자 수 보관 켬(사용자 결정) — 피드 뒤에 채널 공개 페이지를 하루 --pages 곳 읽어 archive/channels/ 에 쌓는다.
-# 매일 02:00 KST(00:30 수집이 끝난 뒤): 구독자 많은 standard 채널 2,000곳의 피드를 채널당 요청 1회로
+# 매일 18:10 KST: 구독자 많은 standard 채널 2,000곳의 피드를 채널당 요청 1회로
 # 읽어(3~6초 간격) 비공개 버킷 archive/feeds/YYYY-MM-DD.jsonl.gz 에 하루 한 파일로 쌓는다. 그날 파일이
 # 있으면 읽지 않고, 5년 지난 파일은 지운다. 수집기 DB 에는 요청 장부(quota_ledger crawl)만 쓴다 — 하루 상한과 막힌
 # 뒤 쉬는 시간을 월·목 점검과 나눈다. 막힘·상한·사이트 오류면 거기서 멈추고(읽은 데까지는 남김) ntfy crawl_archive
@@ -13,7 +13,7 @@ kind: CronJob
 metadata:
   name: vignal-archive
 spec:
-  schedule: "0 2 * * *"
+  schedule: "10 18 * * *"   # 2027-01-01 02:00 → 18:10 (사용자 결정): YouTube 피드 서버는 거의 매일 10~17시(KST)에 모두에게 멈추고 18~06시에는 93일 동안 한 번도 안 멈췄다 (공개 기록 stats.uptimerobot.com/v6szxXApfC). 파일 날짜는 시작한 날
   timeZone: Asia/Seoul
   concurrencyPolicy: Forbid
   suspend: false  # 2026-12-25: 20채널 시험 실행 확인 (20/20, 300행, 막힘 없음)
@@ -44,8 +44,8 @@ spec:
           containers:
             - name: vignal
               # `archive-feeds` 명령이 들어 있는 첫 main 이미지. 수집기(cronjob.yaml)가 이 커밋을 지나면 같은 다이제스트로 맞춘다.
-              image: ghcr.io/sushistack/vignal@sha256:e56f607bd136f84174861fa31efb20c1ca98c6a307a1765275b071bd5db9cb1e   # sha-9b802bd (main 2026-12-30 release #582: publish memory + archive; rollback = sha-9286dbc sha256:8a065fcd...)
-              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500", "--pages", "800"]   # 2026-12-31 되돌림: 11,500 첫 실행이 7,748곳에서 503 연속 3곳으로 멈추고 채널 페이지를 못 읽음. 12-29·30 의 7,500 은 실패 0
+              image: ghcr.io/sushistack/vignal@sha256:dd5145818430831d3569e27e3ee59dd4934adf0751d5365871e07e6f2e698cc0   # sha-d73caad (main 2027-01-01 release #606: current titles, notice outage, quota switches off, archive order; rollback = sha-c7c5a32 sha256:ac9ef6e0240e96895b045287318d8b3d7a8add6fadde03b848bc244e58aad63d)
+              args: ["archive-feeds", "--channels", "2000", "--rotate", "5500", "--pages", "1200"]   # 피드 7,500(2026-12-31 11,500 이 503 으로 멈춰 되돌림), 채널 페이지 800 → 1,200(2027-01-01 사용자 결정)
               env:
                 - name: TZ
                   value: Asia/Seoul

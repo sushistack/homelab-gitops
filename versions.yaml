@@ -142,7 +142,7 @@ workloads:
     manifest: workloads/vignal/cronjob.yaml
     # Own app (github.com/sushistack/vignal, private), built by its CI `image` job -> GHCR (amd64).
     # Pinned by digest (comment = source sha); bump here + cronjob.yaml in one PR.
-    image: ghcr.io/sushistack/vignal@sha256:ac9ef6e0240e96895b045287318d8b3d7a8add6fadde03b848bc244e58aad63d   # sha-c7c5a32 (main 2026-12-30 releases #592, #593: upload notices by VIGNAL_PUSH_MODE, backup streams its file; rollback = sha-fd43116 sha256:72a4ee408f11c8820bd1c32198e597040d902f2bf817ed4fa734adb7cb4cfab3)
+    image: ghcr.io/sushistack/vignal@sha256:dd5145818430831d3569e27e3ee59dd4934adf0751d5365871e07e6f2e698cc0   # sha-d73caad (main 2027-01-01 release #606: current titles, notice outage, quota switches off, archive order; rollback = sha-c7c5a32 sha256:ac9ef6e0240e96895b045287318d8b3d7a8add6fadde03b848bc244e58aad63d)
   vignal-dev-publish:
     manifest: workloads/vignal/cronjob-dev-publish.yaml
     # Built from the app repo's `dev` branch (CI `image` job on dev pushes, or crane append on the prod image while
@@ -151,7 +151,7 @@ workloads:
   vignal-archive:
     manifest: workloads/vignal/cronjob-archive.yaml
     # Daily `vignal archive-feeds` (2026-12-25). First main image that has the command; follow the prod pin once it passes this commit.
-    image: ghcr.io/sushistack/vignal@sha256:e56f607bd136f84174861fa31efb20c1ca98c6a307a1765275b071bd5db9cb1e   # sha-9b802bd (main 2026-12-30 release #582: publish memory + archive; rollback = sha-9286dbc sha256:8a065fcd...)
+    image: ghcr.io/sushistack/vignal@sha256:dd5145818430831d3569e27e3ee59dd4934adf0751d5365871e07e6f2e698cc0   # sha-d73caad (main 2027-01-01 release #606: current titles, notice outage, quota switches off, archive order; rollback = sha-c7c5a32 sha256:ac9ef6e0240e96895b045287318d8b3d7a8add6fadde03b848bc244e58aad63d)
   vignal-directory:
     manifest: workloads/vignal/cronjob-directory.yaml
     # Daily `vignal directory` (2026-12-28). First image that has the command; follow the prod pin once it passes this commit.
