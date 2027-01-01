@@ -1,6 +1,6 @@
 # vignal shadow — 예비 수집 경로(공개 페이지 읽기, vignal internal/source/crawl) 주간 점검. 2026-12-14 사용자 요청:
 # "API 와 별개로 안정성을 위해 유지하고, 일주일에 1번은 실제로 돌려 섀도 테스트".
-# 매주 월 21:30 KST(18:30 수집이 끝난 뒤, 쿼터 날짜가 바뀐 직후): standard 채널 무작위 20개를 Data API 와 공개 페이지
+# 매주 월 17:30 KST(보관 작업 18:10 전, 약 10분): standard 채널 무작위 20개를 Data API 와 공개 페이지
 # 양쪽에서 읽어 비교한다 — 페이지 요청 100회(3~6초 간격, 약 8분), 쿼터 약 40유닛. 정기 수집(crawl.enabled)은 꺼진 그대로다.
 # 결과는 로그(JSON)와 ntfy 카드 1장(통과도 보냄: 한 주 동안 카드가 없으면 안 돈 것). 한 항목이 10% 넘게 다르거나
 # 페이지 쪽이 멈추면(막힘·구조 변경) Job 실패. DB 에는 쿼터 장부 말고 쓰지 않는다.
@@ -10,7 +10,7 @@ kind: CronJob
 metadata:
   name: vignal-shadow
 spec:
-  schedule: "30 21 * * 1"
+  schedule: "30 17 * * 1"
   timeZone: Asia/Seoul
   concurrencyPolicy: Forbid
   suspend: false
