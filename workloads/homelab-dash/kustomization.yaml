@@ -20,4 +20,4 @@ labels:
 # repins :latest. deployment.yaml keeps a baseline digest only.
 images:
   - name: ghcr.io/sushistack/homelab-dash
-    digest: sha256:cab26231668b82af38bd184ea21a6f6dca2451ab1c095a46d46adcc951cde332
+    digest: sha256:8d56040b671e6322cebc6524dafae0b381b2a2c351626d79cd945ca9940b727a
